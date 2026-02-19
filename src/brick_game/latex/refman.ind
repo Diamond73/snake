@@ -1,0 +1,2878 @@
+\begin{theindex}
+
+  \item {\_GNU\_SOURCE}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {\_LP64}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {\_STDC\_PREDEF\_H}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {\_\_ATOMIC\_ACQUIRE}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_ATOMIC\_ACQ\_REL}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{163}
+  \item {\_\_ATOMIC\_CONSUME}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_ATOMIC\_HLE\_ACQUIRE}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_ATOMIC\_HLE\_RELEASE}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_ATOMIC\_RELAXED}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_ATOMIC\_RELEASE}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_ATOMIC\_SEQ\_CST}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_BFLT16\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_BFLT16\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{100}, \hyperpage{164}
+  \item {\_\_BFLT16\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{164}
+  \item {\_\_BFLT16\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{101}, \hyperpage{165}
+  \item {\_\_BFLT16\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{165}
+  \item {\_\_BFLT16\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_BFLT16\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_BFLT16\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_BIGGEST\_ALIGNMENT\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_BYTE\_ORDER\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_CET\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_CHAR16\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_CHAR32\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_CHAR8\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{102}, \hyperpage{166}
+  \item {\_\_CHAR\_BIT\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{166}
+  \item {\_\_DBL\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_DBL\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_DBL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{173}
+  \item {\_\_DBL\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{110}, \hyperpage{174}
+  \item {\_\_DBL\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{174}
+  \item {\_\_DBL\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DBL\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DBL\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DEC128\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DEC128\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DEC128\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DEC128\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DEC128\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DEC128\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{111}, \hyperpage{175}
+  \item {\_\_DEC128\_SUBNORMAL\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{175}
+  \item {\_\_DEC32\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC32\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC32\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC32\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC32\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC32\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC32\_SUBNORMAL\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC64\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC64\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{112}, \hyperpage{176}
+  \item {\_\_DEC64\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_DEC64\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{176}
+  \item {\_\_DEC64\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_DEC64\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_DEC64\_SUBNORMAL\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_DECIMAL\_BID\_FORMAT\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_DEC\_EVAL\_METHOD\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_DEPRECATED}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_ELF\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{113}, \hyperpage{177}
+  \item {\_\_EXCEPTIONS}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{177}
+  \item {\_\_FINITE\_MATH\_ONLY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLOAT\_WORD\_ORDER\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLT128\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLT128\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLT128\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLT128\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLT128\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLT128\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLT128\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{114}, \hyperpage{178}
+  \item {\_\_FLT128\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{178}
+  \item {\_\_FLT128\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT128\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT128\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT128\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT128\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT128\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT128\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT128\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT16\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{115}, \hyperpage{179}
+  \item {\_\_FLT16\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{179}
+  \item {\_\_FLT16\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{180}
+  \item {\_\_FLT16\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{116}, \hyperpage{180}
+  \item {\_\_FLT16\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT16\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT16\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT16\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT32X\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{183}
+  \item {\_\_FLT32X\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{183}
+  \item {\_\_FLT32X\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT32X\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT32X\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT32X\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT32X\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT32X\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT32\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT32\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT32\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT32\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT32\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{117}, \hyperpage{181}
+  \item {\_\_FLT32\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{181}
+  \item {\_\_FLT32\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{118}, \hyperpage{182}
+  \item {\_\_FLT32\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{119}, \hyperpage{182}
+  \item {\_\_FLT64X\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT64X\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT64X\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT64X\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT64X\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT64X\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT64X\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT64X\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{186}
+  \item {\_\_FLT64X\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT64X\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT64X\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT64X\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT64X\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT64X\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT64X\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT64X\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT64\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT64\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT64\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{120}, \hyperpage{184}
+  \item {\_\_FLT64\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{184}
+  \item {\_\_FLT64\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{121}, \hyperpage{185}
+  \item {\_\_FLT64\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT64\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{185}
+  \item {\_\_FLT64\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{122}, \hyperpage{186}
+  \item {\_\_FLT\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{123}, \hyperpage{187}
+  \item {\_\_FLT\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{187}
+  \item {\_\_FLT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_EVAL\_METHOD\_TS\_18661\_3\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_EVAL\_METHOD\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{124}, \hyperpage{188}
+  \item {\_\_FLT\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{188}
+  \item {\_\_FLT\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_FLT\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_FLT\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_FLT\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_FLT\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_FLT\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_FLT\_RADIX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_FXSR\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_GCC\_ASM\_FLAG\_OUTPUTS\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{125}, \hyperpage{189}
+  \item {\_\_GCC\_ATOMIC\_BOOL\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{189}
+  \item {\_\_GCC\_ATOMIC\_CHAR16\_T\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_CHAR32\_T\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_CHAR8\_T\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_CHAR\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_INT\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_LLONG\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_LONG\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_POINTER\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_SHORT\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{126}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_TEST\_AND\_SET\_TRUEVAL}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{190}
+  \item {\_\_GCC\_ATOMIC\_WCHAR\_T\_LOCK\_FREE}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_CONSTRUCTIVE\_SIZE}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_DESTRUCTIVE\_SIZE}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_HAVE\_DWARF2\_CFI\_ASM}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_HAVE\_SYNC\_COMPARE\_AND\_SWAP\_1}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_HAVE\_SYNC\_COMPARE\_AND\_SWAP\_2}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_HAVE\_SYNC\_COMPARE\_AND\_SWAP\_4}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_HAVE\_SYNC\_COMPARE\_AND\_SWAP\_8}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_IEC\_559}
+    \subitem {moc\_predefs.h}, \hyperpage{127}, \hyperpage{191}
+  \item {\_\_GCC\_IEC\_559\_COMPLEX}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{191}
+  \item {\_\_GLIBCXX\_BITSIZE\_INT\_N\_0}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_GLIBCXX\_TYPE\_INT\_N\_0}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_GNUC\_EXECUTION\_CHARSET\_NAME}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_GNUC\_MINOR\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_GNUC\_PATCHLEVEL\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_GNUC\_STDC\_INLINE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_GNUC\_WIDE\_EXECUTION\_CHARSET\_NAME}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_GNUC\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_GNUG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{192}
+  \item {\_\_GXX\_ABI\_VERSION}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_GXX\_EXPERIMENTAL\_CXX0X\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_GXX\_RTTI}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_GXX\_WEAK\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_HAVE\_SPECULATION\_SAFE\_VALUE}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_INT16\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_INT16\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_INT16\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_INT32\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{129}, \hyperpage{193}
+  \item {\_\_INT32\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{193}
+  \item {\_\_INT32\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INT64\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INT64\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INT64\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INT8\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INT8\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INT8\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INTMAX\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_INTMAX\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_INTMAX\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_INTMAX\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_INTPTR\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_INTPTR\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_INTPTR\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{197}
+  \item {\_\_INT\_FAST16\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INT\_FAST16\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{130}, \hyperpage{194}
+  \item {\_\_INT\_FAST16\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{194}
+  \item {\_\_INT\_FAST32\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_FAST32\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_FAST32\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_FAST64\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_FAST64\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_FAST64\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_FAST8\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_FAST8\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_FAST8\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{131}, \hyperpage{195}
+  \item {\_\_INT\_LEAST16\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{195}
+  \item {\_\_INT\_LEAST16\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST16\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST32\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST32\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST32\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST64\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST64\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST64\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST8\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{132}, \hyperpage{196}
+  \item {\_\_INT\_LEAST8\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{196}
+  \item {\_\_INT\_LEAST8\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_INT\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_INT\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{133}, \hyperpage{197}
+  \item {\_\_LDBL\_DECIMAL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_LDBL\_DENORM\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_LDBL\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_LDBL\_EPSILON\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_LDBL\_HAS\_DENORM\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_LDBL\_HAS\_INFINITY\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_LDBL\_HAS\_QUIET\_NAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_LDBL\_IS\_IEC\_60559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{198}
+  \item {\_\_LDBL\_MANT\_DIG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_LDBL\_MAX\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_LDBL\_MAX\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_LDBL\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_LDBL\_MIN\_10\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_LDBL\_MIN\_EXP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_LDBL\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_LDBL\_NORM\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_LONG\_LONG\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_LONG\_LONG\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_LONG\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_LONG\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_LP64\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_MMX\_WITH\_SSE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_MMX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_NO\_INLINE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_ORDER\_BIG\_ENDIAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{200}
+  \item {\_\_ORDER\_LITTLE\_ENDIAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{200}
+  \item {\_\_ORDER\_PDP\_ENDIAN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_PIC\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_PIE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_PRAGMA\_REDEFINE\_EXTNAME}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_PTRDIFF\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_PTRDIFF\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_PTRDIFF\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_REGISTER\_PREFIX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{201}
+  \item {\_\_SCHAR\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SCHAR\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SEG\_FS}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SEG\_GS}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SHRT\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SHRT\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SIG\_ATOMIC\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SIG\_ATOMIC\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SIG\_ATOMIC\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{138}, \hyperpage{202}
+  \item {\_\_SIG\_ATOMIC\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{202}
+  \item {\_\_SIZEOF\_DOUBLE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SIZEOF\_FLOAT128\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SIZEOF\_FLOAT80\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SIZEOF\_FLOAT\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SIZEOF\_INT128\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SIZEOF\_INT\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SIZEOF\_LONG\_DOUBLE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SIZEOF\_LONG\_LONG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SIZEOF\_LONG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{203}
+  \item {\_\_SIZEOF\_POINTER\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SIZEOF\_PTRDIFF\_T\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SIZEOF\_SHORT\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SIZEOF\_SIZE\_T\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SIZEOF\_WCHAR\_T\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SIZEOF\_WINT\_T\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SIZE\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SIZE\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SIZE\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{139}, \hyperpage{203}
+  \item {\_\_SSE2\_MATH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{204}
+  \item {\_\_SSE2\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{140}, \hyperpage{204}
+  \item {\_\_SSE\_MATH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_SSE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_SSP\_STRONG\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_STDCPP\_DEFAULT\_NEW\_ALIGNMENT\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_STDCPP\_THREADS\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_STDC\_HOSTED\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_STDC\_IEC\_559\_COMPLEX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_STDC\_IEC\_559\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_STDC\_IEC\_60559\_BFP\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_STDC\_IEC\_60559\_COMPLEX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_STDC\_ISO\_10646\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{205}
+  \item {\_\_STDC\_UTF\_16\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_STDC\_UTF\_32\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_STDC\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{141}, \hyperpage{205}
+  \item {\_\_UINT16\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_UINT16\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_UINT16\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_UINT32\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_UINT32\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{142}, \hyperpage{206}
+  \item {\_\_UINT32\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{206}
+  \item {\_\_UINT64\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINT64\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINT64\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINT8\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINT8\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINT8\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINTMAX\_C}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_UINTMAX\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_UINTMAX\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_UINTPTR\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_UINTPTR\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_UINT\_FAST16\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINT\_FAST16\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINT\_FAST32\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{143}, \hyperpage{207}
+  \item {\_\_UINT\_FAST32\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{207}
+  \item {\_\_UINT\_FAST64\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_FAST64\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_FAST8\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_FAST8\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_LEAST16\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_LEAST16\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_LEAST32\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_LEAST32\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_LEAST64\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{144}, \hyperpage{208}
+  \item {\_\_UINT\_LEAST64\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{208}
+  \item {\_\_UINT\_LEAST8\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_UINT\_LEAST8\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_USER\_LABEL\_PREFIX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{209}
+  \item {\_\_VERSION\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_WCHAR\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_WCHAR\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_WCHAR\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_WCHAR\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_WINT\_MAX\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_WINT\_MIN\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_WINT\_TYPE\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_WINT\_WIDTH\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{146}, \hyperpage{210}
+  \item {\_\_amd64}
+    \subitem {moc\_predefs.h}, \hyperpage{99}, \hyperpage{163}
+  \item {\_\_amd64\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{99}, \hyperpage{163}
+  \item {\_\_code\_model\_small\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cplusplus}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cpp\_aggregate\_bases}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cpp\_aggregate\_nsdmi}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cpp\_aggregate\_paren\_init}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cpp\_alias\_templates}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cpp\_aligned\_new}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cpp\_attributes}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cpp\_binary\_literals}
+    \subitem {moc\_predefs.h}, \hyperpage{103}, \hyperpage{167}
+  \item {\_\_cpp\_capture\_star\_this}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{167}
+  \item {\_\_cpp\_char8\_t}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_concepts}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_conditional\_explicit}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_consteval}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_constexpr}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_constexpr\_dynamic\_alloc}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_constexpr\_in\_decltype}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_constinit}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_decltype}
+    \subitem {moc\_predefs.h}, \hyperpage{104}, \hyperpage{168}
+  \item {\_\_cpp\_decltype\_auto}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{168}
+  \item {\_\_cpp\_deduction\_guides}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_delegating\_constructors}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_designated\_initializers}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_digit\_separators}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_enumerator\_attributes}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_exceptions}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_fold\_expressions}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_generic\_lambdas}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_guaranteed\_copy\_elision}
+    \subitem {moc\_predefs.h}, \hyperpage{105}, \hyperpage{169}
+  \item {\_\_cpp\_hex\_float}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{169}
+  \item {\_\_cpp\_if\_constexpr}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_impl\_coroutine}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_impl\_destroying\_delete}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_impl\_three\_way\_comparison}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_inheriting\_constructors}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_init\_captures}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_initializer\_lists}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_inline\_variables}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_lambdas}
+    \subitem {moc\_predefs.h}, \hyperpage{106}, \hyperpage{170}
+  \item {\_\_cpp\_namespace\_attributes}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{170}
+  \item {\_\_cpp\_nested\_namespace\_definitions}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_noexcept\_function\_type}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_nontype\_template\_args}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_nontype\_template\_parameter\_auto}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_nontype\_template\_parameter\_class}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_nsdmi}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_range\_based\_for}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_raw\_strings}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_ref\_qualifiers}
+    \subitem {moc\_predefs.h}, \hyperpage{107}, \hyperpage{171}
+  \item {\_\_cpp\_return\_type\_deduction}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{171}
+  \item {\_\_cpp\_rtti}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_runtime\_arrays}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_rvalue\_reference}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_rvalue\_references}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_sized\_deallocation}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_static\_assert}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_structured\_bindings}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_template\_auto}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_template\_template\_args}
+    \subitem {moc\_predefs.h}, \hyperpage{108}, \hyperpage{172}
+  \item {\_\_cpp\_threadsafe\_static\_init}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{172}
+  \item {\_\_cpp\_unicode\_characters}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_cpp\_unicode\_literals}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_cpp\_user\_defined\_literals}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_cpp\_using\_enum}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_cpp\_variable\_templates}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_cpp\_variadic\_templates}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_cpp\_variadic\_using}
+    \subitem {moc\_predefs.h}, \hyperpage{109}, \hyperpage{173}
+  \item {\_\_gnu\_linux\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{128}, \hyperpage{192}
+  \item {\_\_has\_include}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{233}, \hyperpage{236}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+  \item {\_\_k8}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_k8\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{134}, \hyperpage{198}
+  \item {\_\_linux}
+    \subitem {moc\_predefs.h}, \hyperpage{135}, \hyperpage{199}
+  \item {\_\_linux\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{136}, \hyperpage{199}
+  \item {\_\_pic\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_pie\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{137}, \hyperpage{201}
+  \item {\_\_unix}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_unix\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{145}, \hyperpage{209}
+  \item {\_\_x86\_64}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{210}
+  \item {\_\_x86\_64\_\_}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {\texorpdfstring{$\sim$}{\string~}IField}
+    \subitem {IField}, \hyperpage{38}
+  \item {\texorpdfstring{$\sim$}{\string~}IGameRules}
+    \subitem {IGameRules}, \hyperpage{40}
+  \item {\texorpdfstring{$\sim$}{\string~}IPositionGenerator}
+    \subitem {IPositionGenerator}, \hyperpage{41}
+  \item {\texorpdfstring{$\sim$}{\string~}IRecord}
+    \subitem {IRecord}, \hyperpage{42}
+  \item {\texorpdfstring{$\sim$}{\string~}ISnake}
+    \subitem {ISnake}, \hyperpage{44}
+  \item {\texorpdfstring{$\sim$}{\string~}ITimer}
+    \subitem {ITimer}, \hyperpage{45}
+
+  \indexspace
+
+  \item {ABI\_ID}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {Action}
+    \subitem {spec.h}, \hyperpage{257}, \hyperpage{259}
+  \item {addCell}
+    \subitem {IPositionGenerator}, \hyperpage{41}
+    \subitem {PositionGeneratorImpl}, \hyperpage{48}
+  \item {ARCHITECTURE\_ID}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{233}, \hyperpage{236}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+  \item {areYouReadySon}
+    \subitem {ITimer}, \hyperpage{45}
+    \subitem {TimerImpl}, \hyperpage{56}
+
+  \indexspace
+
+  \item {back\_for\_model.c}
+    \subitem {block\_get}, \hyperpage{262}
+    \subitem {cheak\_end}, \hyperpage{262}
+    \subitem {clear\_memory}, \hyperpage{262}
+    \subitem {clear\_row}, \hyperpage{262}
+    \subitem {constructor\_of\_brick\_t}, \hyperpage{263}
+    \subitem {constructor\_of\_field}, \hyperpage{263}
+    \subitem {eyes}, \hyperpage{263}
+    \subitem {get\_bit}, \hyperpage{264}
+    \subitem {get\_high\_score}, \hyperpage{264}
+    \subitem {get\_level}, \hyperpage{264}
+    \subitem {get\_score}, \hyperpage{264}
+    \subitem {get\_texture}, \hyperpage{265}
+    \subitem {move\_block}, \hyperpage{265}
+    \subitem {move\_up\_row}, \hyperpage{266}
+    \subitem {put}, \hyperpage{266}
+    \subitem {rotate\_blocks}, \hyperpage{266}
+    \subitem {rotate\_dir}, \hyperpage{266}
+    \subitem {rotate\_protected}, \hyperpage{267}
+    \subitem {set\_bit}, \hyperpage{267}
+    \subitem {vanish\_rows}, \hyperpage{267}
+  \item {back\_for\_model.h}
+    \subitem {block\_get}, \hyperpage{271}
+    \subitem {brick\_t}, \hyperpage{271}
+    \subitem {check\_end}, \hyperpage{272}
+    \subitem {clear\_memory}, \hyperpage{272}
+    \subitem {constructor\_of\_brick\_t}, \hyperpage{272}
+    \subitem {constructor\_of\_field}, \hyperpage{272}
+    \subitem {eyes}, \hyperpage{273}
+    \subitem {field\_t}, \hyperpage{271}
+    \subitem {get\_bit}, \hyperpage{273}
+    \subitem {get\_high\_score}, \hyperpage{274}
+    \subitem {get\_level}, \hyperpage{274}
+    \subitem {get\_score}, \hyperpage{274}
+    \subitem {get\_texture}, \hyperpage{274}
+    \subitem {I\_BLOCK}, \hyperpage{270}
+    \subitem {J\_BLOCK}, \hyperpage{270}
+    \subitem {L\_BLOCK}, \hyperpage{270}
+    \subitem {move\_block}, \hyperpage{275}
+    \subitem {move\_up\_row}, \hyperpage{275}
+    \subitem {O\_BLOCK}, \hyperpage{270}
+    \subitem {put}, \hyperpage{276}
+    \subitem {rotate\_block}, \hyperpage{276}
+    \subitem {rotate\_dir}, \hyperpage{276}
+    \subitem {rotate\_protected}, \hyperpage{277}
+    \subitem {S\_BLOCK}, \hyperpage{270}
+    \subitem {set\_bit}, \hyperpage{277}
+    \subitem {T\_BLOCK}, \hyperpage{271}
+    \subitem {vanish\_rows}, \hyperpage{277}
+    \subitem {Z\_BLOCK}, \hyperpage{271}
+  \item {block\_get}
+    \subitem {back\_for\_model.c}, \hyperpage{262}
+    \subitem {back\_for\_model.h}, \hyperpage{271}
+  \item {block\_text}
+    \subitem {brick}, \hyperpage{19}
+  \item {body}
+    \subitem {SnakeImpl}, \hyperpage{54}
+  \item {brick}, \hyperpage{19}
+    \subitem {block\_text}, \hyperpage{19}
+    \subitem {size}, \hyperpage{19}
+    \subitem {texture}, \hyperpage{20}
+    \subitem {x\_coor}, \hyperpage{20}
+    \subitem {x\_vector}, \hyperpage{20}
+    \subitem {y\_coor}, \hyperpage{20}
+    \subitem {y\_vector}, \hyperpage{20}
+  \item {brick\_t}
+    \subitem {back\_for\_model.h}, \hyperpage{271}
+  \item {build/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.c}, 
+		\hyperpage{224}
+  \item {build/CMakeFiles/3.28.3/CompilerIdCXX/CMakeCXXCompilerId.cpp}, 
+		\hyperpage{238}
+
+  \indexspace
+
+  \item {C\_VERSION}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{233}, \hyperpage{236}
+  \item {CellType}
+    \subitem {enums.hpp}, \hyperpage{66}
+  \item {ChangeDir}
+    \subitem {GameEngine}, \hyperpage{29}
+  \item {cheak\_end}
+    \subitem {back\_for\_model.c}, \hyperpage{262}
+  \item {check\_end}
+    \subitem {back\_for\_model.h}, \hyperpage{272}
+  \item {checkHighScore}
+    \subitem {IRecord}, \hyperpage{43}
+    \subitem {RecordImpl}, \hyperpage{51}
+  \item {clear}
+    \subitem {FieldInp}, \hyperpage{23}
+    \subitem {IField}, \hyperpage{39}
+  \item {clear\_memory}
+    \subitem {back\_for\_model.c}, \hyperpage{262}
+    \subitem {back\_for\_model.h}, \hyperpage{272}
+  \item {clear\_row}
+    \subitem {back\_for\_model.c}, \hyperpage{262}
+  \item {clock}
+    \subitem {TimerImpl}, \hyperpage{55}
+  \item {CMakeCCompilerId.c}
+    \subitem {\_\_has\_include}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{233}, \hyperpage{236}
+    \subitem {ARCHITECTURE\_ID}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{233}, \hyperpage{236}
+    \subitem {C\_VERSION}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{233}, \hyperpage{236}
+    \subitem {COMPILER\_ID}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{233}, \hyperpage{236}
+    \subitem {DEC}, \hyperpage{225}, \hyperpage{228}, \hyperpage{231}, 
+		\hyperpage{234}, \hyperpage{236}
+    \subitem {HEX}, \hyperpage{226}, \hyperpage{228}, \hyperpage{231}, 
+		\hyperpage{234}, \hyperpage{236}
+    \subitem {info\_arch}, \hyperpage{227}, \hyperpage{229}, 
+		\hyperpage{232}, \hyperpage{235}, \hyperpage{237}
+    \subitem {info\_compiler}, \hyperpage{227}, \hyperpage{229}, 
+		\hyperpage{232}, \hyperpage{235}, \hyperpage{237}
+    \subitem {info\_language\_extensions\_default}, \hyperpage{227}, 
+		\hyperpage{229}, \hyperpage{232}, \hyperpage{235}, 
+		\hyperpage{237}
+    \subitem {info\_language\_standard\_default}, \hyperpage{227}, 
+		\hyperpage{230}, \hyperpage{232}, \hyperpage{235}, 
+		\hyperpage{238}
+    \subitem {info\_platform}, \hyperpage{227}, \hyperpage{230}, 
+		\hyperpage{232}, \hyperpage{235}, \hyperpage{238}
+    \subitem {main}, \hyperpage{226}, \hyperpage{229}, \hyperpage{232}, 
+		\hyperpage{234}, \hyperpage{237}
+    \subitem {PLATFORM\_ID}, \hyperpage{226}, \hyperpage{229}, 
+		\hyperpage{231}, \hyperpage{234}, \hyperpage{237}
+    \subitem {STRINGIFY}, \hyperpage{226}, \hyperpage{229}, 
+		\hyperpage{231}, \hyperpage{234}, \hyperpage{237}
+    \subitem {STRINGIFY\_HELPER}, \hyperpage{226}, \hyperpage{229}, 
+		\hyperpage{232}, \hyperpage{234}, \hyperpage{237}
+  \item {CMakeCXXCompilerId.cpp}
+    \subitem {\_\_has\_include}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+    \subitem {ARCHITECTURE\_ID}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+    \subitem {COMPILER\_ID}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+    \subitem {CXX\_STD}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+    \subitem {DEC}, \hyperpage{239}, \hyperpage{242}, \hyperpage{245}, 
+		\hyperpage{248}, \hyperpage{251}
+    \subitem {HEX}, \hyperpage{239}, \hyperpage{242}, \hyperpage{245}, 
+		\hyperpage{248}, \hyperpage{251}
+    \subitem {info\_arch}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+    \subitem {info\_compiler}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+    \subitem {info\_language\_extensions\_default}, \hyperpage{240}, 
+		\hyperpage{243}, \hyperpage{246}, \hyperpage{249}, 
+		\hyperpage{252}
+    \subitem {info\_language\_standard\_default}, \hyperpage{240}, 
+		\hyperpage{243}, \hyperpage{246}, \hyperpage{249}, 
+		\hyperpage{252}
+    \subitem {info\_platform}, \hyperpage{241}, \hyperpage{244}, 
+		\hyperpage{247}, \hyperpage{250}, \hyperpage{253}
+    \subitem {main}, \hyperpage{240}, \hyperpage{243}, \hyperpage{246}, 
+		\hyperpage{249}, \hyperpage{252}
+    \subitem {PLATFORM\_ID}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+    \subitem {STRINGIFY}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+    \subitem {STRINGIFY\_HELPER}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+  \item {cols}
+    \subitem {FieldInp}, \hyperpage{24}
+  \item {COMPILER\_ID}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{233}, \hyperpage{236}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+  \item {constructor\_of\_brick\_t}
+    \subitem {back\_for\_model.c}, \hyperpage{263}
+    \subitem {back\_for\_model.h}, \hyperpage{272}
+  \item {constructor\_of\_field}
+    \subitem {back\_for\_model.c}, \hyperpage{263}
+    \subitem {back\_for\_model.h}, \hyperpage{272}
+  \item {controller.c}
+    \subitem {updateCurrentState}, \hyperpage{260}
+    \subitem {userInput}, \hyperpage{260}
+  \item {controller.cpp}
+    \subitem {updateCurrentState}, \hyperpage{65}
+    \subitem {userInput}, \hyperpage{65}
+  \item {controller.h}
+    \subitem {updateCurrentState}, \hyperpage{58, 59}
+    \subitem {userInput}, \hyperpage{58, 59}
+  \item {currDir}
+    \subitem {SnakeImpl}, \hyperpage{54}
+  \item {CXX\_STD}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+
+  \indexspace
+
+  \item {data}
+    \subitem {FieldInp}, \hyperpage{24}
+  \item {DEAD}
+    \subitem {enums.hpp}, \hyperpage{67}
+  \item {DEC}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{225}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{234}, \hyperpage{236}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+  \item {delay}
+    \subitem {main.c}, \hyperpage{61}
+  \item {delCell}
+    \subitem {IPositionGenerator}, \hyperpage{41}
+    \subitem {PositionGeneratorImpl}, \hyperpage{48}
+  \item {Direction}
+    \subitem {enums.hpp}, \hyperpage{66}
+  \item {DOWN}
+    \subitem {enums.hpp}, \hyperpage{67}
+  \item {Down}
+    \subitem {spec.h}, \hyperpage{257}, \hyperpage{259}
+
+  \indexspace
+
+  \item {EMPTY}
+    \subitem {enums.hpp}, \hyperpage{66}
+  \item {enums.hpp}
+    \subitem {CellType}, \hyperpage{66}
+    \subitem {DEAD}, \hyperpage{67}
+    \subitem {Direction}, \hyperpage{66}
+    \subitem {DOWN}, \hyperpage{67}
+    \subitem {EMPTY}, \hyperpage{66}
+    \subitem {FOOD}, \hyperpage{66}
+    \subitem {game}, \hyperpage{67}
+    \subitem {GROW}, \hyperpage{67}
+    \subitem {LEFT}, \hyperpage{67}
+    \subitem {LIVE}, \hyperpage{67}
+    \subitem {PAUSE}, \hyperpage{67}
+    \subitem {RIGHT}, \hyperpage{67}
+    \subitem {SNAKE}, \hyperpage{66}
+    \subitem {START}, \hyperpage{67}
+    \subitem {UP}, \hyperpage{66}
+    \subitem {WALL}, \hyperpage{66}
+  \item {eyes}
+    \subitem {back\_for\_model.c}, \hyperpage{263}
+    \subitem {back\_for\_model.h}, \hyperpage{273}
+
+  \indexspace
+
+  \item {fall}
+    \subitem {Player Control Functions}, \hyperpage{14}
+  \item {field}, \hyperpage{20}
+    \subitem {game\_field}, \hyperpage{21}
+    \subitem {GameEngine}, \hyperpage{30}
+    \subitem {GameInfo\_t}, \hyperpage{31}
+    \subitem {x\_size}, \hyperpage{21}
+    \subitem {y\_size}, \hyperpage{21}
+  \item {field\_create}
+    \subitem {GameInstance}, \hyperpage{33}
+  \item {field\_t}
+    \subitem {back\_for\_model.h}, \hyperpage{271}
+  \item {FieldInp}, \hyperpage{22}
+    \subitem {clear}, \hyperpage{23}
+    \subitem {cols}, \hyperpage{24}
+    \subitem {data}, \hyperpage{24}
+    \subitem {FieldInp}, \hyperpage{23}
+    \subitem {forView}, \hyperpage{23}
+    \subitem {getCell}, \hyperpage{23}
+    \subitem {getHeight}, \hyperpage{23}
+    \subitem {getWidth}, \hyperpage{23}
+    \subitem {row\_ptrs}, \hyperpage{24}
+    \subitem {rows}, \hyperpage{24}
+    \subitem {setCell}, \hyperpage{23}
+  \item {FOOD}
+    \subitem {enums.hpp}, \hyperpage{66}
+  \item {forView}
+    \subitem {FieldInp}, \hyperpage{23}
+    \subitem {IField}, \hyperpage{39}
+  \item {freeCell}
+    \subitem {PositionGeneratorImpl}, \hyperpage{48}
+
+  \indexspace
+
+  \item {game}, \hyperpage{24}
+    \subitem {enums.hpp}, \hyperpage{67}
+    \subitem {game\_field}, \hyperpage{25}
+    \subitem {high\_score}, \hyperpage{25}
+    \subitem {level}, \hyperpage{25}
+    \subitem {next}, \hyperpage{26}
+    \subitem {now}, \hyperpage{26}
+    \subitem {pause}, \hyperpage{26}
+    \subitem {score}, \hyperpage{26}
+    \subitem {speed}, \hyperpage{26}
+    \subitem {time}, \hyperpage{26}
+  \item {Game Initialization and Termination}, \hyperpage{13}
+    \subitem {init}, \hyperpage{13}
+    \subitem {terminate}, \hyperpage{13}
+  \item {Game State Accessors}, \hyperpage{15}
+    \subitem {get\_model}, \hyperpage{16}
+    \subitem {get\_status}, \hyperpage{16}
+  \item {game/controller.h}, \hyperpage{57, 58}
+  \item {game/main.c}, \hyperpage{60}
+  \item {game/main.h}, \hyperpage{63, 64}
+  \item {game\_config}, \hyperpage{27}
+    \subitem {h}, \hyperpage{27}
+    \subitem {snakeHead}, \hyperpage{27}
+    \subitem {timerFast}, \hyperpage{27}
+    \subitem {timerSlow}, \hyperpage{27}
+    \subitem {w}, \hyperpage{27}
+  \item {game\_config.hpp}
+    \subitem {t\_game\_config}, \hyperpage{70}
+  \item {game\_field}
+    \subitem {field}, \hyperpage{21}
+    \subitem {game}, \hyperpage{25}
+  \item {game\_state.hpp}
+    \subitem {t\_GameState}, \hyperpage{71}
+  \item {game\_suite}
+    \subitem {main.c}, \hyperpage{61}
+  \item {game\_t}
+    \subitem {model.h}, \hyperpage{281}
+  \item {GameEngine}, \hyperpage{28}
+    \subitem {ChangeDir}, \hyperpage{29}
+    \subitem {field}, \hyperpage{30}
+    \subitem {GameEngine}, \hyperpage{29}
+    \subitem {generator}, \hyperpage{30}
+    \subitem {getHighScore}, \hyperpage{29}
+    \subitem {getLevel}, \hyperpage{29}
+    \subitem {GetModel}, \hyperpage{29}
+    \subitem {getScore}, \hyperpage{29}
+    \subitem {getSpeed}, \hyperpage{29}
+    \subitem {initVar}, \hyperpage{30}
+    \subitem {lastFoodPos}, \hyperpage{30}
+    \subitem {record}, \hyperpage{30}
+    \subitem {rules}, \hyperpage{30}
+    \subitem {SetState}, \hyperpage{30}
+    \subitem {snake}, \hyperpage{30}
+    \subitem {state}, \hyperpage{30}
+    \subitem {update}, \hyperpage{30}
+  \item {GameInfo\_t}, \hyperpage{31}
+    \subitem {field}, \hyperpage{31}
+    \subitem {high\_score}, \hyperpage{31}
+    \subitem {level}, \hyperpage{32}
+    \subitem {next}, \hyperpage{32}
+    \subitem {pause}, \hyperpage{32}
+    \subitem {score}, \hyperpage{32}
+    \subitem {spec.h}, \hyperpage{256}, \hyperpage{258}
+    \subitem {speed}, \hyperpage{32}
+  \item {GameInstance}, \hyperpage{32}
+    \subitem {field\_create}, \hyperpage{33}
+    \subitem {GameInstance}, \hyperpage{33}
+    \subitem {get\_game}, \hyperpage{33}
+    \subitem {GoGoFast}, \hyperpage{34}
+    \subitem {i}, \hyperpage{35}
+    \subitem {init}, \hyperpage{34}
+    \subitem {inst}, \hyperpage{35}
+    \subitem {isGamePause}, \hyperpage{35}
+    \subitem {isGameReady}, \hyperpage{35}
+    \subitem {left}, \hyperpage{34}
+    \subitem {pause}, \hyperpage{34}
+    \subitem {position\_generate\_create}, \hyperpage{34}
+    \subitem {record\_create}, \hyperpage{34}
+    \subitem {right}, \hyperpage{34}
+    \subitem {rule\_create}, \hyperpage{34}
+    \subitem {snake\_create}, \hyperpage{34}
+    \subitem {terminate}, \hyperpage{34}
+    \subitem {timer}, \hyperpage{35}
+    \subitem {timer\_create}, \hyperpage{35}
+  \item {GameRulesImpl}, \hyperpage{36}
+    \subitem {Judge}, \hyperpage{36}
+  \item {GameState}, \hyperpage{37}
+    \subitem {high\_score}, \hyperpage{37}
+    \subitem {level}, \hyperpage{37}
+    \subitem {score}, \hyperpage{37}
+    \subitem {speed}, \hyperpage{37}
+    \subitem {state}, \hyperpage{38}
+  \item {generatePosForCell}
+    \subitem {IPositionGenerator}, \hyperpage{41}
+    \subitem {PositionGeneratorImpl}, \hyperpage{48}
+  \item {generator}
+    \subitem {GameEngine}, \hyperpage{30}
+  \item {get\_bit}
+    \subitem {back\_for\_model.c}, \hyperpage{264}
+    \subitem {back\_for\_model.h}, \hyperpage{273}
+  \item {get\_game}
+    \subitem {GameInstance}, \hyperpage{33}
+  \item {get\_high\_score}
+    \subitem {back\_for\_model.c}, \hyperpage{264}
+    \subitem {back\_for\_model.h}, \hyperpage{274}
+  \item {get\_level}
+    \subitem {back\_for\_model.c}, \hyperpage{264}
+    \subitem {back\_for\_model.h}, \hyperpage{274}
+  \item {get\_model}
+    \subitem {Game State Accessors}, \hyperpage{16}
+  \item {get\_score}
+    \subitem {back\_for\_model.c}, \hyperpage{264}
+    \subitem {back\_for\_model.h}, \hyperpage{274}
+  \item {get\_status}
+    \subitem {Game State Accessors}, \hyperpage{16}
+  \item {get\_texture}
+    \subitem {back\_for\_model.c}, \hyperpage{265}
+    \subitem {back\_for\_model.h}, \hyperpage{274}
+  \item {getCell}
+    \subitem {FieldInp}, \hyperpage{23}
+    \subitem {IField}, \hyperpage{39}
+  \item {getHead}
+    \subitem {ISnake}, \hyperpage{44}
+    \subitem {SnakeImpl}, \hyperpage{53}
+  \item {getHeight}
+    \subitem {FieldInp}, \hyperpage{23}
+    \subitem {IField}, \hyperpage{39}
+  \item {getHighScore}
+    \subitem {GameEngine}, \hyperpage{29}
+    \subitem {IRecord}, \hyperpage{43}
+    \subitem {RecordImpl}, \hyperpage{51}
+  \item {getLevel}
+    \subitem {GameEngine}, \hyperpage{29}
+  \item {GetModel}
+    \subitem {GameEngine}, \hyperpage{29}
+  \item {getScore}
+    \subitem {GameEngine}, \hyperpage{29}
+  \item {getSegments}
+    \subitem {ISnake}, \hyperpage{44}
+    \subitem {SnakeImpl}, \hyperpage{53}
+  \item {getSize}
+    \subitem {IPositionGenerator}, \hyperpage{42}
+    \subitem {PositionGeneratorImpl}, \hyperpage{48}
+  \item {getSpeed}
+    \subitem {GameEngine}, \hyperpage{29}
+  \item {getTail}
+    \subitem {ISnake}, \hyperpage{44}
+    \subitem {SnakeImpl}, \hyperpage{53}
+  \item {getTimeFast}
+    \subitem {ITimer}, \hyperpage{45}
+    \subitem {TimerImpl}, \hyperpage{56}
+  \item {getTimer}
+    \subitem {ITimer}, \hyperpage{45}
+    \subitem {TimerImpl}, \hyperpage{56}
+  \item {getTimeSlow}
+    \subitem {ITimer}, \hyperpage{46}
+    \subitem {TimerImpl}, \hyperpage{56}
+  \item {getWidth}
+    \subitem {FieldInp}, \hyperpage{23}
+    \subitem {IField}, \hyperpage{39}
+  \item {GoGoFast}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {grov}
+    \subitem {ISnake}, \hyperpage{44}
+    \subitem {SnakeImpl}, \hyperpage{53}
+  \item {GROW}
+    \subitem {enums.hpp}, \hyperpage{67}
+
+  \indexspace
+
+  \item {h}
+    \subitem {game\_config}, \hyperpage{27}
+  \item {HEX}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{226}, \hyperpage{228}, 
+		\hyperpage{231}, \hyperpage{234}, \hyperpage{236}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+  \item {high\_score}
+    \subitem {game}, \hyperpage{25}
+    \subitem {GameInfo\_t}, \hyperpage{31}
+    \subitem {GameState}, \hyperpage{37}
+  \item {HighScore}
+    \subitem {RecordImpl}, \hyperpage{51}
+
+  \indexspace
+
+  \item {i}
+    \subitem {GameInstance}, \hyperpage{35}
+  \item {I\_BLOCK}
+    \subitem {back\_for\_model.h}, \hyperpage{270}
+  \item {IField}, \hyperpage{38}
+    \subitem {\texorpdfstring{$\sim$}{\string~}IField}, \hyperpage{38}
+    \subitem {clear}, \hyperpage{39}
+    \subitem {forView}, \hyperpage{39}
+    \subitem {getCell}, \hyperpage{39}
+    \subitem {getHeight}, \hyperpage{39}
+    \subitem {getWidth}, \hyperpage{39}
+    \subitem {setCell}, \hyperpage{39}
+  \item {IGameRules}, \hyperpage{40}
+    \subitem {\texorpdfstring{$\sim$}{\string~}IGameRules}, 
+		\hyperpage{40}
+    \subitem {Judge}, \hyperpage{40}
+  \item {info\_arch}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{227}, \hyperpage{229}, 
+		\hyperpage{232}, \hyperpage{235}, \hyperpage{237}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+  \item {info\_compiler}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{227}, \hyperpage{229}, 
+		\hyperpage{232}, \hyperpage{235}, \hyperpage{237}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+  \item {info\_language\_extensions\_default}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{227}, \hyperpage{229}, 
+		\hyperpage{232}, \hyperpage{235}, \hyperpage{237}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+  \item {info\_language\_standard\_default}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{227}, \hyperpage{230}, 
+		\hyperpage{232}, \hyperpage{235}, \hyperpage{238}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+  \item {info\_platform}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{227}, \hyperpage{230}, 
+		\hyperpage{232}, \hyperpage{235}, \hyperpage{238}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{241}, \hyperpage{244}, 
+		\hyperpage{247}, \hyperpage{250}, \hyperpage{253}
+  \item {init}
+    \subitem {Game Initialization and Termination}, \hyperpage{13}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {initVar}
+    \subitem {GameEngine}, \hyperpage{30}
+  \item {inst}
+    \subitem {GameInstance}, \hyperpage{35}
+  \item {IPositionGenerator}, \hyperpage{41}
+    \subitem {\texorpdfstring{$\sim$}{\string~}IPositionGenerator}, 
+		\hyperpage{41}
+    \subitem {addCell}, \hyperpage{41}
+    \subitem {delCell}, \hyperpage{41}
+    \subitem {generatePosForCell}, \hyperpage{41}
+    \subitem {getSize}, \hyperpage{42}
+  \item {IRecord}, \hyperpage{42}
+    \subitem {\texorpdfstring{$\sim$}{\string~}IRecord}, \hyperpage{42}
+    \subitem {checkHighScore}, \hyperpage{43}
+    \subitem {getHighScore}, \hyperpage{43}
+    \subitem {writeHighScore}, \hyperpage{43}
+  \item {isGamePause}
+    \subitem {GameInstance}, \hyperpage{35}
+  \item {isGameReady}
+    \subitem {GameInstance}, \hyperpage{35}
+  \item {ISnake}, \hyperpage{43}
+    \subitem {\texorpdfstring{$\sim$}{\string~}ISnake}, \hyperpage{44}
+    \subitem {getHead}, \hyperpage{44}
+    \subitem {getSegments}, \hyperpage{44}
+    \subitem {getTail}, \hyperpage{44}
+    \subitem {grov}, \hyperpage{44}
+    \subitem {move}, \hyperpage{44}
+    \subitem {setDir}, \hyperpage{44}
+  \item {ITimer}, \hyperpage{45}
+    \subitem {\texorpdfstring{$\sim$}{\string~}ITimer}, \hyperpage{45}
+    \subitem {areYouReadySon}, \hyperpage{45}
+    \subitem {getTimeFast}, \hyperpage{45}
+    \subitem {getTimer}, \hyperpage{45}
+    \subitem {getTimeSlow}, \hyperpage{46}
+    \subitem {setTime}, \hyperpage{46}
+
+  \indexspace
+
+  \item {J\_BLOCK}
+    \subitem {back\_for\_model.h}, \hyperpage{270}
+  \item {Judge}
+    \subitem {GameRulesImpl}, \hyperpage{36}
+    \subitem {IGameRules}, \hyperpage{40}
+
+  \indexspace
+
+  \item {L\_BLOCK}
+    \subitem {back\_for\_model.h}, \hyperpage{270}
+  \item {lastFoodPos}
+    \subitem {GameEngine}, \hyperpage{30}
+  \item {lastUpdate}
+    \subitem {TimerImpl}, \hyperpage{56}
+  \item {LEFT}
+    \subitem {enums.hpp}, \hyperpage{67}
+  \item {Left}
+    \subitem {spec.h}, \hyperpage{257}, \hyperpage{259}
+  \item {left}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {level}
+    \subitem {game}, \hyperpage{25}
+    \subitem {GameInfo\_t}, \hyperpage{32}
+    \subitem {GameState}, \hyperpage{37}
+  \item {linux}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {LIVE}
+    \subitem {enums.hpp}, \hyperpage{67}
+
+  \indexspace
+
+  \item {main}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{226}, \hyperpage{229}, 
+		\hyperpage{232}, \hyperpage{234}, \hyperpage{237}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+    \subitem {main.c}, \hyperpage{60, 61}
+  \item {main.c}
+    \subitem {delay}, \hyperpage{61}
+    \subitem {game\_suite}, \hyperpage{61}
+    \subitem {main}, \hyperpage{60, 61}
+    \subitem {START\_TEST}, \hyperpage{62}
+  \item {moc\_Engine.cpp}
+    \subitem {Q\_CONSTINIT}, \hyperpage{220}, \hyperpage{222}
+    \subitem {qt\_meta\_data\_QtWindow}, \hyperpage{220}, 
+		\hyperpage{223}
+    \subitem {QT\_MOC\_LITERAL}, \hyperpage{220}, \hyperpage{222}
+  \item {moc\_Instance.cpp}
+    \subitem {Q\_CONSTINIT}, \hyperpage{85}, \hyperpage{88}
+    \subitem {qt\_meta\_data\_QtInstance}, \hyperpage{86}, 
+		\hyperpage{89}
+    \subitem {QT\_MOC\_LITERAL}, \hyperpage{85}, \hyperpage{88}
+  \item {moc\_predefs.h}
+    \subitem {\_GNU\_SOURCE}, \hyperpage{147}, \hyperpage{211}
+    \subitem {\_LP64}, \hyperpage{147}, \hyperpage{211}
+    \subitem {\_STDC\_PREDEF\_H}, \hyperpage{147}, \hyperpage{211}
+    \subitem {\_\_ATOMIC\_ACQUIRE}, \hyperpage{100}, \hyperpage{164}
+    \subitem {\_\_ATOMIC\_ACQ\_REL}, \hyperpage{100}, \hyperpage{163}
+    \subitem {\_\_ATOMIC\_CONSUME}, \hyperpage{100}, \hyperpage{164}
+    \subitem {\_\_ATOMIC\_HLE\_ACQUIRE}, \hyperpage{100}, 
+		\hyperpage{164}
+    \subitem {\_\_ATOMIC\_HLE\_RELEASE}, \hyperpage{100}, 
+		\hyperpage{164}
+    \subitem {\_\_ATOMIC\_RELAXED}, \hyperpage{100}, \hyperpage{164}
+    \subitem {\_\_ATOMIC\_RELEASE}, \hyperpage{100}, \hyperpage{164}
+    \subitem {\_\_ATOMIC\_SEQ\_CST}, \hyperpage{100}, \hyperpage{164}
+    \subitem {\_\_BFLT16\_DECIMAL\_DIG\_\_}, \hyperpage{100}, 
+		\hyperpage{164}
+    \subitem {\_\_BFLT16\_DENORM\_MIN\_\_}, \hyperpage{100}, 
+		\hyperpage{164}
+    \subitem {\_\_BFLT16\_DIG\_\_}, \hyperpage{101}, \hyperpage{164}
+    \subitem {\_\_BFLT16\_EPSILON\_\_}, \hyperpage{101}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_HAS\_DENORM\_\_}, \hyperpage{101}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_HAS\_INFINITY\_\_}, \hyperpage{101}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_HAS\_QUIET\_NAN\_\_}, \hyperpage{101}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_IS\_IEC\_60559\_\_}, \hyperpage{101}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_MANT\_DIG\_\_}, \hyperpage{101}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_MAX\_10\_EXP\_\_}, \hyperpage{101}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_MAX\_EXP\_\_}, \hyperpage{101}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_MAX\_\_}, \hyperpage{101}, \hyperpage{165}
+    \subitem {\_\_BFLT16\_MIN\_10\_EXP\_\_}, \hyperpage{102}, 
+		\hyperpage{165}
+    \subitem {\_\_BFLT16\_MIN\_EXP\_\_}, \hyperpage{102}, 
+		\hyperpage{166}
+    \subitem {\_\_BFLT16\_MIN\_\_}, \hyperpage{102}, \hyperpage{166}
+    \subitem {\_\_BFLT16\_NORM\_MAX\_\_}, \hyperpage{102}, 
+		\hyperpage{166}
+    \subitem {\_\_BIGGEST\_ALIGNMENT\_\_}, \hyperpage{102}, 
+		\hyperpage{166}
+    \subitem {\_\_BYTE\_ORDER\_\_}, \hyperpage{102}, \hyperpage{166}
+    \subitem {\_\_CET\_\_}, \hyperpage{102}, \hyperpage{166}
+    \subitem {\_\_CHAR16\_TYPE\_\_}, \hyperpage{102}, \hyperpage{166}
+    \subitem {\_\_CHAR32\_TYPE\_\_}, \hyperpage{102}, \hyperpage{166}
+    \subitem {\_\_CHAR8\_TYPE\_\_}, \hyperpage{102}, \hyperpage{166}
+    \subitem {\_\_CHAR\_BIT\_\_}, \hyperpage{103}, \hyperpage{166}
+    \subitem {\_\_DBL\_DECIMAL\_DIG\_\_}, \hyperpage{109}, 
+		\hyperpage{173}
+    \subitem {\_\_DBL\_DENORM\_MIN\_\_}, \hyperpage{109}, 
+		\hyperpage{173}
+    \subitem {\_\_DBL\_DIG\_\_}, \hyperpage{110}, \hyperpage{173}
+    \subitem {\_\_DBL\_EPSILON\_\_}, \hyperpage{110}, \hyperpage{174}
+    \subitem {\_\_DBL\_HAS\_DENORM\_\_}, \hyperpage{110}, 
+		\hyperpage{174}
+    \subitem {\_\_DBL\_HAS\_INFINITY\_\_}, \hyperpage{110}, 
+		\hyperpage{174}
+    \subitem {\_\_DBL\_HAS\_QUIET\_NAN\_\_}, \hyperpage{110}, 
+		\hyperpage{174}
+    \subitem {\_\_DBL\_IS\_IEC\_60559\_\_}, \hyperpage{110}, 
+		\hyperpage{174}
+    \subitem {\_\_DBL\_MANT\_DIG\_\_}, \hyperpage{110}, \hyperpage{174}
+    \subitem {\_\_DBL\_MAX\_10\_EXP\_\_}, \hyperpage{110}, 
+		\hyperpage{174}
+    \subitem {\_\_DBL\_MAX\_EXP\_\_}, \hyperpage{110}, \hyperpage{174}
+    \subitem {\_\_DBL\_MAX\_\_}, \hyperpage{110}, \hyperpage{174}
+    \subitem {\_\_DBL\_MIN\_10\_EXP\_\_}, \hyperpage{111}, 
+		\hyperpage{174}
+    \subitem {\_\_DBL\_MIN\_EXP\_\_}, \hyperpage{111}, \hyperpage{175}
+    \subitem {\_\_DBL\_MIN\_\_}, \hyperpage{111}, \hyperpage{175}
+    \subitem {\_\_DBL\_NORM\_MAX\_\_}, \hyperpage{111}, \hyperpage{175}
+    \subitem {\_\_DEC128\_EPSILON\_\_}, \hyperpage{111}, 
+		\hyperpage{175}
+    \subitem {\_\_DEC128\_MANT\_DIG\_\_}, \hyperpage{111}, 
+		\hyperpage{175}
+    \subitem {\_\_DEC128\_MAX\_EXP\_\_}, \hyperpage{111}, 
+		\hyperpage{175}
+    \subitem {\_\_DEC128\_MAX\_\_}, \hyperpage{111}, \hyperpage{175}
+    \subitem {\_\_DEC128\_MIN\_EXP\_\_}, \hyperpage{111}, 
+		\hyperpage{175}
+    \subitem {\_\_DEC128\_MIN\_\_}, \hyperpage{111}, \hyperpage{175}
+    \subitem {\_\_DEC128\_SUBNORMAL\_MIN\_\_}, \hyperpage{112}, 
+		\hyperpage{175}
+    \subitem {\_\_DEC32\_EPSILON\_\_}, \hyperpage{112}, \hyperpage{176}
+    \subitem {\_\_DEC32\_MANT\_DIG\_\_}, \hyperpage{112}, 
+		\hyperpage{176}
+    \subitem {\_\_DEC32\_MAX\_EXP\_\_}, \hyperpage{112}, 
+		\hyperpage{176}
+    \subitem {\_\_DEC32\_MAX\_\_}, \hyperpage{112}, \hyperpage{176}
+    \subitem {\_\_DEC32\_MIN\_EXP\_\_}, \hyperpage{112}, 
+		\hyperpage{176}
+    \subitem {\_\_DEC32\_MIN\_\_}, \hyperpage{112}, \hyperpage{176}
+    \subitem {\_\_DEC32\_SUBNORMAL\_MIN\_\_}, \hyperpage{112}, 
+		\hyperpage{176}
+    \subitem {\_\_DEC64\_EPSILON\_\_}, \hyperpage{112}, \hyperpage{176}
+    \subitem {\_\_DEC64\_MANT\_DIG\_\_}, \hyperpage{112}, 
+		\hyperpage{176}
+    \subitem {\_\_DEC64\_MAX\_EXP\_\_}, \hyperpage{113}, 
+		\hyperpage{177}
+    \subitem {\_\_DEC64\_MAX\_\_}, \hyperpage{113}, \hyperpage{176}
+    \subitem {\_\_DEC64\_MIN\_EXP\_\_}, \hyperpage{113}, 
+		\hyperpage{177}
+    \subitem {\_\_DEC64\_MIN\_\_}, \hyperpage{113}, \hyperpage{177}
+    \subitem {\_\_DEC64\_SUBNORMAL\_MIN\_\_}, \hyperpage{113}, 
+		\hyperpage{177}
+    \subitem {\_\_DECIMAL\_BID\_FORMAT\_\_}, \hyperpage{113}, 
+		\hyperpage{177}
+    \subitem {\_\_DECIMAL\_DIG\_\_}, \hyperpage{113}, \hyperpage{177}
+    \subitem {\_\_DEC\_EVAL\_METHOD\_\_}, \hyperpage{113}, 
+		\hyperpage{177}
+    \subitem {\_\_DEPRECATED}, \hyperpage{113}, \hyperpage{177}
+    \subitem {\_\_ELF\_\_}, \hyperpage{113}, \hyperpage{177}
+    \subitem {\_\_EXCEPTIONS}, \hyperpage{114}, \hyperpage{177}
+    \subitem {\_\_FINITE\_MATH\_ONLY\_\_}, \hyperpage{114}, 
+		\hyperpage{178}
+    \subitem {\_\_FLOAT\_WORD\_ORDER\_\_}, \hyperpage{114}, 
+		\hyperpage{178}
+    \subitem {\_\_FLT128\_DECIMAL\_DIG\_\_}, \hyperpage{114}, 
+		\hyperpage{178}
+    \subitem {\_\_FLT128\_DENORM\_MIN\_\_}, \hyperpage{114}, 
+		\hyperpage{178}
+    \subitem {\_\_FLT128\_DIG\_\_}, \hyperpage{114}, \hyperpage{178}
+    \subitem {\_\_FLT128\_EPSILON\_\_}, \hyperpage{114}, 
+		\hyperpage{178}
+    \subitem {\_\_FLT128\_HAS\_DENORM\_\_}, \hyperpage{114}, 
+		\hyperpage{178}
+    \subitem {\_\_FLT128\_HAS\_INFINITY\_\_}, \hyperpage{114}, 
+		\hyperpage{178}
+    \subitem {\_\_FLT128\_HAS\_QUIET\_NAN\_\_}, \hyperpage{114}, 
+		\hyperpage{178}
+    \subitem {\_\_FLT128\_IS\_IEC\_60559\_\_}, \hyperpage{115}, 
+		\hyperpage{178}
+    \subitem {\_\_FLT128\_MANT\_DIG\_\_}, \hyperpage{115}, 
+		\hyperpage{179}
+    \subitem {\_\_FLT128\_MAX\_10\_EXP\_\_}, \hyperpage{115}, 
+		\hyperpage{179}
+    \subitem {\_\_FLT128\_MAX\_EXP\_\_}, \hyperpage{115}, 
+		\hyperpage{179}
+    \subitem {\_\_FLT128\_MAX\_\_}, \hyperpage{115}, \hyperpage{179}
+    \subitem {\_\_FLT128\_MIN\_10\_EXP\_\_}, \hyperpage{115}, 
+		\hyperpage{179}
+    \subitem {\_\_FLT128\_MIN\_EXP\_\_}, \hyperpage{115}, 
+		\hyperpage{179}
+    \subitem {\_\_FLT128\_MIN\_\_}, \hyperpage{115}, \hyperpage{179}
+    \subitem {\_\_FLT128\_NORM\_MAX\_\_}, \hyperpage{115}, 
+		\hyperpage{179}
+    \subitem {\_\_FLT16\_DECIMAL\_DIG\_\_}, \hyperpage{115}, 
+		\hyperpage{179}
+    \subitem {\_\_FLT16\_DENORM\_MIN\_\_}, \hyperpage{116}, 
+		\hyperpage{179}
+    \subitem {\_\_FLT16\_DIG\_\_}, \hyperpage{116}, \hyperpage{180}
+    \subitem {\_\_FLT16\_EPSILON\_\_}, \hyperpage{116}, \hyperpage{180}
+    \subitem {\_\_FLT16\_HAS\_DENORM\_\_}, \hyperpage{116}, 
+		\hyperpage{180}
+    \subitem {\_\_FLT16\_HAS\_INFINITY\_\_}, \hyperpage{116}, 
+		\hyperpage{180}
+    \subitem {\_\_FLT16\_HAS\_QUIET\_NAN\_\_}, \hyperpage{116}, 
+		\hyperpage{180}
+    \subitem {\_\_FLT16\_IS\_IEC\_60559\_\_}, \hyperpage{116}, 
+		\hyperpage{180}
+    \subitem {\_\_FLT16\_MANT\_DIG\_\_}, \hyperpage{116}, 
+		\hyperpage{180}
+    \subitem {\_\_FLT16\_MAX\_10\_EXP\_\_}, \hyperpage{116}, 
+		\hyperpage{180}
+    \subitem {\_\_FLT16\_MAX\_EXP\_\_}, \hyperpage{117}, 
+		\hyperpage{180}
+    \subitem {\_\_FLT16\_MAX\_\_}, \hyperpage{116}, \hyperpage{180}
+    \subitem {\_\_FLT16\_MIN\_10\_EXP\_\_}, \hyperpage{117}, 
+		\hyperpage{181}
+    \subitem {\_\_FLT16\_MIN\_EXP\_\_}, \hyperpage{117}, 
+		\hyperpage{181}
+    \subitem {\_\_FLT16\_MIN\_\_}, \hyperpage{117}, \hyperpage{181}
+    \subitem {\_\_FLT16\_NORM\_MAX\_\_}, \hyperpage{117}, 
+		\hyperpage{181}
+    \subitem {\_\_FLT32X\_DECIMAL\_DIG\_\_}, \hyperpage{119}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_DENORM\_MIN\_\_}, \hyperpage{119}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_DIG\_\_}, \hyperpage{119}, \hyperpage{183}
+    \subitem {\_\_FLT32X\_EPSILON\_\_}, \hyperpage{119}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_HAS\_DENORM\_\_}, \hyperpage{119}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_HAS\_INFINITY\_\_}, \hyperpage{119}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_HAS\_QUIET\_NAN\_\_}, \hyperpage{119}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_IS\_IEC\_60559\_\_}, \hyperpage{119}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_MANT\_DIG\_\_}, \hyperpage{119}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_MAX\_10\_EXP\_\_}, \hyperpage{120}, 
+		\hyperpage{183}
+    \subitem {\_\_FLT32X\_MAX\_EXP\_\_}, \hyperpage{120}, 
+		\hyperpage{184}
+    \subitem {\_\_FLT32X\_MAX\_\_}, \hyperpage{120}, \hyperpage{184}
+    \subitem {\_\_FLT32X\_MIN\_10\_EXP\_\_}, \hyperpage{120}, 
+		\hyperpage{184}
+    \subitem {\_\_FLT32X\_MIN\_EXP\_\_}, \hyperpage{120}, 
+		\hyperpage{184}
+    \subitem {\_\_FLT32X\_MIN\_\_}, \hyperpage{120}, \hyperpage{184}
+    \subitem {\_\_FLT32X\_NORM\_MAX\_\_}, \hyperpage{120}, 
+		\hyperpage{184}
+    \subitem {\_\_FLT32\_DECIMAL\_DIG\_\_}, \hyperpage{117}, 
+		\hyperpage{181}
+    \subitem {\_\_FLT32\_DENORM\_MIN\_\_}, \hyperpage{117}, 
+		\hyperpage{181}
+    \subitem {\_\_FLT32\_DIG\_\_}, \hyperpage{117}, \hyperpage{181}
+    \subitem {\_\_FLT32\_EPSILON\_\_}, \hyperpage{117}, \hyperpage{181}
+    \subitem {\_\_FLT32\_HAS\_DENORM\_\_}, \hyperpage{117}, 
+		\hyperpage{181}
+    \subitem {\_\_FLT32\_HAS\_INFINITY\_\_}, \hyperpage{118}, 
+		\hyperpage{181}
+    \subitem {\_\_FLT32\_HAS\_QUIET\_NAN\_\_}, \hyperpage{118}, 
+		\hyperpage{182}
+    \subitem {\_\_FLT32\_IS\_IEC\_60559\_\_}, \hyperpage{118}, 
+		\hyperpage{182}
+    \subitem {\_\_FLT32\_MANT\_DIG\_\_}, \hyperpage{118}, 
+		\hyperpage{182}
+    \subitem {\_\_FLT32\_MAX\_10\_EXP\_\_}, \hyperpage{118}, 
+		\hyperpage{182}
+    \subitem {\_\_FLT32\_MAX\_EXP\_\_}, \hyperpage{118}, 
+		\hyperpage{182}
+    \subitem {\_\_FLT32\_MAX\_\_}, \hyperpage{118}, \hyperpage{182}
+    \subitem {\_\_FLT32\_MIN\_10\_EXP\_\_}, \hyperpage{118}, 
+		\hyperpage{182}
+    \subitem {\_\_FLT32\_MIN\_EXP\_\_}, \hyperpage{118}, 
+		\hyperpage{182}
+    \subitem {\_\_FLT32\_MIN\_\_}, \hyperpage{118}, \hyperpage{182}
+    \subitem {\_\_FLT32\_NORM\_MAX\_\_}, \hyperpage{119}, 
+		\hyperpage{182}
+    \subitem {\_\_FLT64X\_DECIMAL\_DIG\_\_}, \hyperpage{122}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT64X\_DENORM\_MIN\_\_}, \hyperpage{122}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT64X\_DIG\_\_}, \hyperpage{122}, \hyperpage{186}
+    \subitem {\_\_FLT64X\_EPSILON\_\_}, \hyperpage{122}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT64X\_HAS\_DENORM\_\_}, \hyperpage{122}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT64X\_HAS\_INFINITY\_\_}, \hyperpage{122}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT64X\_HAS\_QUIET\_NAN\_\_}, \hyperpage{122}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT64X\_IS\_IEC\_60559\_\_}, \hyperpage{123}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT64X\_MANT\_DIG\_\_}, \hyperpage{123}, 
+		\hyperpage{187}
+    \subitem {\_\_FLT64X\_MAX\_10\_EXP\_\_}, \hyperpage{123}, 
+		\hyperpage{187}
+    \subitem {\_\_FLT64X\_MAX\_EXP\_\_}, \hyperpage{123}, 
+		\hyperpage{187}
+    \subitem {\_\_FLT64X\_MAX\_\_}, \hyperpage{123}, \hyperpage{187}
+    \subitem {\_\_FLT64X\_MIN\_10\_EXP\_\_}, \hyperpage{123}, 
+		\hyperpage{187}
+    \subitem {\_\_FLT64X\_MIN\_EXP\_\_}, \hyperpage{123}, 
+		\hyperpage{187}
+    \subitem {\_\_FLT64X\_MIN\_\_}, \hyperpage{123}, \hyperpage{187}
+    \subitem {\_\_FLT64X\_NORM\_MAX\_\_}, \hyperpage{123}, 
+		\hyperpage{187}
+    \subitem {\_\_FLT64\_DECIMAL\_DIG\_\_}, \hyperpage{120}, 
+		\hyperpage{184}
+    \subitem {\_\_FLT64\_DENORM\_MIN\_\_}, \hyperpage{120}, 
+		\hyperpage{184}
+    \subitem {\_\_FLT64\_DIG\_\_}, \hyperpage{120}, \hyperpage{184}
+    \subitem {\_\_FLT64\_EPSILON\_\_}, \hyperpage{121}, \hyperpage{184}
+    \subitem {\_\_FLT64\_HAS\_DENORM\_\_}, \hyperpage{121}, 
+		\hyperpage{185}
+    \subitem {\_\_FLT64\_HAS\_INFINITY\_\_}, \hyperpage{121}, 
+		\hyperpage{185}
+    \subitem {\_\_FLT64\_HAS\_QUIET\_NAN\_\_}, \hyperpage{121}, 
+		\hyperpage{185}
+    \subitem {\_\_FLT64\_IS\_IEC\_60559\_\_}, \hyperpage{121}, 
+		\hyperpage{185}
+    \subitem {\_\_FLT64\_MANT\_DIG\_\_}, \hyperpage{121}, 
+		\hyperpage{185}
+    \subitem {\_\_FLT64\_MAX\_10\_EXP\_\_}, \hyperpage{121}, 
+		\hyperpage{185}
+    \subitem {\_\_FLT64\_MAX\_EXP\_\_}, \hyperpage{121}, 
+		\hyperpage{185}
+    \subitem {\_\_FLT64\_MAX\_\_}, \hyperpage{121}, \hyperpage{185}
+    \subitem {\_\_FLT64\_MIN\_10\_EXP\_\_}, \hyperpage{121}, 
+		\hyperpage{185}
+    \subitem {\_\_FLT64\_MIN\_EXP\_\_}, \hyperpage{122}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT64\_MIN\_\_}, \hyperpage{122}, \hyperpage{185}
+    \subitem {\_\_FLT64\_NORM\_MAX\_\_}, \hyperpage{122}, 
+		\hyperpage{186}
+    \subitem {\_\_FLT\_DECIMAL\_DIG\_\_}, \hyperpage{123}, 
+		\hyperpage{187}
+    \subitem {\_\_FLT\_DENORM\_MIN\_\_}, \hyperpage{124}, 
+		\hyperpage{187}
+    \subitem {\_\_FLT\_DIG\_\_}, \hyperpage{124}, \hyperpage{188}
+    \subitem {\_\_FLT\_EPSILON\_\_}, \hyperpage{124}, \hyperpage{188}
+    \subitem {\_\_FLT\_EVAL\_METHOD\_TS\_18661\_3\_\_}, \hyperpage{124}, 
+		\hyperpage{188}
+    \subitem {\_\_FLT\_EVAL\_METHOD\_\_}, \hyperpage{124}, 
+		\hyperpage{188}
+    \subitem {\_\_FLT\_HAS\_DENORM\_\_}, \hyperpage{124}, 
+		\hyperpage{188}
+    \subitem {\_\_FLT\_HAS\_INFINITY\_\_}, \hyperpage{124}, 
+		\hyperpage{188}
+    \subitem {\_\_FLT\_HAS\_QUIET\_NAN\_\_}, \hyperpage{124}, 
+		\hyperpage{188}
+    \subitem {\_\_FLT\_IS\_IEC\_60559\_\_}, \hyperpage{124}, 
+		\hyperpage{188}
+    \subitem {\_\_FLT\_MANT\_DIG\_\_}, \hyperpage{124}, \hyperpage{188}
+    \subitem {\_\_FLT\_MAX\_10\_EXP\_\_}, \hyperpage{125}, 
+		\hyperpage{188}
+    \subitem {\_\_FLT\_MAX\_EXP\_\_}, \hyperpage{125}, \hyperpage{189}
+    \subitem {\_\_FLT\_MAX\_\_}, \hyperpage{125}, \hyperpage{189}
+    \subitem {\_\_FLT\_MIN\_10\_EXP\_\_}, \hyperpage{125}, 
+		\hyperpage{189}
+    \subitem {\_\_FLT\_MIN\_EXP\_\_}, \hyperpage{125}, \hyperpage{189}
+    \subitem {\_\_FLT\_MIN\_\_}, \hyperpage{125}, \hyperpage{189}
+    \subitem {\_\_FLT\_NORM\_MAX\_\_}, \hyperpage{125}, \hyperpage{189}
+    \subitem {\_\_FLT\_RADIX\_\_}, \hyperpage{125}, \hyperpage{189}
+    \subitem {\_\_FXSR\_\_}, \hyperpage{125}, \hyperpage{189}
+    \subitem {\_\_GCC\_ASM\_FLAG\_OUTPUTS\_\_}, \hyperpage{125}, 
+		\hyperpage{189}
+    \subitem {\_\_GCC\_ATOMIC\_BOOL\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{189}
+    \subitem {\_\_GCC\_ATOMIC\_CHAR16\_T\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_CHAR32\_T\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_CHAR8\_T\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_CHAR\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_INT\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_LLONG\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_LONG\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_POINTER\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_SHORT\_LOCK\_FREE}, \hyperpage{126}, 
+		\hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_TEST\_AND\_SET\_TRUEVAL}, 
+		\hyperpage{127}, \hyperpage{190}
+    \subitem {\_\_GCC\_ATOMIC\_WCHAR\_T\_LOCK\_FREE}, \hyperpage{127}, 
+		\hyperpage{191}
+    \subitem {\_\_GCC\_CONSTRUCTIVE\_SIZE}, \hyperpage{127}, 
+		\hyperpage{191}
+    \subitem {\_\_GCC\_DESTRUCTIVE\_SIZE}, \hyperpage{127}, 
+		\hyperpage{191}
+    \subitem {\_\_GCC\_HAVE\_DWARF2\_CFI\_ASM}, \hyperpage{127}, 
+		\hyperpage{191}
+    \subitem {\_\_GCC\_HAVE\_SYNC\_COMPARE\_AND\_SWAP\_1}, 
+		\hyperpage{127}, \hyperpage{191}
+    \subitem {\_\_GCC\_HAVE\_SYNC\_COMPARE\_AND\_SWAP\_2}, 
+		\hyperpage{127}, \hyperpage{191}
+    \subitem {\_\_GCC\_HAVE\_SYNC\_COMPARE\_AND\_SWAP\_4}, 
+		\hyperpage{127}, \hyperpage{191}
+    \subitem {\_\_GCC\_HAVE\_SYNC\_COMPARE\_AND\_SWAP\_8}, 
+		\hyperpage{127}, \hyperpage{191}
+    \subitem {\_\_GCC\_IEC\_559}, \hyperpage{127}, \hyperpage{191}
+    \subitem {\_\_GCC\_IEC\_559\_COMPLEX}, \hyperpage{128}, 
+		\hyperpage{191}
+    \subitem {\_\_GLIBCXX\_BITSIZE\_INT\_N\_0}, \hyperpage{128}, 
+		\hyperpage{192}
+    \subitem {\_\_GLIBCXX\_TYPE\_INT\_N\_0}, \hyperpage{128}, 
+		\hyperpage{192}
+    \subitem {\_\_GNUC\_EXECUTION\_CHARSET\_NAME}, \hyperpage{128}, 
+		\hyperpage{192}
+    \subitem {\_\_GNUC\_MINOR\_\_}, \hyperpage{128}, \hyperpage{192}
+    \subitem {\_\_GNUC\_PATCHLEVEL\_\_}, \hyperpage{128}, 
+		\hyperpage{192}
+    \subitem {\_\_GNUC\_STDC\_INLINE\_\_}, \hyperpage{128}, 
+		\hyperpage{192}
+    \subitem {\_\_GNUC\_WIDE\_EXECUTION\_CHARSET\_NAME}, 
+		\hyperpage{128}, \hyperpage{192}
+    \subitem {\_\_GNUC\_\_}, \hyperpage{128}, \hyperpage{192}
+    \subitem {\_\_GNUG\_\_}, \hyperpage{129}, \hyperpage{192}
+    \subitem {\_\_GXX\_ABI\_VERSION}, \hyperpage{129}, \hyperpage{193}
+    \subitem {\_\_GXX\_EXPERIMENTAL\_CXX0X\_\_}, \hyperpage{129}, 
+		\hyperpage{193}
+    \subitem {\_\_GXX\_RTTI}, \hyperpage{129}, \hyperpage{193}
+    \subitem {\_\_GXX\_WEAK\_\_}, \hyperpage{129}, \hyperpage{193}
+    \subitem {\_\_HAVE\_SPECULATION\_SAFE\_VALUE}, \hyperpage{129}, 
+		\hyperpage{193}
+    \subitem {\_\_INT16\_C}, \hyperpage{129}, \hyperpage{193}
+    \subitem {\_\_INT16\_MAX\_\_}, \hyperpage{129}, \hyperpage{193}
+    \subitem {\_\_INT16\_TYPE\_\_}, \hyperpage{129}, \hyperpage{193}
+    \subitem {\_\_INT32\_C}, \hyperpage{129}, \hyperpage{193}
+    \subitem {\_\_INT32\_MAX\_\_}, \hyperpage{130}, \hyperpage{193}
+    \subitem {\_\_INT32\_TYPE\_\_}, \hyperpage{130}, \hyperpage{194}
+    \subitem {\_\_INT64\_C}, \hyperpage{130}, \hyperpage{194}
+    \subitem {\_\_INT64\_MAX\_\_}, \hyperpage{130}, \hyperpage{194}
+    \subitem {\_\_INT64\_TYPE\_\_}, \hyperpage{130}, \hyperpage{194}
+    \subitem {\_\_INT8\_C}, \hyperpage{130}, \hyperpage{194}
+    \subitem {\_\_INT8\_MAX\_\_}, \hyperpage{130}, \hyperpage{194}
+    \subitem {\_\_INT8\_TYPE\_\_}, \hyperpage{130}, \hyperpage{194}
+    \subitem {\_\_INTMAX\_C}, \hyperpage{133}, \hyperpage{197}
+    \subitem {\_\_INTMAX\_MAX\_\_}, \hyperpage{133}, \hyperpage{197}
+    \subitem {\_\_INTMAX\_TYPE\_\_}, \hyperpage{133}, \hyperpage{197}
+    \subitem {\_\_INTMAX\_WIDTH\_\_}, \hyperpage{133}, \hyperpage{197}
+    \subitem {\_\_INTPTR\_MAX\_\_}, \hyperpage{133}, \hyperpage{197}
+    \subitem {\_\_INTPTR\_TYPE\_\_}, \hyperpage{133}, \hyperpage{197}
+    \subitem {\_\_INTPTR\_WIDTH\_\_}, \hyperpage{134}, \hyperpage{197}
+    \subitem {\_\_INT\_FAST16\_MAX\_\_}, \hyperpage{130}, 
+		\hyperpage{194}
+    \subitem {\_\_INT\_FAST16\_TYPE\_\_}, \hyperpage{130}, 
+		\hyperpage{194}
+    \subitem {\_\_INT\_FAST16\_WIDTH\_\_}, \hyperpage{131}, 
+		\hyperpage{194}
+    \subitem {\_\_INT\_FAST32\_MAX\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_FAST32\_TYPE\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_FAST32\_WIDTH\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_FAST64\_MAX\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_FAST64\_TYPE\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_FAST64\_WIDTH\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_FAST8\_MAX\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_FAST8\_TYPE\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_FAST8\_WIDTH\_\_}, \hyperpage{131}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_LEAST16\_MAX\_\_}, \hyperpage{132}, 
+		\hyperpage{195}
+    \subitem {\_\_INT\_LEAST16\_TYPE\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST16\_WIDTH\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST32\_MAX\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST32\_TYPE\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST32\_WIDTH\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST64\_MAX\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST64\_TYPE\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST64\_WIDTH\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST8\_MAX\_\_}, \hyperpage{132}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST8\_TYPE\_\_}, \hyperpage{133}, 
+		\hyperpage{196}
+    \subitem {\_\_INT\_LEAST8\_WIDTH\_\_}, \hyperpage{133}, 
+		\hyperpage{197}
+    \subitem {\_\_INT\_MAX\_\_}, \hyperpage{133}, \hyperpage{197}
+    \subitem {\_\_INT\_WIDTH\_\_}, \hyperpage{133}, \hyperpage{197}
+    \subitem {\_\_LDBL\_DECIMAL\_DIG\_\_}, \hyperpage{134}, 
+		\hyperpage{198}
+    \subitem {\_\_LDBL\_DENORM\_MIN\_\_}, \hyperpage{134}, 
+		\hyperpage{198}
+    \subitem {\_\_LDBL\_DIG\_\_}, \hyperpage{134}, \hyperpage{198}
+    \subitem {\_\_LDBL\_EPSILON\_\_}, \hyperpage{134}, \hyperpage{198}
+    \subitem {\_\_LDBL\_HAS\_DENORM\_\_}, \hyperpage{134}, 
+		\hyperpage{198}
+    \subitem {\_\_LDBL\_HAS\_INFINITY\_\_}, \hyperpage{134}, 
+		\hyperpage{198}
+    \subitem {\_\_LDBL\_HAS\_QUIET\_NAN\_\_}, \hyperpage{134}, 
+		\hyperpage{198}
+    \subitem {\_\_LDBL\_IS\_IEC\_60559\_\_}, \hyperpage{135}, 
+		\hyperpage{198}
+    \subitem {\_\_LDBL\_MANT\_DIG\_\_}, \hyperpage{135}, 
+		\hyperpage{199}
+    \subitem {\_\_LDBL\_MAX\_10\_EXP\_\_}, \hyperpage{135}, 
+		\hyperpage{199}
+    \subitem {\_\_LDBL\_MAX\_EXP\_\_}, \hyperpage{135}, \hyperpage{199}
+    \subitem {\_\_LDBL\_MAX\_\_}, \hyperpage{135}, \hyperpage{199}
+    \subitem {\_\_LDBL\_MIN\_10\_EXP\_\_}, \hyperpage{135}, 
+		\hyperpage{199}
+    \subitem {\_\_LDBL\_MIN\_EXP\_\_}, \hyperpage{135}, \hyperpage{199}
+    \subitem {\_\_LDBL\_MIN\_\_}, \hyperpage{135}, \hyperpage{199}
+    \subitem {\_\_LDBL\_NORM\_MAX\_\_}, \hyperpage{135}, 
+		\hyperpage{199}
+    \subitem {\_\_LONG\_LONG\_MAX\_\_}, \hyperpage{136}, 
+		\hyperpage{200}
+    \subitem {\_\_LONG\_LONG\_WIDTH\_\_}, \hyperpage{136}, 
+		\hyperpage{200}
+    \subitem {\_\_LONG\_MAX\_\_}, \hyperpage{136}, \hyperpage{200}
+    \subitem {\_\_LONG\_WIDTH\_\_}, \hyperpage{136}, \hyperpage{200}
+    \subitem {\_\_LP64\_\_}, \hyperpage{136}, \hyperpage{200}
+    \subitem {\_\_MMX\_WITH\_SSE\_\_}, \hyperpage{136}, \hyperpage{200}
+    \subitem {\_\_MMX\_\_}, \hyperpage{136}, \hyperpage{200}
+    \subitem {\_\_NO\_INLINE\_\_}, \hyperpage{136}, \hyperpage{200}
+    \subitem {\_\_ORDER\_BIG\_ENDIAN\_\_}, \hyperpage{136}, 
+		\hyperpage{200}
+    \subitem {\_\_ORDER\_LITTLE\_ENDIAN\_\_}, \hyperpage{137}, 
+		\hyperpage{200}
+    \subitem {\_\_ORDER\_PDP\_ENDIAN\_\_}, \hyperpage{137}, 
+		\hyperpage{201}
+    \subitem {\_\_PIC\_\_}, \hyperpage{137}, \hyperpage{201}
+    \subitem {\_\_PIE\_\_}, \hyperpage{137}, \hyperpage{201}
+    \subitem {\_\_PRAGMA\_REDEFINE\_EXTNAME}, \hyperpage{137}, 
+		\hyperpage{201}
+    \subitem {\_\_PTRDIFF\_MAX\_\_}, \hyperpage{137}, \hyperpage{201}
+    \subitem {\_\_PTRDIFF\_TYPE\_\_}, \hyperpage{137}, \hyperpage{201}
+    \subitem {\_\_PTRDIFF\_WIDTH\_\_}, \hyperpage{137}, \hyperpage{201}
+    \subitem {\_\_REGISTER\_PREFIX\_\_}, \hyperpage{138}, 
+		\hyperpage{201}
+    \subitem {\_\_SCHAR\_MAX\_\_}, \hyperpage{138}, \hyperpage{202}
+    \subitem {\_\_SCHAR\_WIDTH\_\_}, \hyperpage{138}, \hyperpage{202}
+    \subitem {\_\_SEG\_FS}, \hyperpage{138}, \hyperpage{202}
+    \subitem {\_\_SEG\_GS}, \hyperpage{138}, \hyperpage{202}
+    \subitem {\_\_SHRT\_MAX\_\_}, \hyperpage{138}, \hyperpage{202}
+    \subitem {\_\_SHRT\_WIDTH\_\_}, \hyperpage{138}, \hyperpage{202}
+    \subitem {\_\_SIG\_ATOMIC\_MAX\_\_}, \hyperpage{138}, 
+		\hyperpage{202}
+    \subitem {\_\_SIG\_ATOMIC\_MIN\_\_}, \hyperpage{138}, 
+		\hyperpage{202}
+    \subitem {\_\_SIG\_ATOMIC\_TYPE\_\_}, \hyperpage{138}, 
+		\hyperpage{202}
+    \subitem {\_\_SIG\_ATOMIC\_WIDTH\_\_}, \hyperpage{139}, 
+		\hyperpage{202}
+    \subitem {\_\_SIZEOF\_DOUBLE\_\_}, \hyperpage{139}, \hyperpage{203}
+    \subitem {\_\_SIZEOF\_FLOAT128\_\_}, \hyperpage{139}, 
+		\hyperpage{203}
+    \subitem {\_\_SIZEOF\_FLOAT80\_\_}, \hyperpage{139}, 
+		\hyperpage{203}
+    \subitem {\_\_SIZEOF\_FLOAT\_\_}, \hyperpage{139}, \hyperpage{203}
+    \subitem {\_\_SIZEOF\_INT128\_\_}, \hyperpage{139}, \hyperpage{203}
+    \subitem {\_\_SIZEOF\_INT\_\_}, \hyperpage{139}, \hyperpage{203}
+    \subitem {\_\_SIZEOF\_LONG\_DOUBLE\_\_}, \hyperpage{140}, 
+		\hyperpage{204}
+    \subitem {\_\_SIZEOF\_LONG\_LONG\_\_}, \hyperpage{140}, 
+		\hyperpage{204}
+    \subitem {\_\_SIZEOF\_LONG\_\_}, \hyperpage{140}, \hyperpage{203}
+    \subitem {\_\_SIZEOF\_POINTER\_\_}, \hyperpage{140}, 
+		\hyperpage{204}
+    \subitem {\_\_SIZEOF\_PTRDIFF\_T\_\_}, \hyperpage{140}, 
+		\hyperpage{204}
+    \subitem {\_\_SIZEOF\_SHORT\_\_}, \hyperpage{140}, \hyperpage{204}
+    \subitem {\_\_SIZEOF\_SIZE\_T\_\_}, \hyperpage{140}, 
+		\hyperpage{204}
+    \subitem {\_\_SIZEOF\_WCHAR\_T\_\_}, \hyperpage{140}, 
+		\hyperpage{204}
+    \subitem {\_\_SIZEOF\_WINT\_T\_\_}, \hyperpage{140}, 
+		\hyperpage{204}
+    \subitem {\_\_SIZE\_MAX\_\_}, \hyperpage{139}, \hyperpage{203}
+    \subitem {\_\_SIZE\_TYPE\_\_}, \hyperpage{139}, \hyperpage{203}
+    \subitem {\_\_SIZE\_WIDTH\_\_}, \hyperpage{139}, \hyperpage{203}
+    \subitem {\_\_SSE2\_MATH\_\_}, \hyperpage{141}, \hyperpage{204}
+    \subitem {\_\_SSE2\_\_}, \hyperpage{140}, \hyperpage{204}
+    \subitem {\_\_SSE\_MATH\_\_}, \hyperpage{141}, \hyperpage{205}
+    \subitem {\_\_SSE\_\_}, \hyperpage{141}, \hyperpage{205}
+    \subitem {\_\_SSP\_STRONG\_\_}, \hyperpage{141}, \hyperpage{205}
+    \subitem {\_\_STDCPP\_DEFAULT\_NEW\_ALIGNMENT\_\_}, \hyperpage{142}, 
+		\hyperpage{206}
+    \subitem {\_\_STDCPP\_THREADS\_\_}, \hyperpage{142}, 
+		\hyperpage{206}
+    \subitem {\_\_STDC\_HOSTED\_\_}, \hyperpage{141}, \hyperpage{205}
+    \subitem {\_\_STDC\_IEC\_559\_COMPLEX\_\_}, \hyperpage{141}, 
+		\hyperpage{205}
+    \subitem {\_\_STDC\_IEC\_559\_\_}, \hyperpage{141}, \hyperpage{205}
+    \subitem {\_\_STDC\_IEC\_60559\_BFP\_\_}, \hyperpage{141}, 
+		\hyperpage{205}
+    \subitem {\_\_STDC\_IEC\_60559\_COMPLEX\_\_}, \hyperpage{141}, 
+		\hyperpage{205}
+    \subitem {\_\_STDC\_ISO\_10646\_\_}, \hyperpage{142}, 
+		\hyperpage{205}
+    \subitem {\_\_STDC\_UTF\_16\_\_}, \hyperpage{142}, \hyperpage{206}
+    \subitem {\_\_STDC\_UTF\_32\_\_}, \hyperpage{142}, \hyperpage{206}
+    \subitem {\_\_STDC\_\_}, \hyperpage{141}, \hyperpage{205}
+    \subitem {\_\_UINT16\_C}, \hyperpage{142}, \hyperpage{206}
+    \subitem {\_\_UINT16\_MAX\_\_}, \hyperpage{142}, \hyperpage{206}
+    \subitem {\_\_UINT16\_TYPE\_\_}, \hyperpage{142}, \hyperpage{206}
+    \subitem {\_\_UINT32\_C}, \hyperpage{142}, \hyperpage{206}
+    \subitem {\_\_UINT32\_MAX\_\_}, \hyperpage{142}, \hyperpage{206}
+    \subitem {\_\_UINT32\_TYPE\_\_}, \hyperpage{143}, \hyperpage{206}
+    \subitem {\_\_UINT64\_C}, \hyperpage{143}, \hyperpage{207}
+    \subitem {\_\_UINT64\_MAX\_\_}, \hyperpage{143}, \hyperpage{207}
+    \subitem {\_\_UINT64\_TYPE\_\_}, \hyperpage{143}, \hyperpage{207}
+    \subitem {\_\_UINT8\_C}, \hyperpage{143}, \hyperpage{207}
+    \subitem {\_\_UINT8\_MAX\_\_}, \hyperpage{143}, \hyperpage{207}
+    \subitem {\_\_UINT8\_TYPE\_\_}, \hyperpage{143}, \hyperpage{207}
+    \subitem {\_\_UINTMAX\_C}, \hyperpage{145}, \hyperpage{209}
+    \subitem {\_\_UINTMAX\_MAX\_\_}, \hyperpage{145}, \hyperpage{209}
+    \subitem {\_\_UINTMAX\_TYPE\_\_}, \hyperpage{145}, \hyperpage{209}
+    \subitem {\_\_UINTPTR\_MAX\_\_}, \hyperpage{145}, \hyperpage{209}
+    \subitem {\_\_UINTPTR\_TYPE\_\_}, \hyperpage{145}, \hyperpage{209}
+    \subitem {\_\_UINT\_FAST16\_MAX\_\_}, \hyperpage{143}, 
+		\hyperpage{207}
+    \subitem {\_\_UINT\_FAST16\_TYPE\_\_}, \hyperpage{143}, 
+		\hyperpage{207}
+    \subitem {\_\_UINT\_FAST32\_MAX\_\_}, \hyperpage{143}, 
+		\hyperpage{207}
+    \subitem {\_\_UINT\_FAST32\_TYPE\_\_}, \hyperpage{144}, 
+		\hyperpage{207}
+    \subitem {\_\_UINT\_FAST64\_MAX\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_FAST64\_TYPE\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_FAST8\_MAX\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_FAST8\_TYPE\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_LEAST16\_MAX\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_LEAST16\_TYPE\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_LEAST32\_MAX\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_LEAST32\_TYPE\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_LEAST64\_MAX\_\_}, \hyperpage{144}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_LEAST64\_TYPE\_\_}, \hyperpage{145}, 
+		\hyperpage{208}
+    \subitem {\_\_UINT\_LEAST8\_MAX\_\_}, \hyperpage{145}, 
+		\hyperpage{209}
+    \subitem {\_\_UINT\_LEAST8\_TYPE\_\_}, \hyperpage{145}, 
+		\hyperpage{209}
+    \subitem {\_\_USER\_LABEL\_PREFIX\_\_}, \hyperpage{146}, 
+		\hyperpage{209}
+    \subitem {\_\_VERSION\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_WCHAR\_MAX\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_WCHAR\_MIN\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_WCHAR\_TYPE\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_WCHAR\_WIDTH\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_WINT\_MAX\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_WINT\_MIN\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_WINT\_TYPE\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_WINT\_WIDTH\_\_}, \hyperpage{146}, \hyperpage{210}
+    \subitem {\_\_amd64}, \hyperpage{99}, \hyperpage{163}
+    \subitem {\_\_amd64\_\_}, \hyperpage{99}, \hyperpage{163}
+    \subitem {\_\_code\_model\_small\_\_}, \hyperpage{103}, 
+		\hyperpage{167}
+    \subitem {\_\_cplusplus}, \hyperpage{103}, \hyperpage{167}
+    \subitem {\_\_cpp\_aggregate\_bases}, \hyperpage{103}, 
+		\hyperpage{167}
+    \subitem {\_\_cpp\_aggregate\_nsdmi}, \hyperpage{103}, 
+		\hyperpage{167}
+    \subitem {\_\_cpp\_aggregate\_paren\_init}, \hyperpage{103}, 
+		\hyperpage{167}
+    \subitem {\_\_cpp\_alias\_templates}, \hyperpage{103}, 
+		\hyperpage{167}
+    \subitem {\_\_cpp\_aligned\_new}, \hyperpage{103}, \hyperpage{167}
+    \subitem {\_\_cpp\_attributes}, \hyperpage{103}, \hyperpage{167}
+    \subitem {\_\_cpp\_binary\_literals}, \hyperpage{103}, 
+		\hyperpage{167}
+    \subitem {\_\_cpp\_capture\_star\_this}, \hyperpage{104}, 
+		\hyperpage{167}
+    \subitem {\_\_cpp\_char8\_t}, \hyperpage{104}, \hyperpage{168}
+    \subitem {\_\_cpp\_concepts}, \hyperpage{104}, \hyperpage{168}
+    \subitem {\_\_cpp\_conditional\_explicit}, \hyperpage{104}, 
+		\hyperpage{168}
+    \subitem {\_\_cpp\_consteval}, \hyperpage{104}, \hyperpage{168}
+    \subitem {\_\_cpp\_constexpr}, \hyperpage{104}, \hyperpage{168}
+    \subitem {\_\_cpp\_constexpr\_dynamic\_alloc}, \hyperpage{104}, 
+		\hyperpage{168}
+    \subitem {\_\_cpp\_constexpr\_in\_decltype}, \hyperpage{104}, 
+		\hyperpage{168}
+    \subitem {\_\_cpp\_constinit}, \hyperpage{104}, \hyperpage{168}
+    \subitem {\_\_cpp\_decltype}, \hyperpage{104}, \hyperpage{168}
+    \subitem {\_\_cpp\_decltype\_auto}, \hyperpage{105}, 
+		\hyperpage{168}
+    \subitem {\_\_cpp\_deduction\_guides}, \hyperpage{105}, 
+		\hyperpage{169}
+    \subitem {\_\_cpp\_delegating\_constructors}, \hyperpage{105}, 
+		\hyperpage{169}
+    \subitem {\_\_cpp\_designated\_initializers}, \hyperpage{105}, 
+		\hyperpage{169}
+    \subitem {\_\_cpp\_digit\_separators}, \hyperpage{105}, 
+		\hyperpage{169}
+    \subitem {\_\_cpp\_enumerator\_attributes}, \hyperpage{105}, 
+		\hyperpage{169}
+    \subitem {\_\_cpp\_exceptions}, \hyperpage{105}, \hyperpage{169}
+    \subitem {\_\_cpp\_fold\_expressions}, \hyperpage{105}, 
+		\hyperpage{169}
+    \subitem {\_\_cpp\_generic\_lambdas}, \hyperpage{105}, 
+		\hyperpage{169}
+    \subitem {\_\_cpp\_guaranteed\_copy\_elision}, \hyperpage{105}, 
+		\hyperpage{169}
+    \subitem {\_\_cpp\_hex\_float}, \hyperpage{106}, \hyperpage{169}
+    \subitem {\_\_cpp\_if\_constexpr}, \hyperpage{106}, \hyperpage{170}
+    \subitem {\_\_cpp\_impl\_coroutine}, \hyperpage{106}, 
+		\hyperpage{170}
+    \subitem {\_\_cpp\_impl\_destroying\_delete}, \hyperpage{106}, 
+		\hyperpage{170}
+    \subitem {\_\_cpp\_impl\_three\_way\_comparison}, \hyperpage{106}, 
+		\hyperpage{170}
+    \subitem {\_\_cpp\_inheriting\_constructors}, \hyperpage{106}, 
+		\hyperpage{170}
+    \subitem {\_\_cpp\_init\_captures}, \hyperpage{106}, 
+		\hyperpage{170}
+    \subitem {\_\_cpp\_initializer\_lists}, \hyperpage{106}, 
+		\hyperpage{170}
+    \subitem {\_\_cpp\_inline\_variables}, \hyperpage{106}, 
+		\hyperpage{170}
+    \subitem {\_\_cpp\_lambdas}, \hyperpage{106}, \hyperpage{170}
+    \subitem {\_\_cpp\_namespace\_attributes}, \hyperpage{107}, 
+		\hyperpage{170}
+    \subitem {\_\_cpp\_nested\_namespace\_definitions}, \hyperpage{107}, 
+		\hyperpage{171}
+    \subitem {\_\_cpp\_noexcept\_function\_type}, \hyperpage{107}, 
+		\hyperpage{171}
+    \subitem {\_\_cpp\_nontype\_template\_args}, \hyperpage{107}, 
+		\hyperpage{171}
+    \subitem {\_\_cpp\_nontype\_template\_parameter\_auto}, 
+		\hyperpage{107}, \hyperpage{171}
+    \subitem {\_\_cpp\_nontype\_template\_parameter\_class}, 
+		\hyperpage{107}, \hyperpage{171}
+    \subitem {\_\_cpp\_nsdmi}, \hyperpage{107}, \hyperpage{171}
+    \subitem {\_\_cpp\_range\_based\_for}, \hyperpage{107}, 
+		\hyperpage{171}
+    \subitem {\_\_cpp\_raw\_strings}, \hyperpage{107}, \hyperpage{171}
+    \subitem {\_\_cpp\_ref\_qualifiers}, \hyperpage{107}, 
+		\hyperpage{171}
+    \subitem {\_\_cpp\_return\_type\_deduction}, \hyperpage{108}, 
+		\hyperpage{171}
+    \subitem {\_\_cpp\_rtti}, \hyperpage{108}, \hyperpage{172}
+    \subitem {\_\_cpp\_runtime\_arrays}, \hyperpage{108}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_rvalue\_reference}, \hyperpage{108}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_rvalue\_references}, \hyperpage{108}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_sized\_deallocation}, \hyperpage{108}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_static\_assert}, \hyperpage{108}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_structured\_bindings}, \hyperpage{108}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_template\_auto}, \hyperpage{108}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_template\_template\_args}, \hyperpage{108}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_threadsafe\_static\_init}, \hyperpage{109}, 
+		\hyperpage{172}
+    \subitem {\_\_cpp\_unicode\_characters}, \hyperpage{109}, 
+		\hyperpage{173}
+    \subitem {\_\_cpp\_unicode\_literals}, \hyperpage{109}, 
+		\hyperpage{173}
+    \subitem {\_\_cpp\_user\_defined\_literals}, \hyperpage{109}, 
+		\hyperpage{173}
+    \subitem {\_\_cpp\_using\_enum}, \hyperpage{109}, \hyperpage{173}
+    \subitem {\_\_cpp\_variable\_templates}, \hyperpage{109}, 
+		\hyperpage{173}
+    \subitem {\_\_cpp\_variadic\_templates}, \hyperpage{109}, 
+		\hyperpage{173}
+    \subitem {\_\_cpp\_variadic\_using}, \hyperpage{109}, 
+		\hyperpage{173}
+    \subitem {\_\_gnu\_linux\_\_}, \hyperpage{128}, \hyperpage{192}
+    \subitem {\_\_k8}, \hyperpage{134}, \hyperpage{198}
+    \subitem {\_\_k8\_\_}, \hyperpage{134}, \hyperpage{198}
+    \subitem {\_\_linux}, \hyperpage{135}, \hyperpage{199}
+    \subitem {\_\_linux\_\_}, \hyperpage{136}, \hyperpage{199}
+    \subitem {\_\_pic\_\_}, \hyperpage{137}, \hyperpage{201}
+    \subitem {\_\_pie\_\_}, \hyperpage{137}, \hyperpage{201}
+    \subitem {\_\_unix}, \hyperpage{145}, \hyperpage{209}
+    \subitem {\_\_unix\_\_}, \hyperpage{145}, \hyperpage{209}
+    \subitem {\_\_x86\_64}, \hyperpage{147}, \hyperpage{210}
+    \subitem {\_\_x86\_64\_\_}, \hyperpage{147}, \hyperpage{211}
+    \subitem {ABI\_ID}, \hyperpage{147}, \hyperpage{211}
+    \subitem {linux}, \hyperpage{147}, \hyperpage{211}
+    \subitem {NDEBUG}, \hyperpage{147}, \hyperpage{211}
+    \subitem {PROJECT\_NAME}, \hyperpage{147}, \hyperpage{211}
+    \subitem {QT\_CORE\_LIB}, \hyperpage{147}, \hyperpage{211}
+    \subitem {QT\_GUI\_LIB}, \hyperpage{148}, \hyperpage{211}
+    \subitem {QT\_NO\_DEBUG}, \hyperpage{148}, \hyperpage{212}
+    \subitem {QT\_WIDGETS\_LIB}, \hyperpage{148}, \hyperpage{212}
+    \subitem {SIZEOF\_DPTR}, \hyperpage{148}, \hyperpage{212}
+    \subitem {unix}, \hyperpage{148}, \hyperpage{212}
+    \subitem {VERSION}, \hyperpage{148}, \hyperpage{212}
+    \subitem {WITH\_GUI}, \hyperpage{148}, \hyperpage{212}
+  \item {model.c}
+    \subitem {save\_high\_score}, \hyperpage{280}
+  \item {model.h}
+    \subitem {game\_t}, \hyperpage{281}
+    \subitem {save\_high\_score}, \hyperpage{282}
+  \item {move}
+    \subitem {ISnake}, \hyperpage{44}
+    \subitem {SnakeImpl}, \hyperpage{53}
+  \item {move\_block}
+    \subitem {back\_for\_model.c}, \hyperpage{265}
+    \subitem {back\_for\_model.h}, \hyperpage{275}
+  \item {move\_left}
+    \subitem {Player Control Functions}, \hyperpage{14}
+  \item {move\_right}
+    \subitem {Player Control Functions}, \hyperpage{15}
+  \item {move\_up\_row}
+    \subitem {back\_for\_model.c}, \hyperpage{266}
+    \subitem {back\_for\_model.h}, \hyperpage{275}
+
+  \indexspace
+
+  \item {name}
+    \subitem {RecordImpl}, \hyperpage{51}
+  \item {NDEBUG}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {next}
+    \subitem {game}, \hyperpage{26}
+    \subitem {GameInfo\_t}, \hyperpage{32}
+  \item {now}
+    \subitem {game}, \hyperpage{26}
+
+  \indexspace
+
+  \item {O\_BLOCK}
+    \subitem {back\_for\_model.h}, \hyperpage{270}
+  \item {offsetsAndSizes}
+    \subitem {QT\_WARNING\_DISABLE\_DEPRECATED::qt\_meta\_stringdata\_QtInstance\_t}, 
+		\hyperpage{49}
+    \subitem {QT\_WARNING\_DISABLE\_DEPRECATED::qt\_meta\_stringdata\_QtWindow\_t}, 
+		\hyperpage{49}
+  \item {operator==}
+    \subitem {Point}, \hyperpage{46}
+
+  \indexspace
+
+  \item {PAUSE}
+    \subitem {enums.hpp}, \hyperpage{67}
+  \item {Pause}
+    \subitem {spec.h}, \hyperpage{257}, \hyperpage{259}
+  \item {pause}
+    \subitem {game}, \hyperpage{26}
+    \subitem {GameInfo\_t}, \hyperpage{32}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {pause\_game}
+    \subitem {Player Control Functions}, \hyperpage{15}
+  \item {PLATFORM\_ID}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{226}, \hyperpage{229}, 
+		\hyperpage{231}, \hyperpage{234}, \hyperpage{237}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+  \item {Player Control Functions}, \hyperpage{14}
+    \subitem {fall}, \hyperpage{14}
+    \subitem {move\_left}, \hyperpage{14}
+    \subitem {move\_right}, \hyperpage{15}
+    \subitem {pause\_game}, \hyperpage{15}
+    \subitem {rotate}, \hyperpage{15}
+  \item {Point}, \hyperpage{46}
+    \subitem {operator==}, \hyperpage{46}
+    \subitem {x}, \hyperpage{47}
+    \subitem {y}, \hyperpage{47}
+  \item {Point.h}
+    \subitem {t\_Point}, \hyperpage{78}
+  \item {position\_generate\_create}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {PositionGeneratorImpl}, \hyperpage{47}
+    \subitem {addCell}, \hyperpage{48}
+    \subitem {delCell}, \hyperpage{48}
+    \subitem {freeCell}, \hyperpage{48}
+    \subitem {generatePosForCell}, \hyperpage{48}
+    \subitem {getSize}, \hyperpage{48}
+  \item {PROJECT\_NAME}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {put}
+    \subitem {back\_for\_model.c}, \hyperpage{266}
+    \subitem {back\_for\_model.h}, \hyperpage{276}
+
+  \indexspace
+
+  \item {Q\_CONSTINIT}
+    \subitem {moc\_Engine.cpp}, \hyperpage{220}, \hyperpage{222}
+    \subitem {moc\_Instance.cpp}, \hyperpage{85}, \hyperpage{88}
+  \item {QT\_CORE\_LIB}
+    \subitem {moc\_predefs.h}, \hyperpage{147}, \hyperpage{211}
+  \item {QT\_GUI\_LIB}
+    \subitem {moc\_predefs.h}, \hyperpage{148}, \hyperpage{211}
+  \item {qt\_meta\_data\_QtInstance}
+    \subitem {moc\_Instance.cpp}, \hyperpage{86}, \hyperpage{89}
+  \item {qt\_meta\_data\_QtWindow}
+    \subitem {moc\_Engine.cpp}, \hyperpage{220}, \hyperpage{223}
+  \item {qt\_meta\_stringdata\_QtInstance}
+    \subitem {QT\_WARNING\_DISABLE\_DEPRECATED}, \hyperpage{17}
+  \item {qt\_meta\_stringdata\_QtWindow}
+    \subitem {QT\_WARNING\_DISABLE\_DEPRECATED}, \hyperpage{17, 18}
+  \item {QT\_MOC\_LITERAL}
+    \subitem {moc\_Engine.cpp}, \hyperpage{220}, \hyperpage{222}
+    \subitem {moc\_Instance.cpp}, \hyperpage{85}, \hyperpage{88}
+  \item {QT\_NO\_DEBUG}
+    \subitem {moc\_predefs.h}, \hyperpage{148}, \hyperpage{212}
+  \item {QT\_WARNING\_DISABLE\_DEPRECATED}, \hyperpage{17}
+    \subitem {qt\_meta\_stringdata\_QtInstance}, \hyperpage{17}
+    \subitem {qt\_meta\_stringdata\_QtWindow}, \hyperpage{17, 18}
+  \item {QT\_WARNING\_DISABLE\_DEPRECATED::qt\_meta\_stringdata\_QtInstance\_t}, 
+		\hyperpage{49}
+    \subitem {offsetsAndSizes}, \hyperpage{49}
+    \subitem {stringdata0}, \hyperpage{49}
+  \item {QT\_WARNING\_DISABLE\_DEPRECATED::qt\_meta\_stringdata\_QtWindow\_t}, 
+		\hyperpage{49}
+    \subitem {offsetsAndSizes}, \hyperpage{49}
+    \subitem {stringdata0}, \hyperpage{49}
+  \item {QT\_WIDGETS\_LIB}
+    \subitem {moc\_predefs.h}, \hyperpage{148}, \hyperpage{212}
+
+  \indexspace
+
+  \item {record}
+    \subitem {GameEngine}, \hyperpage{30}
+  \item {record\_create}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {RecordImpl}, \hyperpage{50}
+    \subitem {checkHighScore}, \hyperpage{51}
+    \subitem {getHighScore}, \hyperpage{51}
+    \subitem {HighScore}, \hyperpage{51}
+    \subitem {name}, \hyperpage{51}
+    \subitem {RecordImpl}, \hyperpage{50}
+    \subitem {writeHighScore}, \hyperpage{51}
+  \item {RIGHT}
+    \subitem {enums.hpp}, \hyperpage{67}
+  \item {Right}
+    \subitem {spec.h}, \hyperpage{257}, \hyperpage{259}
+  \item {right}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {rotate}
+    \subitem {Player Control Functions}, \hyperpage{15}
+  \item {rotate\_block}
+    \subitem {back\_for\_model.h}, \hyperpage{276}
+  \item {rotate\_blocks}
+    \subitem {back\_for\_model.c}, \hyperpage{266}
+  \item {rotate\_dir}
+    \subitem {back\_for\_model.c}, \hyperpage{266}
+    \subitem {back\_for\_model.h}, \hyperpage{276}
+  \item {rotate\_protected}
+    \subitem {back\_for\_model.c}, \hyperpage{267}
+    \subitem {back\_for\_model.h}, \hyperpage{277}
+  \item {row\_ptrs}
+    \subitem {FieldInp}, \hyperpage{24}
+  \item {rows}
+    \subitem {FieldInp}, \hyperpage{24}
+  \item {rule\_create}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {rules}
+    \subitem {GameEngine}, \hyperpage{30}
+
+  \indexspace
+
+  \item {S\_BLOCK}
+    \subitem {back\_for\_model.h}, \hyperpage{270}
+  \item {save\_high\_score}
+    \subitem {model.c}, \hyperpage{280}
+    \subitem {model.h}, \hyperpage{282}
+  \item {score}
+    \subitem {game}, \hyperpage{26}
+    \subitem {GameInfo\_t}, \hyperpage{32}
+    \subitem {GameState}, \hyperpage{37}
+  \item {set\_bit}
+    \subitem {back\_for\_model.c}, \hyperpage{267}
+    \subitem {back\_for\_model.h}, \hyperpage{277}
+  \item {setCell}
+    \subitem {FieldInp}, \hyperpage{23}
+    \subitem {IField}, \hyperpage{39}
+  \item {setDir}
+    \subitem {ISnake}, \hyperpage{44}
+    \subitem {SnakeImpl}, \hyperpage{53}
+  \item {SetState}
+    \subitem {GameEngine}, \hyperpage{30}
+  \item {setTime}
+    \subitem {ITimer}, \hyperpage{46}
+    \subitem {TimerImpl}, \hyperpage{56}
+  \item {size}
+    \subitem {brick}, \hyperpage{19}
+  \item {SIZEOF\_DPTR}
+    \subitem {moc\_predefs.h}, \hyperpage{148}, \hyperpage{212}
+  \item {SNAKE}
+    \subitem {enums.hpp}, \hyperpage{66}
+  \item {snake}
+    \subitem {GameEngine}, \hyperpage{30}
+  \item {snake/controller/controller.cpp}, \hyperpage{65}
+  \item {snake/controller/controller.h}, \hyperpage{59, 60}
+  \item {snake/model/enums.hpp}, \hyperpage{66, 67}
+  \item {snake/model/field/field.cpp}, \hyperpage{68}
+  \item {snake/model/field/field.hpp}, \hyperpage{68, 69}
+  \item {snake/model/game\_config.hpp}, \hyperpage{69, 70}
+  \item {snake/model/game\_state.hpp}, \hyperpage{71}
+  \item {snake/model/GameRules/GameRules.cpp}, \hyperpage{72}
+  \item {snake/model/GameRules/GameRules.hpp}, \hyperpage{72, 73}
+  \item {snake/model/HighScore/HighScoreWriter.cpp}, \hyperpage{73}
+  \item {snake/model/HighScore/HighScoreWriter.hpp}, \hyperpage{73, 74}
+  \item {snake/model/Interfaces.hpp}, \hyperpage{74, 75}
+  \item {snake/model/model.cpp}, \hyperpage{76}
+  \item {snake/model/model.hpp}, \hyperpage{76, 77}
+  \item {snake/model/Point.h}, \hyperpage{78}
+  \item {snake/model/PositionGenerator/PositionGenerator.cpp}, 
+		\hyperpage{79}
+  \item {snake/model/PositionGenerator/PositionGenerator.hpp}, 
+		\hyperpage{79, 80}
+  \item {snake/model/snake/snake.cpp}, \hyperpage{80}
+  \item {snake/model/snake/snake.hpp}, \hyperpage{81}
+  \item {snake/model/timer/timer.cpp}, \hyperpage{82}
+  \item {snake/model/timer/timer.hpp}, \hyperpage{82, 83}
+  \item {snake\_create}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {snake\_gui/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.c}, 
+		\hyperpage{227}
+  \item {snake\_gui/CMakeFiles/3.28.3/CompilerIdCXX/CMakeCXXCompilerId.cpp}, 
+		\hyperpage{241}
+  \item {snake\_gui/CMakeFiles/Game.dir/game/main.c.o.d}, 
+		\hyperpage{255}
+  \item {snake\_gui/CMakeFiles/Game.dir/Game\_autogen/mocs\_compilation.cpp.o.d}, 
+		\hyperpage{84}
+  \item {snake\_gui/CMakeFiles/Game.dir/home/diamond/School-\/21/develop/CPP3\_BrickGame\_v2.0.ID\_1396153-\/1/src/GUI/desctop/UIEngine/Engine.cpp.o.d}, 
+		\hyperpage{84}
+  \item {snake\_gui/CMakeFiles/Game.dir/home/diamond/School-\/21/develop/CPP3\_BrickGame\_v2.0.ID\_1396153-\/1/src/GUI/desctop/UIInstance/Instance.cpp.o.d}, 
+		\hyperpage{84}
+  \item {snake\_gui/CMakeFiles/Game.dir/home/diamond/School-\/21/develop/CPP3\_BrickGame\_v2.0.ID\_1396153-\/1/src/GUI/desctop/view.cpp.o.d}, 
+		\hyperpage{84}
+  \item {snake\_gui/CMakeFiles/Game.dir/snake/controller/controller.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_gui/CMakeFiles/Game.dir/snake/model/field/field.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_gui/CMakeFiles/Game.dir/snake/model/GameRules/GameRules.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_gui/CMakeFiles/Game.dir/snake/model/HighScore/HighScoreWriter.cpp.o.d}, 
+		\hyperpage{84}
+  \item {snake\_gui/CMakeFiles/Game.dir/snake/model/model.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_gui/CMakeFiles/Game.dir/snake/model/PositionGenerator/PositionGenerator.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_gui/CMakeFiles/Game.dir/snake/model/snake/snake.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_gui/CMakeFiles/Game.dir/snake/model/timer/timer.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_gui/Game\_autogen/AEYQW5UICG/moc\_Instance.cpp}, 
+		\hyperpage{84}, \hyperpage{86}
+  \item {snake\_gui/Game\_autogen/AEYQW5UICG/moc\_Instance.cpp.d}, 
+		\hyperpage{90}
+  \item {snake\_gui/Game\_autogen/moc\_predefs.h}, \hyperpage{90}, 
+		\hyperpage{149}
+  \item {snake\_gui/Game\_autogen/mocs\_compilation.cpp}, 
+		\hyperpage{218}
+  \item {snake\_gui/Game\_autogen/MOZGVDG3CQ/moc\_Engine.cpp}, 
+		\hyperpage{219, 220}
+  \item {snake\_gui/Game\_autogen/MOZGVDG3CQ/moc\_Engine.cpp.d}, 
+		\hyperpage{224}
+  \item {snake\_terminal/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.c}, 
+		\hyperpage{230}
+  \item {snake\_terminal/CMakeFiles/3.28.3/CompilerIdCXX/CMakeCXXCompilerId.cpp}, 
+		\hyperpage{244}
+  \item {snake\_terminal/CMakeFiles/Game.dir/game/main.c.o.d}, 
+		\hyperpage{255}
+  \item {snake\_terminal/CMakeFiles/Game.dir/home/diamond/School-\/21/develop/CPP3\_BrickGame\_v2.0.ID\_1396153-\/1/src/GUI/terminal/view.c.o.d}, 
+		\hyperpage{255}
+  \item {snake\_terminal/CMakeFiles/Game.dir/snake/controller/controller.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_terminal/CMakeFiles/Game.dir/snake/model/field/field.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_terminal/CMakeFiles/Game.dir/snake/model/GameRules/GameRules.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_terminal/CMakeFiles/Game.dir/snake/model/model.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_terminal/CMakeFiles/Game.dir/snake/model/PositionGenerator/PositionGenerator.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_terminal/CMakeFiles/Game.dir/snake/model/snake/snake.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snake\_terminal/CMakeFiles/Game.dir/snake/model/timer/timer.cpp.o.d}, 
+		\hyperpage{255}
+  \item {snakeHead}
+    \subitem {game\_config}, \hyperpage{27}
+  \item {SnakeImpl}, \hyperpage{52}
+    \subitem {body}, \hyperpage{54}
+    \subitem {currDir}, \hyperpage{54}
+    \subitem {getHead}, \hyperpage{53}
+    \subitem {getSegments}, \hyperpage{53}
+    \subitem {getTail}, \hyperpage{53}
+    \subitem {grov}, \hyperpage{53}
+    \subitem {move}, \hyperpage{53}
+    \subitem {setDir}, \hyperpage{53}
+    \subitem {SnakeImpl}, \hyperpage{53}
+    \subitem {tailSeg}, \hyperpage{54}
+    \subitem {x\_dir}, \hyperpage{54}
+    \subitem {y\_dir}, \hyperpage{54}
+  \item {spec.h}
+    \subitem {Action}, \hyperpage{257}, \hyperpage{259}
+    \subitem {Down}, \hyperpage{257}, \hyperpage{259}
+    \subitem {GameInfo\_t}, \hyperpage{256}, \hyperpage{258}
+    \subitem {Left}, \hyperpage{257}, \hyperpage{259}
+    \subitem {Pause}, \hyperpage{257}, \hyperpage{259}
+    \subitem {Right}, \hyperpage{257}, \hyperpage{259}
+    \subitem {Start}, \hyperpage{257}, \hyperpage{259}
+    \subitem {Terminate}, \hyperpage{257}, \hyperpage{259}
+    \subitem {Up}, \hyperpage{257}, \hyperpage{259}
+    \subitem {UserAction\_t}, \hyperpage{256}, \hyperpage{258}
+  \item {specification/spec.h}, \hyperpage{255}, \hyperpage{257}
+  \item {speed}
+    \subitem {game}, \hyperpage{26}
+    \subitem {GameInfo\_t}, \hyperpage{32}
+    \subitem {GameState}, \hyperpage{37}
+  \item {START}
+    \subitem {enums.hpp}, \hyperpage{67}
+  \item {Start}
+    \subitem {spec.h}, \hyperpage{257}, \hyperpage{259}
+  \item {START\_TEST}
+    \subitem {main.c}, \hyperpage{62}
+  \item {state}
+    \subitem {GameEngine}, \hyperpage{30}
+    \subitem {GameState}, \hyperpage{38}
+  \item {stringdata0}
+    \subitem {QT\_WARNING\_DISABLE\_DEPRECATED::qt\_meta\_stringdata\_QtInstance\_t}, 
+		\hyperpage{49}
+    \subitem {QT\_WARNING\_DISABLE\_DEPRECATED::qt\_meta\_stringdata\_QtWindow\_t}, 
+		\hyperpage{49}
+  \item {STRINGIFY}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{226}, \hyperpage{229}, 
+		\hyperpage{231}, \hyperpage{234}, \hyperpage{237}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{239}, \hyperpage{242}, 
+		\hyperpage{245}, \hyperpage{248}, \hyperpage{251}
+  \item {STRINGIFY\_HELPER}
+    \subitem {CMakeCCompilerId.c}, \hyperpage{226}, \hyperpage{229}, 
+		\hyperpage{232}, \hyperpage{234}, \hyperpage{237}
+    \subitem {CMakeCXXCompilerId.cpp}, \hyperpage{240}, \hyperpage{243}, 
+		\hyperpage{246}, \hyperpage{249}, \hyperpage{252}
+
+  \indexspace
+
+  \item {T\_BLOCK}
+    \subitem {back\_for\_model.h}, \hyperpage{271}
+  \item {t\_game\_config}
+    \subitem {game\_config.hpp}, \hyperpage{70}
+  \item {t\_GameState}
+    \subitem {game\_state.hpp}, \hyperpage{71}
+  \item {t\_Point}
+    \subitem {Point.h}, \hyperpage{78}
+  \item {tailSeg}
+    \subitem {SnakeImpl}, \hyperpage{54}
+  \item {Terminate}
+    \subitem {spec.h}, \hyperpage{257}, \hyperpage{259}
+  \item {terminate}
+    \subitem {Game Initialization and Termination}, \hyperpage{13}
+    \subitem {GameInstance}, \hyperpage{34}
+  \item {tetris/controller/controller.c}, \hyperpage{259}
+  \item {tetris/model/back\_for\_model/back\_for\_model.c}, 
+		\hyperpage{260}
+  \item {tetris/model/back\_for\_model/back\_for\_model.h}, 
+		\hyperpage{268}, \hyperpage{278}
+  \item {tetris/model/model.c}, \hyperpage{279}
+  \item {tetris/model/model.h}, \hyperpage{280}, \hyperpage{282}
+  \item {tetris/specification/spec.h}, \hyperpage{257}, \hyperpage{259}
+  \item {tetris/test/main.c}, \hyperpage{61}
+  \item {tetris/test/main.h}, \hyperpage{64}
+  \item {tetris\_gui/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.c}, 
+		\hyperpage{233}
+  \item {tetris\_gui/CMakeFiles/3.28.3/CompilerIdCXX/CMakeCXXCompilerId.cpp}, 
+		\hyperpage{247}
+  \item {tetris\_gui/CMakeFiles/Game.dir/game/main.c.o.d}, 
+		\hyperpage{255}
+  \item {tetris\_gui/CMakeFiles/Game.dir/Game\_autogen/mocs\_compilation.cpp.o.d}, 
+		\hyperpage{84}
+  \item {tetris\_gui/CMakeFiles/Game.dir/home/diamond/School-\/21/develop/CPP3\_BrickGame\_v2.0.ID\_1396153-\/1/src/GUI/desctop/UIEngine/Engine.cpp.o.d}, 
+		\hyperpage{84}
+  \item {tetris\_gui/CMakeFiles/Game.dir/home/diamond/School-\/21/develop/CPP3\_BrickGame\_v2.0.ID\_1396153-\/1/src/GUI/desctop/UIInstance/Instance.cpp.o.d}, 
+		\hyperpage{84}
+  \item {tetris\_gui/CMakeFiles/Game.dir/home/diamond/School-\/21/develop/CPP3\_BrickGame\_v2.0.ID\_1396153-\/1/src/GUI/desctop/view.cpp.o.d}, 
+		\hyperpage{84}
+  \item {tetris\_gui/CMakeFiles/Game.dir/tetris/controller/controller.c.o.d}, 
+		\hyperpage{283}
+  \item {tetris\_gui/CMakeFiles/Game.dir/tetris/model/back\_for\_model/back\_for\_model.c.o.d}, 
+		\hyperpage{283}
+  \item {tetris\_gui/CMakeFiles/Game.dir/tetris/model/model.c.o.d}, 
+		\hyperpage{283}
+  \item {tetris\_gui/Game\_autogen/AEYQW5UICG/moc\_Instance.cpp}, 
+		\hyperpage{87}, \hyperpage{89}
+  \item {tetris\_gui/Game\_autogen/AEYQW5UICG/moc\_Instance.cpp.d}, 
+		\hyperpage{90}
+  \item {tetris\_gui/Game\_autogen/moc\_predefs.h}, \hyperpage{154}, 
+		\hyperpage{212}
+  \item {tetris\_gui/Game\_autogen/mocs\_compilation.cpp}, 
+		\hyperpage{218}
+  \item {tetris\_gui/Game\_autogen/MOZGVDG3CQ/moc\_Engine.cpp}, 
+		\hyperpage{221}, \hyperpage{223}
+  \item {tetris\_gui/Game\_autogen/MOZGVDG3CQ/moc\_Engine.cpp.d}, 
+		\hyperpage{224}
+  \item {tetris\_terminal/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.c}, 
+		\hyperpage{235}
+  \item {tetris\_terminal/CMakeFiles/3.28.3/CompilerIdCXX/CMakeCXXCompilerId.cpp}, 
+		\hyperpage{250}
+  \item {tetris\_terminal/CMakeFiles/Game.dir/game/main.c.o.d}, 
+		\hyperpage{255}
+  \item {tetris\_terminal/CMakeFiles/Game.dir/home/diamond/School-\/21/develop/CPP3\_BrickGame\_v2.0.ID\_1396153-\/1/src/GUI/terminal/view.c.o.d}, 
+		\hyperpage{255}
+  \item {tetris\_terminal/CMakeFiles/Game.dir/tetris/controller/controller.c.o.d}, 
+		\hyperpage{283}
+  \item {tetris\_terminal/CMakeFiles/Game.dir/tetris/model/back\_for\_model/back\_for\_model.c.o.d}, 
+		\hyperpage{283}
+  \item {tetris\_terminal/CMakeFiles/Game.dir/tetris/model/model.c.o.d}, 
+		\hyperpage{283}
+  \item {texture}
+    \subitem {brick}, \hyperpage{20}
+  \item {time}
+    \subitem {game}, \hyperpage{26}
+  \item {timeFast}
+    \subitem {TimerImpl}, \hyperpage{56}
+  \item {timer}
+    \subitem {GameInstance}, \hyperpage{35}
+    \subitem {TimerImpl}, \hyperpage{56}
+  \item {timer\_create}
+    \subitem {GameInstance}, \hyperpage{35}
+  \item {timerFast}
+    \subitem {game\_config}, \hyperpage{27}
+  \item {TimerImpl}, \hyperpage{54}
+    \subitem {areYouReadySon}, \hyperpage{56}
+    \subitem {clock}, \hyperpage{55}
+    \subitem {getTimeFast}, \hyperpage{56}
+    \subitem {getTimer}, \hyperpage{56}
+    \subitem {getTimeSlow}, \hyperpage{56}
+    \subitem {lastUpdate}, \hyperpage{56}
+    \subitem {setTime}, \hyperpage{56}
+    \subitem {timeFast}, \hyperpage{56}
+    \subitem {timer}, \hyperpage{56}
+    \subitem {TimerImpl}, \hyperpage{55}
+    \subitem {timeSlow}, \hyperpage{56}
+  \item {timerSlow}
+    \subitem {game\_config}, \hyperpage{27}
+  \item {timeSlow}
+    \subitem {TimerImpl}, \hyperpage{56}
+
+  \indexspace
+
+  \item {unix}
+    \subitem {moc\_predefs.h}, \hyperpage{148}, \hyperpage{212}
+  \item {UP}
+    \subitem {enums.hpp}, \hyperpage{66}
+  \item {Up}
+    \subitem {spec.h}, \hyperpage{257}, \hyperpage{259}
+  \item {update}
+    \subitem {GameEngine}, \hyperpage{30}
+  \item {updateCurrentState}
+    \subitem {controller.c}, \hyperpage{260}
+    \subitem {controller.cpp}, \hyperpage{65}
+    \subitem {controller.h}, \hyperpage{58, 59}
+  \item {UserAction\_t}
+    \subitem {spec.h}, \hyperpage{256}, \hyperpage{258}
+  \item {userInput}
+    \subitem {controller.c}, \hyperpage{260}
+    \subitem {controller.cpp}, \hyperpage{65}
+    \subitem {controller.h}, \hyperpage{58, 59}
+
+  \indexspace
+
+  \item {vanish\_rows}
+    \subitem {back\_for\_model.c}, \hyperpage{267}
+    \subitem {back\_for\_model.h}, \hyperpage{277}
+  \item {VERSION}
+    \subitem {moc\_predefs.h}, \hyperpage{148}, \hyperpage{212}
+
+  \indexspace
+
+  \item {w}
+    \subitem {game\_config}, \hyperpage{27}
+  \item {WALL}
+    \subitem {enums.hpp}, \hyperpage{66}
+  \item {WITH\_GUI}
+    \subitem {moc\_predefs.h}, \hyperpage{148}, \hyperpage{212}
+  \item {writeHighScore}
+    \subitem {IRecord}, \hyperpage{43}
+    \subitem {RecordImpl}, \hyperpage{51}
+
+  \indexspace
+
+  \item {x}
+    \subitem {Point}, \hyperpage{47}
+  \item {x\_coor}
+    \subitem {brick}, \hyperpage{20}
+  \item {x\_dir}
+    \subitem {SnakeImpl}, \hyperpage{54}
+  \item {x\_size}
+    \subitem {field}, \hyperpage{21}
+  \item {x\_vector}
+    \subitem {brick}, \hyperpage{20}
+
+  \indexspace
+
+  \item {y}
+    \subitem {Point}, \hyperpage{47}
+  \item {y\_coor}
+    \subitem {brick}, \hyperpage{20}
+  \item {y\_dir}
+    \subitem {SnakeImpl}, \hyperpage{54}
+  \item {y\_size}
+    \subitem {field}, \hyperpage{21}
+  \item {y\_vector}
+    \subitem {brick}, \hyperpage{20}
+
+  \indexspace
+
+  \item {Z\_BLOCK}
+    \subitem {back\_for\_model.h}, \hyperpage{271}
+
+\end{theindex}

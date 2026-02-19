@@ -1,0 +1,53 @@
+\doxysection{Game State Accessors}
+\label{group__StateAccess}\index{Game State Accessors@{Game State Accessors}}
+
+
+Functions to retrieve game state information.  
+
+
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{group__StateAccess_gad4a6e8aefcd8413807ee551bbe82645b}{get\+\_\+model}} (\mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} \texorpdfstring{$\ast$}{*}model)
+\begin{DoxyCompactList}\small\item\em Gets complete game state for rendering. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{model_8h_a7ae0ecf5c69a8ef0f1aaa24acb1f76dd}{game\+\_\+t}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__StateAccess_ga258c910b6cfd3cee8301c33b037ae001}{get\+\_\+status}} (int pause)
+\begin{DoxyCompactList}\small\item\em Gets direct access to game state structure. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Functions to retrieve game state information. 
+
+
+
+\doxysubsection{Function Documentation}
+\label{group__StateAccess_gad4a6e8aefcd8413807ee551bbe82645b} 
+\index{Game State Accessors@{Game State Accessors}!get\_model@{get\_model}}
+\index{get\_model@{get\_model}!Game State Accessors@{Game State Accessors}}
+\doxysubsubsection{\texorpdfstring{get\_model()}{get\_model()}}
+{\footnotesize\ttfamily void get\+\_\+model (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{model }\end{DoxyParamCaption})}
+
+
+
+Gets complete game state for rendering. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ out}}  & {\em model} & Pointer to \doxylink{structGameInfo__t}{Game\+Info\+\_\+t} structure to populate \\
+\hline
+\end{DoxyParams}
+\label{group__StateAccess_ga258c910b6cfd3cee8301c33b037ae001} 
+\index{Game State Accessors@{Game State Accessors}!get\_status@{get\_status}}
+\index{get\_status@{get\_status}!Game State Accessors@{Game State Accessors}}
+\doxysubsubsection{\texorpdfstring{get\_status()}{get\_status()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{model_8h_a7ae0ecf5c69a8ef0f1aaa24acb1f76dd}{game\+\_\+t}} \texorpdfstring{$\ast$}{*} get\+\_\+status (\begin{DoxyParamCaption}\item[{int}]{pause }\end{DoxyParamCaption})}
+
+
+
+Gets direct access to game state structure. 
+
+\begin{DoxyReturn}{Returns}
+Pointer to the internal game\+\_\+t structure
+\end{DoxyReturn}
+\begin{DoxyWarning}{Warning}
+Use with caution as modifications affect core game logic 
+\end{DoxyWarning}

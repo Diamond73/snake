@@ -1,0 +1,68 @@
+\doxysection{game/controller.h File Reference}
+\label{game_2controller_8h}\index{game/controller.h@{game/controller.h}}
+{\ttfamily \#include "{}../specification/spec.\+h"{}}\newline
+{\ttfamily \#include $<$stdbool.\+h$>$}\newline
+Include dependency graph for controller.\+h\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=246pt]{game_2controller_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{game_2controller_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{game_2controller_8h_ab961f91e569a34b6984536633126257a}{user\+Input}} (\mbox{\hyperlink{specification_2spec_8h_a7ba289d7b97db30e0b7041ca2cef75a9}{User\+Action\+\_\+t}} action, bool hold)
+\begin{DoxyCompactList}\small\item\em Processes user input and modifies game state. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} \mbox{\hyperlink{game_2controller_8h_afd5762991a9248a0b4192983fd786a8f}{update\+Current\+State}} ()
+\begin{DoxyCompactList}\small\item\em Updates and returns current game state. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\label{game_2controller_8h_afd5762991a9248a0b4192983fd786a8f} 
+\index{controller.h@{controller.h}!updateCurrentState@{updateCurrentState}}
+\index{updateCurrentState@{updateCurrentState}!controller.h@{controller.h}}
+\doxysubsubsection{\texorpdfstring{updateCurrentState()}{updateCurrentState()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} update\+Current\+State (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Updates and returns current game state. 
+
+Calculates the new game state based on current parameters\+:
+\begin{DoxyItemize}
+\item Figure positions
+\item Score
+\item Level
+\item Field state
+\end{DoxyItemize}
+
+\begin{DoxyReturn}{Returns}
+\doxylink{structGameInfo__t}{Game\+Info\+\_\+t} structure with current game state 
+\end{DoxyReturn}
+\label{game_2controller_8h_ab961f91e569a34b6984536633126257a} 
+\index{controller.h@{controller.h}!userInput@{userInput}}
+\index{userInput@{userInput}!controller.h@{controller.h}}
+\doxysubsubsection{\texorpdfstring{userInput()}{userInput()}}
+{\footnotesize\ttfamily void user\+Input (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{specification_2spec_8h_a7ba289d7b97db30e0b7041ca2cef75a9}{User\+Action\+\_\+t}}}]{action,  }\item[{bool}]{hold }\end{DoxyParamCaption})}
+
+
+
+Processes user input and modifies game state. 
+
+This function takes a user action and a key hold flag, then updates the game state accordingly.
+
+
+\begin{DoxyParams}{Parameters}
+{\em action} & User action (from enum User\+Action\+\_\+t) \\
+\hline
+{\em hold} & Key hold flag (true -\/ key is held, false -\/ single press) \\
+\hline
+\end{DoxyParams}

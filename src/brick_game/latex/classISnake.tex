@@ -1,0 +1,109 @@
+\doxysection{ISnake Class Reference}
+\label{classISnake}\index{ISnake@{ISnake}}
+
+
+{\ttfamily \#include $<$Interfaces.\+hpp$>$}
+
+
+
+Inheritance diagram for ISnake\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=112pt]{classISnake__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classISnake_a2629d4036c38e4ee86a789edb06f33a3}{\texorpdfstring{$\sim$}{\string~}\+ISnake}} ()=default
+\item 
+virtual const std\+::list$<$ \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} $>$ \& \mbox{\hyperlink{classISnake_a1ad05aebe48aa160f54bff3b91af27b3}{get\+Segments}} () const =0
+\item 
+virtual \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \mbox{\hyperlink{classISnake_a3ac85fc58246427ed08834281c49c170}{get\+Head}} () const =0
+\item 
+virtual \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \mbox{\hyperlink{classISnake_aae5447be659a6ffc728387629ade7a96}{get\+Tail}} () const =0
+\item 
+virtual void \mbox{\hyperlink{classISnake_a464de5051c76c0f1f52ac1fb31cc0f82}{move}} ()=0
+\item 
+virtual void \mbox{\hyperlink{classISnake_a7443f62f8f950c8fd3467836d5ef6098}{grov}} ()=0
+\item 
+virtual void \mbox{\hyperlink{classISnake_ac894c0a52a06016336680e4a2efc566a}{set\+Dir}} (\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} new\+Dir)=0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\label{classISnake_a2629d4036c38e4ee86a789edb06f33a3} 
+\index{ISnake@{ISnake}!````~ISnake@{\texorpdfstring{$\sim$}{\string~}ISnake}}
+\index{````~ISnake@{\texorpdfstring{$\sim$}{\string~}ISnake}!ISnake@{ISnake}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}ISnake()}{\string~ISnake()}}
+{\footnotesize\ttfamily virtual ISnake\+::\texorpdfstring{$\sim$}{\string~}\+ISnake (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\label{classISnake_a3ac85fc58246427ed08834281c49c170} 
+\index{ISnake@{ISnake}!getHead@{getHead}}
+\index{getHead@{getHead}!ISnake@{ISnake}}
+\doxysubsubsection{\texorpdfstring{getHead()}{getHead()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} ISnake\+::get\+Head (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classSnakeImpl_ad6f9228b1e7ede2a8de0302100baa2d3}{Snake\+Impl}}.
+
+\label{classISnake_a1ad05aebe48aa160f54bff3b91af27b3} 
+\index{ISnake@{ISnake}!getSegments@{getSegments}}
+\index{getSegments@{getSegments}!ISnake@{ISnake}}
+\doxysubsubsection{\texorpdfstring{getSegments()}{getSegments()}}
+{\footnotesize\ttfamily virtual const std\+::list$<$ \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} $>$ \& ISnake\+::get\+Segments (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classSnakeImpl_ae8ef0dc4c234342feb67342ecc39be34}{Snake\+Impl}}.
+
+\label{classISnake_aae5447be659a6ffc728387629ade7a96} 
+\index{ISnake@{ISnake}!getTail@{getTail}}
+\index{getTail@{getTail}!ISnake@{ISnake}}
+\doxysubsubsection{\texorpdfstring{getTail()}{getTail()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} ISnake\+::get\+Tail (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classSnakeImpl_aeea4bc12c3aeaa9be8f1300348baab17}{Snake\+Impl}}.
+
+\label{classISnake_a7443f62f8f950c8fd3467836d5ef6098} 
+\index{ISnake@{ISnake}!grov@{grov}}
+\index{grov@{grov}!ISnake@{ISnake}}
+\doxysubsubsection{\texorpdfstring{grov()}{grov()}}
+{\footnotesize\ttfamily virtual void ISnake\+::grov (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classSnakeImpl_a92d8e6695cdea946c633c3a7e799de79}{Snake\+Impl}}.
+
+\label{classISnake_a464de5051c76c0f1f52ac1fb31cc0f82} 
+\index{ISnake@{ISnake}!move@{move}}
+\index{move@{move}!ISnake@{ISnake}}
+\doxysubsubsection{\texorpdfstring{move()}{move()}}
+{\footnotesize\ttfamily virtual void ISnake\+::move (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classSnakeImpl_aa71d8b5b5d15189d6e978792c48987d9}{Snake\+Impl}}.
+
+\label{classISnake_ac894c0a52a06016336680e4a2efc566a} 
+\index{ISnake@{ISnake}!setDir@{setDir}}
+\index{setDir@{setDir}!ISnake@{ISnake}}
+\doxysubsubsection{\texorpdfstring{setDir()}{setDir()}}
+{\footnotesize\ttfamily virtual void ISnake\+::set\+Dir (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}}}]{new\+Dir }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classSnakeImpl_a36350bb730150b1cfa33e412bbb1e454}{Snake\+Impl}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+snake/model/\mbox{\hyperlink{Interfaces_8hpp}{Interfaces.\+hpp}}\end{DoxyCompactItemize}

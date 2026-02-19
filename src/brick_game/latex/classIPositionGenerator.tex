@@ -1,0 +1,85 @@
+\doxysection{IPosition\+Generator Class Reference}
+\label{classIPositionGenerator}\index{IPositionGenerator@{IPositionGenerator}}
+
+
+{\ttfamily \#include $<$Interfaces.\+hpp$>$}
+
+
+
+Inheritance diagram for IPosition\+Generator\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=170pt]{classIPositionGenerator__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classIPositionGenerator_adea763652c837f23e46cecf41443164e}{\texorpdfstring{$\sim$}{\string~}\+IPosition\+Generator}} ()=default
+\item 
+virtual \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \mbox{\hyperlink{classIPositionGenerator_a582652b3a3250b47850279b46702b19f}{generate\+Pos\+For\+Cell}} (\mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} type, \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} prev\+Point)=0
+\item 
+virtual void \mbox{\hyperlink{classIPositionGenerator_a0dbffd41939980e317de889774ca0b93}{del\+Cell}} (\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} cell)=0
+\item 
+virtual void \mbox{\hyperlink{classIPositionGenerator_a0125c3f0bf6af9859550d9d826ef45dc}{add\+Cell}} (\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} cell)=0
+\item 
+virtual int \mbox{\hyperlink{classIPositionGenerator_afcb6c4872af98c7d9cecafb27c7af326}{get\+Size}} ()=0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\label{classIPositionGenerator_adea763652c837f23e46cecf41443164e} 
+\index{IPositionGenerator@{IPositionGenerator}!````~IPositionGenerator@{\texorpdfstring{$\sim$}{\string~}IPositionGenerator}}
+\index{````~IPositionGenerator@{\texorpdfstring{$\sim$}{\string~}IPositionGenerator}!IPositionGenerator@{IPositionGenerator}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}IPositionGenerator()}{\string~IPositionGenerator()}}
+{\footnotesize\ttfamily virtual IPosition\+Generator\+::\texorpdfstring{$\sim$}{\string~}\+IPosition\+Generator (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\label{classIPositionGenerator_a0125c3f0bf6af9859550d9d826ef45dc} 
+\index{IPositionGenerator@{IPositionGenerator}!addCell@{addCell}}
+\index{addCell@{addCell}!IPositionGenerator@{IPositionGenerator}}
+\doxysubsubsection{\texorpdfstring{addCell()}{addCell()}}
+{\footnotesize\ttfamily virtual void IPosition\+Generator\+::add\+Cell (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}}}]{cell }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classPositionGeneratorImpl_af7b22f370e255e3ef7a26e05cadd65fe}{Position\+Generator\+Impl}}.
+
+\label{classIPositionGenerator_a0dbffd41939980e317de889774ca0b93} 
+\index{IPositionGenerator@{IPositionGenerator}!delCell@{delCell}}
+\index{delCell@{delCell}!IPositionGenerator@{IPositionGenerator}}
+\doxysubsubsection{\texorpdfstring{delCell()}{delCell()}}
+{\footnotesize\ttfamily virtual void IPosition\+Generator\+::del\+Cell (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}}}]{cell }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classPositionGeneratorImpl_acd08b7c5dd72c6cdfe18ef28b802f132}{Position\+Generator\+Impl}}.
+
+\label{classIPositionGenerator_a582652b3a3250b47850279b46702b19f} 
+\index{IPositionGenerator@{IPositionGenerator}!generatePosForCell@{generatePosForCell}}
+\index{generatePosForCell@{generatePosForCell}!IPositionGenerator@{IPositionGenerator}}
+\doxysubsubsection{\texorpdfstring{generatePosForCell()}{generatePosForCell()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} IPosition\+Generator\+::generate\+Pos\+For\+Cell (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}}}]{type,  }\item[{\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}}}]{prev\+Point }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classPositionGeneratorImpl_af4458f4483965d54b698fc96e23743ae}{Position\+Generator\+Impl}}.
+
+\label{classIPositionGenerator_afcb6c4872af98c7d9cecafb27c7af326} 
+\index{IPositionGenerator@{IPositionGenerator}!getSize@{getSize}}
+\index{getSize@{getSize}!IPositionGenerator@{IPositionGenerator}}
+\doxysubsubsection{\texorpdfstring{getSize()}{getSize()}}
+{\footnotesize\ttfamily virtual int IPosition\+Generator\+::get\+Size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classPositionGeneratorImpl_a024f67fcc723f4ed78d262a8505f845d}{Position\+Generator\+Impl}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+snake/model/\mbox{\hyperlink{Interfaces_8hpp}{Interfaces.\+hpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,404 @@
+\doxysection{tetris/model/back\+\_\+for\+\_\+model/back\+\_\+for\+\_\+model.c File Reference}
+\label{back__for__model_8c}\index{tetris/model/back\_for\_model/back\_for\_model.c@{tetris/model/back\_for\_model/back\_for\_model.c}}
+{\ttfamily \#include "{}back\+\_\+for\+\_\+model.\+h"{}}\newline
+Include dependency graph for back\+\_\+for\+\_\+model.\+c\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=235pt]{back__for__model_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{back__for__model_8c_aa00a1e8c30eb2de08de6d3e2b3b59b07}{block\+\_\+get}} (int num, int \texorpdfstring{$\ast$}{*}size, int \texorpdfstring{$\ast$}{*}block\+\_\+text, int \texorpdfstring{$\ast$}{*}pos)
+\begin{DoxyCompactList}\small\item\em Gets block parameters by its number. \end{DoxyCompactList}\item 
+int \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} \mbox{\hyperlink{back__for__model_8c_a43b8042cf00f6267e9a1a02ae489b7c6}{get\+\_\+texture}} (int size, int texture\+\_\+num)
+\begin{DoxyCompactList}\small\item\em Returns block texture as a matrix. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \mbox{\hyperlink{back__for__model_8c_aa2b423b77d35b45c4c4419625abd5ed5}{constructor\+\_\+of\+\_\+field}} (int x\+\_\+size, int y\+\_\+size)
+\begin{DoxyCompactList}\small\item\em Creates and initializes a new game field. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \mbox{\hyperlink{back__for__model_8c_a0922dc476676c9612b21e11827008fe5}{constructor\+\_\+of\+\_\+brick\+\_\+t}} ()
+\begin{DoxyCompactList}\small\item\em Creates a new block with random parameters. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_a6778387fb1e60f0e8dd3b372207e4aa3}{eyes}} (\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} block, \mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} game\+\_\+field)
+\begin{DoxyCompactList}\small\item\em Checks if block can be placed at current position. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{back__for__model_8c_a5a775b2dd754862705b3ea5abae22d3a}{clear\+\_\+row}} (\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}game\+\_\+field, int y\+\_\+coor)
+\item 
+void \mbox{\hyperlink{back__for__model_8c_acdac99e7cb34ecd643f67b521f56cba2}{rotate\+\_\+dir}} (int \texorpdfstring{$\ast$}{*}x\+\_\+dir\+\_\+old, int \texorpdfstring{$\ast$}{*}y\+\_\+dir\+\_\+old, double angle)
+\begin{DoxyCompactList}\small\item\em Rotates movement direction vector. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{back__for__model_8c_abbe3de61c019aa66546b2fa07ee1be90}{move\+\_\+up\+\_\+row}} (\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}game\+\_\+field, int pos)
+\begin{DoxyCompactList}\small\item\em Shifts rows down after row removal. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_a7c6f5d66e2d92fbae52b58b9269e7b16}{vanish\+\_\+rows}} (\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}game\+\_\+field, \mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} block)
+\begin{DoxyCompactList}\small\item\em Removes completed rows from the game field. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_a68386d2dfc52c685afb4cb0f0ec94117}{get\+\_\+score}} (int num)
+\begin{DoxyCompactList}\small\item\em Calculates score based on number of removed rows. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_a097e6dd4f45b3f0dd727d260305b6975}{get\+\_\+level}} (int score)
+\begin{DoxyCompactList}\small\item\em Determines current game level based on score. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_aaf0cafd1052fb19d3f89c991eb7ca817}{cheak\+\_\+end}} (\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} space, int stop)
+\item 
+void \mbox{\hyperlink{back__for__model_8c_a8708985b5af2cbcd2ef47f548b217be5}{clear\+\_\+memory}} (int \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}texture, int size)
+\begin{DoxyCompactList}\small\item\em Frees memory allocated for. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_ace8a2b230685e83e0170ea3fb303e592}{move\+\_\+block}} (\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \texorpdfstring{$\ast$}{*}block, \mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \texorpdfstring{$\ast$}{*}new\+\_\+block, \mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}space, int pause, int \texorpdfstring{$\ast$}{*}score, int \texorpdfstring{$\ast$}{*}level, int \texorpdfstring{$\ast$}{*}high\+\_\+score)
+\begin{DoxyCompactList}\small\item\em Moves a block on the game field. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{back__for__model_8c_a2ab100d1612e6036315df246cd1aed4a}{put}} (\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} block, \mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}game\+\_\+field, int live\+\_\+or\+\_\+dead, int pause)
+\begin{DoxyCompactList}\small\item\em Places or removes a block from the game field. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_a187d6e6130fb7d60242892a0f9e2d427}{get\+\_\+bit}} (int pos, int num)
+\begin{DoxyCompactList}\small\item\em Gets the value of a specific bit in a number. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_aa3f1823495d8d2525bf94f1534e74fa3}{set\+\_\+bit}} (int pos, int num, int value)
+\begin{DoxyCompactList}\small\item\em Sets a specific bit in a number. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_a0d30a96f40967e4e2c6bc0fa46b02330}{rotate\+\_\+blocks}} (int shape, int size)
+\item 
+int \mbox{\hyperlink{back__for__model_8c_af96757c868d3cba465fd03c856c2ecee}{rotate\+\_\+protected}} (\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \texorpdfstring{$\ast$}{*}block, \mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} game\+\_\+field, int pause)
+\begin{DoxyCompactList}\small\item\em Performs a safe block rotation with collision checking. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{back__for__model_8c_ad338f231ac0a9e0d3ed47069fc70c452}{get\+\_\+high\+\_\+score}} ()
+\begin{DoxyCompactList}\small\item\em Reads high score from high\+\_\+score.\+txt file. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\label{back__for__model_8c_aa00a1e8c30eb2de08de6d3e2b3b59b07} 
+\index{back\_for\_model.c@{back\_for\_model.c}!block\_get@{block\_get}}
+\index{block\_get@{block\_get}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{block\_get()}{block\_get()}}
+{\footnotesize\ttfamily void block\+\_\+get (\begin{DoxyParamCaption}\item[{int}]{num,  }\item[{int \texorpdfstring{$\ast$}{*}}]{size,  }\item[{int \texorpdfstring{$\ast$}{*}}]{block\+\_\+text,  }\item[{int \texorpdfstring{$\ast$}{*}}]{pos }\end{DoxyParamCaption})}
+
+
+
+Gets block parameters by its number. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+ & {\em num} & Block number identifier \\
+\hline
+\mbox{\texttt{ out}}  & {\em size} & Pointer to store block size \\
+\hline
+\mbox{\texttt{ out}}  & {\em block\+\_\+text} & Pointer to store block texture \\
+\hline
+\mbox{\texttt{ out}}  & {\em pos} & Pointer to store position (may be unused) \\
+\hline
+\end{DoxyParams}
+\label{back__for__model_8c_aaf0cafd1052fb19d3f89c991eb7ca817} 
+\index{back\_for\_model.c@{back\_for\_model.c}!cheak\_end@{cheak\_end}}
+\index{cheak\_end@{cheak\_end}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{cheak\_end()}{cheak\_end()}}
+{\footnotesize\ttfamily int cheak\+\_\+end (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}}}]{space,  }\item[{int}]{stop }\end{DoxyParamCaption})}
+
+\label{back__for__model_8c_a8708985b5af2cbcd2ef47f548b217be5} 
+\index{back\_for\_model.c@{back\_for\_model.c}!clear\_memory@{clear\_memory}}
+\index{clear\_memory@{clear\_memory}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{clear\_memory()}{clear\_memory()}}
+{\footnotesize\ttfamily void clear\+\_\+memory (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}}]{texture,  }\item[{int}]{size }\end{DoxyParamCaption})}
+
+
+
+Frees memory allocated for. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em texture} & Pointer to texture array \\
+\hline
+{\em size} & Size of the texture \\
+\hline
+\end{DoxyParams}
+\label{back__for__model_8c_a5a775b2dd754862705b3ea5abae22d3a} 
+\index{back\_for\_model.c@{back\_for\_model.c}!clear\_row@{clear\_row}}
+\index{clear\_row@{clear\_row}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{clear\_row()}{clear\_row()}}
+{\footnotesize\ttfamily void clear\+\_\+row (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{game\+\_\+field,  }\item[{int}]{y\+\_\+coor }\end{DoxyParamCaption})}
+
+\label{back__for__model_8c_a0922dc476676c9612b21e11827008fe5} 
+\index{back\_for\_model.c@{back\_for\_model.c}!constructor\_of\_brick\_t@{constructor\_of\_brick\_t}}
+\index{constructor\_of\_brick\_t@{constructor\_of\_brick\_t}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{constructor\_of\_brick\_t()}{constructor\_of\_brick\_t()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} constructor\+\_\+of\+\_\+brick\+\_\+t (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Creates a new block with random parameters. 
+
+\begin{DoxyReturn}{Returns}
+Initialized brick\+\_\+t structure 
+\end{DoxyReturn}
+\label{back__for__model_8c_aa2b423b77d35b45c4c4419625abd5ed5} 
+\index{back\_for\_model.c@{back\_for\_model.c}!constructor\_of\_field@{constructor\_of\_field}}
+\index{constructor\_of\_field@{constructor\_of\_field}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{constructor\_of\_field()}{constructor\_of\_field()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} constructor\+\_\+of\+\_\+field (\begin{DoxyParamCaption}\item[{int}]{x\+\_\+size,  }\item[{int}]{y\+\_\+size }\end{DoxyParamCaption})}
+
+
+
+Creates and initializes a new game field. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em x\+\_\+size} & Width of the field \\
+\hline
+{\em y\+\_\+size} & Height of the field \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Initialized field\+\_\+t structure 
+\end{DoxyReturn}
+\label{back__for__model_8c_a6778387fb1e60f0e8dd3b372207e4aa3} 
+\index{back\_for\_model.c@{back\_for\_model.c}!eyes@{eyes}}
+\index{eyes@{eyes}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{eyes()}{eyes()}}
+{\footnotesize\ttfamily int eyes (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}}}]{block,  }\item[{\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}}}]{game\+\_\+field }\end{DoxyParamCaption})}
+
+
+
+Checks if block can be placed at current position. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em block} & Block to check \\
+\hline
+{\em game\+\_\+field} & Game field \\
+\hline
+{\em stop} & Stop flag (1 if block should stop) \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 if block can stop, 0 otherwise 
+\end{DoxyReturn}
+\label{back__for__model_8c_a187d6e6130fb7d60242892a0f9e2d427} 
+\index{back\_for\_model.c@{back\_for\_model.c}!get\_bit@{get\_bit}}
+\index{get\_bit@{get\_bit}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{get\_bit()}{get\_bit()}}
+{\footnotesize\ttfamily int get\+\_\+bit (\begin{DoxyParamCaption}\item[{int}]{pos,  }\item[{int}]{num }\end{DoxyParamCaption})}
+
+
+
+Gets the value of a specific bit in a number. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Bit position (0-\/based) \\
+\hline
+{\em num} & Number to check \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Bit value (0 or 1) 
+\end{DoxyReturn}
+\label{back__for__model_8c_ad338f231ac0a9e0d3ed47069fc70c452} 
+\index{back\_for\_model.c@{back\_for\_model.c}!get\_high\_score@{get\_high\_score}}
+\index{get\_high\_score@{get\_high\_score}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{get\_high\_score()}{get\_high\_score()}}
+{\footnotesize\ttfamily int get\+\_\+high\+\_\+score (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Reads high score from high\+\_\+score.\+txt file. 
+
+\begin{DoxyReturn}{Returns}
+Current high score value 
+\end{DoxyReturn}
+\label{back__for__model_8c_a097e6dd4f45b3f0dd727d260305b6975} 
+\index{back\_for\_model.c@{back\_for\_model.c}!get\_level@{get\_level}}
+\index{get\_level@{get\_level}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{get\_level()}{get\_level()}}
+{\footnotesize\ttfamily int get\+\_\+level (\begin{DoxyParamCaption}\item[{int}]{score }\end{DoxyParamCaption})}
+
+
+
+Determines current game level based on score. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em score} & Current game score \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Current level 
+\end{DoxyReturn}
+\label{back__for__model_8c_a68386d2dfc52c685afb4cb0f0ec94117} 
+\index{back\_for\_model.c@{back\_for\_model.c}!get\_score@{get\_score}}
+\index{get\_score@{get\_score}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{get\_score()}{get\_score()}}
+{\footnotesize\ttfamily int get\+\_\+score (\begin{DoxyParamCaption}\item[{int}]{num }\end{DoxyParamCaption})}
+
+
+
+Calculates score based on number of removed rows. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em num} & Number of rows removed \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Score points earned 
+\end{DoxyReturn}
+\label{back__for__model_8c_a43b8042cf00f6267e9a1a02ae489b7c6} 
+\index{back\_for\_model.c@{back\_for\_model.c}!get\_texture@{get\_texture}}
+\index{get\_texture@{get\_texture}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{get\_texture()}{get\_texture()}}
+{\footnotesize\ttfamily int \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} get\+\_\+texture (\begin{DoxyParamCaption}\item[{int}]{size,  }\item[{int}]{texture\+\_\+num }\end{DoxyParamCaption})}
+
+
+
+Returns block texture as a matrix. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em size} & Size of the block \\
+\hline
+{\em texture\+\_\+num} & Texture identifier \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Dynamically allocated 2D array representing the texture 
+\end{DoxyReturn}
+\label{back__for__model_8c_ace8a2b230685e83e0170ea3fb303e592} 
+\index{back\_for\_model.c@{back\_for\_model.c}!move\_block@{move\_block}}
+\index{move\_block@{move\_block}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{move\_block()}{move\_block()}}
+{\footnotesize\ttfamily int move\+\_\+block (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{block,  }\item[{\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{new\+\_\+block,  }\item[{\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{space,  }\item[{int}]{pause,  }\item[{int \texorpdfstring{$\ast$}{*}}]{score,  }\item[{int \texorpdfstring{$\ast$}{*}}]{level,  }\item[{int \texorpdfstring{$\ast$}{*}}]{high\+\_\+score }\end{DoxyParamCaption})}
+
+
+
+Moves a block on the game field. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in,out}}  & {\em block} & Pointer to current block \\
+\hline
+\mbox{\texttt{ in}}  & {\em new\+\_\+block} & Pointer to new block position \\
+\hline
+\mbox{\texttt{ in,out}}  & {\em space} & Pointer to game field \\
+\hline
+ & {\em pause} & Pause flag (1 if game is paused) \\
+\hline
+\mbox{\texttt{ out}}  & {\em score} & Pointer to store updated score \\
+\hline
+\mbox{\texttt{ out}}  & {\em level} & Pointer to store updated level \\
+\hline
+\mbox{\texttt{ out}}  & {\em high\+\_\+score} & Pointer to store updated high score \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+1 if movement was successful, 0 otherwise 
+\end{DoxyReturn}
+\label{back__for__model_8c_abbe3de61c019aa66546b2fa07ee1be90} 
+\index{back\_for\_model.c@{back\_for\_model.c}!move\_up\_row@{move\_up\_row}}
+\index{move\_up\_row@{move\_up\_row}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{move\_up\_row()}{move\_up\_row()}}
+{\footnotesize\ttfamily void move\+\_\+up\+\_\+row (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{game\+\_\+field,  }\item[{int}]{pos }\end{DoxyParamCaption})}
+
+
+
+Shifts rows down after row removal. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in,out}}  & {\em game\+\_\+field} & Pointer to game field \\
+\hline
+ & {\em pos} & Starting row position for shifting \\
+\hline
+\end{DoxyParams}
+\label{back__for__model_8c_a2ab100d1612e6036315df246cd1aed4a} 
+\index{back\_for\_model.c@{back\_for\_model.c}!put@{put}}
+\index{put@{put}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{put()}{put()}}
+{\footnotesize\ttfamily void put (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}}}]{block,  }\item[{\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{game\+\_\+field,  }\item[{int}]{live\+\_\+or\+\_\+dead,  }\item[{int}]{pause }\end{DoxyParamCaption})}
+
+
+
+Places or removes a block from the game field. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+ & {\em block} & Block to place/remove \\
+\hline
+\mbox{\texttt{ in,out}}  & {\em game\+\_\+field} & Pointer to game field \\
+\hline
+ & {\em live\+\_\+or\+\_\+dead} & 1 to place block, 0 to remove \\
+\hline
+ & {\em pause} & Pause flag (1 if game is paused) \\
+\hline
+\end{DoxyParams}
+\label{back__for__model_8c_a0d30a96f40967e4e2c6bc0fa46b02330} 
+\index{back\_for\_model.c@{back\_for\_model.c}!rotate\_blocks@{rotate\_blocks}}
+\index{rotate\_blocks@{rotate\_blocks}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{rotate\_blocks()}{rotate\_blocks()}}
+{\footnotesize\ttfamily int rotate\+\_\+blocks (\begin{DoxyParamCaption}\item[{int}]{shape,  }\item[{int}]{size }\end{DoxyParamCaption})}
+
+\label{back__for__model_8c_acdac99e7cb34ecd643f67b521f56cba2} 
+\index{back\_for\_model.c@{back\_for\_model.c}!rotate\_dir@{rotate\_dir}}
+\index{rotate\_dir@{rotate\_dir}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{rotate\_dir()}{rotate\_dir()}}
+{\footnotesize\ttfamily void rotate\+\_\+dir (\begin{DoxyParamCaption}\item[{int \texorpdfstring{$\ast$}{*}}]{x\+\_\+dir\+\_\+old,  }\item[{int \texorpdfstring{$\ast$}{*}}]{y\+\_\+dir\+\_\+old,  }\item[{double}]{angle }\end{DoxyParamCaption})}
+
+
+
+Rotates movement direction vector. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in,out}}  & {\em x\+\_\+dir\+\_\+old} & Pointer to X component of direction \\
+\hline
+\mbox{\texttt{ in,out}}  & {\em y\+\_\+dir\+\_\+old} & Pointer to Y component of direction \\
+\hline
+ & {\em angle} & Rotation angle in degrees \\
+\hline
+\end{DoxyParams}
+\label{back__for__model_8c_af96757c868d3cba465fd03c856c2ecee} 
+\index{back\_for\_model.c@{back\_for\_model.c}!rotate\_protected@{rotate\_protected}}
+\index{rotate\_protected@{rotate\_protected}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{rotate\_protected()}{rotate\_protected()}}
+{\footnotesize\ttfamily int rotate\+\_\+protected (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{block,  }\item[{\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}}}]{game\+\_\+field,  }\item[{int}]{pause }\end{DoxyParamCaption})}
+
+
+
+Performs a safe block rotation with collision checking. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in,out}}  & {\em block} & Pointer to block to rotate \\
+\hline
+ & {\em game\+\_\+field} & Game field for collision detection \\
+\hline
+ & {\em pause} & Pause flag (1 if game is paused) \\
+\hline
+\end{DoxyParams}
+\label{back__for__model_8c_aa3f1823495d8d2525bf94f1534e74fa3} 
+\index{back\_for\_model.c@{back\_for\_model.c}!set\_bit@{set\_bit}}
+\index{set\_bit@{set\_bit}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{set\_bit()}{set\_bit()}}
+{\footnotesize\ttfamily int set\+\_\+bit (\begin{DoxyParamCaption}\item[{int}]{pos,  }\item[{int}]{num,  }\item[{int}]{value }\end{DoxyParamCaption})}
+
+
+
+Sets a specific bit in a number. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Bit position (0-\/based) \\
+\hline
+{\em num} & Original number \\
+\hline
+{\em value} & Bit value to set (0 or 1) \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Modified number 
+\end{DoxyReturn}
+\label{back__for__model_8c_a7c6f5d66e2d92fbae52b58b9269e7b16} 
+\index{back\_for\_model.c@{back\_for\_model.c}!vanish\_rows@{vanish\_rows}}
+\index{vanish\_rows@{vanish\_rows}!back\_for\_model.c@{back\_for\_model.c}}
+\doxysubsubsection{\texorpdfstring{vanish\_rows()}{vanish\_rows()}}
+{\footnotesize\ttfamily int vanish\+\_\+rows (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \texorpdfstring{$\ast$}{*}}]{game\+\_\+field,  }\item[{\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}}}]{block }\end{DoxyParamCaption})}
+
+
+
+Removes completed rows from the game field. 
+
+
+\begin{DoxyParams}[1]{Parameters}
+\mbox{\texttt{ in,out}}  & {\em game\+\_\+field} & Pointer to game field \\
+\hline
+ & {\em block} & Current block \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Number of rows removed 
+\end{DoxyReturn}

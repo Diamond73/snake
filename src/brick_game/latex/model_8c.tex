@@ -1,0 +1,51 @@
+\doxysection{tetris/model/model.c File Reference}
+\label{model_8c}\index{tetris/model/model.c@{tetris/model/model.c}}
+{\ttfamily \#include "{}model.\+h"{}}\newline
+Include dependency graph for model.\+c\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{model_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{group__GameLifecycle_ga02fd73d861ef2e4aabb38c0c9ff82947}{init}} ()
+\begin{DoxyCompactList}\small\item\em Initializes the game state. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{model_8h_a7ae0ecf5c69a8ef0f1aaa24acb1f76dd}{game\+\_\+t}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{group__StateAccess_ga258c910b6cfd3cee8301c33b037ae001}{get\+\_\+status}} (int pause)
+\begin{DoxyCompactList}\small\item\em Gets direct access to game state structure. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__StateAccess_gad4a6e8aefcd8413807ee551bbe82645b}{get\+\_\+model}} (\mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} \texorpdfstring{$\ast$}{*}model)
+\begin{DoxyCompactList}\small\item\em Gets complete game state for rendering. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{group__PlayerActions_gac07368a2df423a2d816c04218b4d46e5}{move\+\_\+right}} ()
+\begin{DoxyCompactList}\small\item\em Moves current brick right if possible. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{group__PlayerActions_ga950ff18e09bf7b1f86eab179ffa2de32}{move\+\_\+left}} ()
+\begin{DoxyCompactList}\small\item\em Moves current brick left if possible. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{group__PlayerActions_ga7671b78f7b4152d76d847528b1920bf7}{rotate}} ()
+\begin{DoxyCompactList}\small\item\em Rotates current brick clockwise. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__PlayerActions_ga43dd67de752dcaadb6283c5262cb4429}{pause\+\_\+game}} ()
+\begin{DoxyCompactList}\small\item\em Toggles pause state. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{model_8c_a51ec3acf1a4fd54be74950a1d56ad956}{save\+\_\+high\+\_\+score}} (int high\+\_\+score)
+\begin{DoxyCompactList}\small\item\em Saves high score to persistent storage. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__GameLifecycle_ga74a45d2648335936561898c390281a6a}{terminate}} ()
+\begin{DoxyCompactList}\small\item\em Cleans up game resources. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__PlayerActions_gae0ed34f12610b82e33da59c5bd71aaf4}{fall}} ()
+\begin{DoxyCompactList}\small\item\em Immediately drops the brick down (hard drop) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\label{model_8c_a51ec3acf1a4fd54be74950a1d56ad956} 
+\index{model.c@{model.c}!save\_high\_score@{save\_high\_score}}
+\index{save\_high\_score@{save\_high\_score}!model.c@{model.c}}
+\doxysubsubsection{\texorpdfstring{save\_high\_score()}{save\_high\_score()}}
+{\footnotesize\ttfamily void save\+\_\+high\+\_\+score (\begin{DoxyParamCaption}\item[{int}]{high\+\_\+score }\end{DoxyParamCaption})}
+
+
+
+Saves high score to persistent storage. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em high\+\_\+score} & The score value to save \\
+\hline
+\end{DoxyParams}

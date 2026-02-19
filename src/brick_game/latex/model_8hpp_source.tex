@@ -1,0 +1,78 @@
+\doxysection{model.\+hpp}
+\label{model_8hpp_source}\index{snake/model/model.hpp@{snake/model/model.hpp}}
+\mbox{\hyperlink{model_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}Interfaces.hpp"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}game\_config.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}field/field.hpp"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}snake/snake.hpp"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}timer/timer.hpp"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}GameRules/GameRules.hpp"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}PositionGenerator/PositionGenerator.hpp"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}HighScore/HighScoreWriter.hpp"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}../../specification/spec.h"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <chrono>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }GameEngine}
+\DoxyCodeLine{00015\ \{}
+\DoxyCodeLine{00016\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{bool}\ initVar\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00018\ \ \ \ \ std::unique\_ptr<ISnake>\ snake\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00019\ \ \ \ \ std::unique\_ptr<IField>\ field\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00020\ \ \ \ \ std::unique\_ptr<IGameRules>\ rules\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00021\ \ \ \ \ std::unique\_ptr<IPositionGenerator>\ generator\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00022\ \ \ \ \ std::unique\_ptr<IRecord>\ record\ =\ \textcolor{keyword}{nullptr};}
+\DoxyCodeLine{00023\ \ \ \ \ t\_GameState\ state;}
+\DoxyCodeLine{00024\ \ \ \ \ t\_Point\ lastFoodPos;}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ GameEngine(std::unique\_ptr<ISnake>\ snake\_,}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<IField>\ field\_,}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<IGameRules>\ rules\_,}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<IPositionGenerator>\ pos\_gen\_,}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ std::unique\_ptr<IRecord>record\_)}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ :\ snake(std::move(snake\_))}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ ,\ field(std::move(field\_))}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ ,\ rules(std::move(rules\_))}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ ,\ generator(std::move(pos\_gen\_))}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ ,\ record(std::move(record\_))}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \{\}}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ update();}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ ChangeDir(Direction\ dir);}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ GameInfo\_t\ GetModel(\textcolor{keywordtype}{bool}\ ReadyToUpdate);}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ SetState(game\ stateState);}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ getScore();}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ getHighScore();}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ getLevel();}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ getSpeed();}
+\DoxyCodeLine{00046\ \};}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \textcolor{keyword}{class\ }GameInstance}
+\DoxyCodeLine{00049\ \{}
+\DoxyCodeLine{00050\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{inline}\ std::unique\_ptr<GameEngine>\ inst;}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{inline}\ std::unique\_ptr<ITimer>\ timer;}
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keyword}{static}\ std::unique\_ptr<ISnake>\ snake\_create(\textcolor{keyword}{const}\ t\_game\_config\ *config);}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keyword}{static}\ std::unique\_ptr<IField>\ field\_create(\textcolor{keyword}{const}\ t\_game\_config\ *config);}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keyword}{static}\ std::unique\_ptr<IGameRules>\ rule\_create();}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keyword}{static}\ std::unique\_ptr<IPositionGenerator>\ position\_generate\_create();}
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keyword}{static}\ std::unique\_ptr<ITimer>\ timer\_create(\textcolor{keyword}{const}\ t\_game\_config\ *config);}
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keyword}{static}\ std::unique\_ptr<IRecord>\ record\_create();}
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keywordtype}{bool}\ i;}
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{bool}\ isGameReady;}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{inline}\ \textcolor{keywordtype}{bool}\ isGamePause;}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00063\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00064\ \ \ \ \ GameInstance()\ :\ i(false)\ \{\}}
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ init(\textcolor{keyword}{const}\ t\_game\_config\ *config);}
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{void}\ left();}
+\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keywordtype}{void}\ right();}
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordtype}{void}\ pause();}
+\DoxyCodeLine{00069\ \ \ \ \ \textcolor{keywordtype}{void}\ terminate();}
+\DoxyCodeLine{00070\ \ \ \ \ GameInfo\_t\ get\_game();}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordtype}{void}\ GoGoFast();}
+\DoxyCodeLine{00072\ \};}
+
+\end{DoxyCode}

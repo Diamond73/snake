@@ -1,0 +1,162 @@
+\doxysection{Field\+Inp Class Reference}
+\label{classFieldInp}\index{FieldInp@{FieldInp}}
+
+
+{\ttfamily \#include $<$field.\+hpp$>$}
+
+
+
+Inheritance diagram for Field\+Inp\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=99pt]{classFieldInp__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Field\+Inp\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=99pt]{classFieldInp__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classFieldInp_ab1005af3be3f4c96cb20afacf7c15b4e}{Field\+Inp}} (int r, int c)
+\item 
+int \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classFieldInp_a05ba3ebd5ecdce5ef741bce5becfeea8}{for\+View}} () const override
+\item 
+int \mbox{\hyperlink{classFieldInp_af369ad1e7849c14ee04c566c3d846a2b}{get\+Height}} () const override
+\item 
+int \mbox{\hyperlink{classFieldInp_a1c8653ffe4112f820801463bf8e0eefa}{get\+Width}} () const override
+\item 
+\mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} \mbox{\hyperlink{classFieldInp_ae00ccdcbe0c44d218a519d98810be482}{get\+Cell}} (const \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \&point) const override
+\item 
+void \mbox{\hyperlink{classFieldInp_ad726bf77a7288100e8f35a074d40bb56}{set\+Cell}} (const \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \&point, \mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} type) override
+\item 
+void \mbox{\hyperlink{classFieldInp_aa96fd0d6330d8219d451ea2948d0c455}{clear}} () override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classIField}{IField}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classIField_a6510c908438ddfe39593a493417b7efe}{\texorpdfstring{$\sim$}{\string~}\+IField}} ()=default
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classFieldInp_a2d99a3649a7c60016423c8f4eed9f2a6}{data}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} \texorpdfstring{$\ast$}{*}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classFieldInp_aa51ebb539df88ab839fd97d97b3b9f35}{row\+\_\+ptrs}}
+\item 
+int \mbox{\hyperlink{classFieldInp_aa9924efb38e201f1c8c18d83266cabf2}{rows}}
+\item 
+int \mbox{\hyperlink{classFieldInp_abb8db0a9af2d772e7a12ca3fbf74e774}{cols}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\label{classFieldInp_ab1005af3be3f4c96cb20afacf7c15b4e} 
+\index{FieldInp@{FieldInp}!FieldInp@{FieldInp}}
+\index{FieldInp@{FieldInp}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{FieldInp()}{FieldInp()}}
+{\footnotesize\ttfamily Field\+Inp\+::\+Field\+Inp (\begin{DoxyParamCaption}\item[{int}]{r,  }\item[{int}]{c }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\label{classFieldInp_aa96fd0d6330d8219d451ea2948d0c455} 
+\index{FieldInp@{FieldInp}!clear@{clear}}
+\index{clear@{clear}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily void Field\+Inp\+::clear (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classIField_a7d51d32ca344e79d333696b71c025477}{IField}}.
+
+\label{classFieldInp_a05ba3ebd5ecdce5ef741bce5becfeea8} 
+\index{FieldInp@{FieldInp}!forView@{forView}}
+\index{forView@{forView}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{forView()}{forView()}}
+{\footnotesize\ttfamily int \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} Field\+Inp\+::for\+View (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classIField_aece967c4de1588e2622ecae6cca7aef0}{IField}}.
+
+\label{classFieldInp_ae00ccdcbe0c44d218a519d98810be482} 
+\index{FieldInp@{FieldInp}!getCell@{getCell}}
+\index{getCell@{getCell}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{getCell()}{getCell()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} Field\+Inp\+::get\+Cell (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \&}]{point }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classIField_ae30b8d81d1240d99261c7c11a4dc1b8b}{IField}}.
+
+\label{classFieldInp_af369ad1e7849c14ee04c566c3d846a2b} 
+\index{FieldInp@{FieldInp}!getHeight@{getHeight}}
+\index{getHeight@{getHeight}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{getHeight()}{getHeight()}}
+{\footnotesize\ttfamily int Field\+Inp\+::get\+Height (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classIField_aadb7ba96a2e0f0ef13ed9f91c9d32c20}{IField}}.
+
+\label{classFieldInp_a1c8653ffe4112f820801463bf8e0eefa} 
+\index{FieldInp@{FieldInp}!getWidth@{getWidth}}
+\index{getWidth@{getWidth}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{getWidth()}{getWidth()}}
+{\footnotesize\ttfamily int Field\+Inp\+::get\+Width (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classIField_a85849abc29696eee7c4d23f9a0a92783}{IField}}.
+
+\label{classFieldInp_ad726bf77a7288100e8f35a074d40bb56} 
+\index{FieldInp@{FieldInp}!setCell@{setCell}}
+\index{setCell@{setCell}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{setCell()}{setCell()}}
+{\footnotesize\ttfamily void Field\+Inp\+::set\+Cell (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \&}]{point,  }\item[{\mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}}}]{type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classIField_accc8086c98096c8adb40aba0571c78da}{IField}}.
+
+
+
+\doxysubsection{Member Data Documentation}
+\label{classFieldInp_abb8db0a9af2d772e7a12ca3fbf74e774} 
+\index{FieldInp@{FieldInp}!cols@{cols}}
+\index{cols@{cols}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{cols}{cols}}
+{\footnotesize\ttfamily int Field\+Inp\+::cols\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classFieldInp_a2d99a3649a7c60016423c8f4eed9f2a6} 
+\index{FieldInp@{FieldInp}!data@{data}}
+\index{data@{data}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{data}{data}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}}\mbox{[}$\,$\mbox{]}$>$ Field\+Inp\+::data\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classFieldInp_aa51ebb539df88ab839fd97d97b3b9f35} 
+\index{FieldInp@{FieldInp}!row\_ptrs@{row\_ptrs}}
+\index{row\_ptrs@{row\_ptrs}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{row\_ptrs}{row\_ptrs}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}}\texorpdfstring{$\ast$}{*}\mbox{[}$\,$\mbox{]}$>$ Field\+Inp\+::row\+\_\+ptrs\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classFieldInp_aa9924efb38e201f1c8c18d83266cabf2} 
+\index{FieldInp@{FieldInp}!rows@{rows}}
+\index{rows@{rows}!FieldInp@{FieldInp}}
+\doxysubsubsection{\texorpdfstring{rows}{rows}}
+{\footnotesize\ttfamily int Field\+Inp\+::rows\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+snake/model/field/\mbox{\hyperlink{field_8hpp}{field.\+hpp}}\item 
+snake/model/field/\mbox{\hyperlink{field_8cpp}{field.\+cpp}}\end{DoxyCompactItemize}

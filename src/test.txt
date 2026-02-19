@@ -1,0 +1,54 @@
+cd brick_game && make snake_test
+make[1]: вход в каталог «/home/diamond/School-21/develop/CPP3_BrickGame_v2.0.ID_1396153-1/src/brick_game»
+make[1]: «snake_test» не требует обновления.
+make[1]: выход из каталога «/home/diamond/School-21/develop/CPP3_BrickGame_v2.0.ID_1396153-1/src/brick_game»
+cd brick_game && make tetris_test
+make[1]: вход в каталог «/home/diamond/School-21/develop/CPP3_BrickGame_v2.0.ID_1396153-1/src/brick_game»
+make[1]: «tetris_test» не требует обновления.
+make[1]: выход из каталога «/home/diamond/School-21/develop/CPP3_BrickGame_v2.0.ID_1396153-1/src/brick_game»
+mkdir -p test
+mkdir -p test/snake
+mkdir -p test/tetris
+cp brick_game/snake_test/Game test/snake/
+cp brick_game/tetris_test/Game test/tetris/
+cd test/snake && ./Game
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from SnakeTest
+[ RUN      ] SnakeTest.TestOfInit
+/home/diamond/School-21/develop/CPP3_BrickGame_v2.0.ID_1396153-1/src/brick_game/snakeTest/main.cpp:25: Failure
+Expected equality of these values:
+  sizeSnake
+    Which is: 0
+  4
+
+/home/diamond/School-21/develop/CPP3_BrickGame_v2.0.ID_1396153-1/src/brick_game/snakeTest/main.cpp:26: Failure
+Expected equality of these values:
+  sizeEmpty
+    Which is: 264
+  196
+
+/home/diamond/School-21/develop/CPP3_BrickGame_v2.0.ID_1396153-1/src/brick_game/snakeTest/main.cpp:27: Failure
+Expected equality of these values:
+  sizeWals
+    Which is: 0
+  64
+
+/home/diamond/School-21/develop/CPP3_BrickGame_v2.0.ID_1396153-1/src/brick_game/snakeTest/main.cpp:32: Failure
+Expected equality of these values:
+  state.score
+    Which is: 0
+  4
+
+[  FAILED  ] SnakeTest.TestOfInit (0 ms)
+[ RUN      ] SnakeTest.TestOfEnd
+[       OK ] SnakeTest.TestOfEnd (0 ms)
+[----------] 2 tests from SnakeTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] SnakeTest.TestOfInit
+
+ 1 FAILED TEST

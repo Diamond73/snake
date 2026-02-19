@@ -1,0 +1,170 @@
+\doxysection{Snake\+Impl Class Reference}
+\label{classSnakeImpl}\index{SnakeImpl@{SnakeImpl}}
+
+
+{\ttfamily \#include $<$snake.\+hpp$>$}
+
+
+
+Inheritance diagram for Snake\+Impl\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=112pt]{classSnakeImpl__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Snake\+Impl\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=154pt]{classSnakeImpl__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSnakeImpl_ae3db01324358b0a48ed30f454d1cc83c}{Snake\+Impl}} (\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} start\+Pos, \mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} start\+Dir=\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aaa21507b40c80068eda19865706fdc2403}{Direction\+::\+RIGHT}}, int Lenght=4)
+\item 
+const std\+::list$<$ \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} $>$ \& \mbox{\hyperlink{classSnakeImpl_ae8ef0dc4c234342feb67342ecc39be34}{get\+Segments}} () const override
+\item 
+\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \mbox{\hyperlink{classSnakeImpl_ad6f9228b1e7ede2a8de0302100baa2d3}{get\+Head}} () const override
+\item 
+\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \mbox{\hyperlink{classSnakeImpl_aeea4bc12c3aeaa9be8f1300348baab17}{get\+Tail}} () const override
+\item 
+void \mbox{\hyperlink{classSnakeImpl_aa71d8b5b5d15189d6e978792c48987d9}{move}} () override
+\item 
+void \mbox{\hyperlink{classSnakeImpl_a92d8e6695cdea946c633c3a7e799de79}{grov}} () override
+\item 
+void \mbox{\hyperlink{classSnakeImpl_a36350bb730150b1cfa33e412bbb1e454}{set\+Dir}} (\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} new\+Dir) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classISnake}{ISnake}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classISnake_a2629d4036c38e4ee86a789edb06f33a3}{\texorpdfstring{$\sim$}{\string~}\+ISnake}} ()=default
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::list$<$ \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} $>$ \mbox{\hyperlink{classSnakeImpl_ac0c6e2e0288572bd6032635dd148970a}{body}}
+\item 
+\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \mbox{\hyperlink{classSnakeImpl_a2bd1b548b206a07103e590328bfc6759}{tail\+Seg}}
+\item 
+\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} \mbox{\hyperlink{classSnakeImpl_ab78d623d69f97b3c1da63f1e03084e8e}{curr\+Dir}}
+\item 
+int \mbox{\hyperlink{classSnakeImpl_a9768da9a377557746bedb47f1e70c163}{x\+\_\+dir}}
+\item 
+int \mbox{\hyperlink{classSnakeImpl_a284a58612b68669975dbe2992f4c78db}{y\+\_\+dir}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\label{classSnakeImpl_ae3db01324358b0a48ed30f454d1cc83c} 
+\index{SnakeImpl@{SnakeImpl}!SnakeImpl@{SnakeImpl}}
+\index{SnakeImpl@{SnakeImpl}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{SnakeImpl()}{SnakeImpl()}}
+{\footnotesize\ttfamily Snake\+Impl\+::\+Snake\+Impl (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}}}]{start\+Pos,  }\item[{\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}}}]{start\+Dir = {\ttfamily \mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aaa21507b40c80068eda19865706fdc2403}{Direction\+::\+RIGHT}}},  }\item[{int}]{Lenght = {\ttfamily 4} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\label{classSnakeImpl_ad6f9228b1e7ede2a8de0302100baa2d3} 
+\index{SnakeImpl@{SnakeImpl}!getHead@{getHead}}
+\index{getHead@{getHead}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{getHead()}{getHead()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} Snake\+Impl\+::get\+Head (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classISnake_a3ac85fc58246427ed08834281c49c170}{ISnake}}.
+
+\label{classSnakeImpl_ae8ef0dc4c234342feb67342ecc39be34} 
+\index{SnakeImpl@{SnakeImpl}!getSegments@{getSegments}}
+\index{getSegments@{getSegments}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{getSegments()}{getSegments()}}
+{\footnotesize\ttfamily const std\+::list$<$ \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} $>$ \& Snake\+Impl\+::get\+Segments (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classISnake_a1ad05aebe48aa160f54bff3b91af27b3}{ISnake}}.
+
+\label{classSnakeImpl_aeea4bc12c3aeaa9be8f1300348baab17} 
+\index{SnakeImpl@{SnakeImpl}!getTail@{getTail}}
+\index{getTail@{getTail}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{getTail()}{getTail()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} Snake\+Impl\+::get\+Tail (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classISnake_aae5447be659a6ffc728387629ade7a96}{ISnake}}.
+
+\label{classSnakeImpl_a92d8e6695cdea946c633c3a7e799de79} 
+\index{SnakeImpl@{SnakeImpl}!grov@{grov}}
+\index{grov@{grov}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{grov()}{grov()}}
+{\footnotesize\ttfamily void Snake\+Impl\+::grov (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classISnake_a7443f62f8f950c8fd3467836d5ef6098}{ISnake}}.
+
+\label{classSnakeImpl_aa71d8b5b5d15189d6e978792c48987d9} 
+\index{SnakeImpl@{SnakeImpl}!move@{move}}
+\index{move@{move}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{move()}{move()}}
+{\footnotesize\ttfamily void Snake\+Impl\+::move (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classISnake_a464de5051c76c0f1f52ac1fb31cc0f82}{ISnake}}.
+
+\label{classSnakeImpl_a36350bb730150b1cfa33e412bbb1e454} 
+\index{SnakeImpl@{SnakeImpl}!setDir@{setDir}}
+\index{setDir@{setDir}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{setDir()}{setDir()}}
+{\footnotesize\ttfamily void Snake\+Impl\+::set\+Dir (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}}}]{new\+Dir }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classISnake_ac894c0a52a06016336680e4a2efc566a}{ISnake}}.
+
+
+
+\doxysubsection{Member Data Documentation}
+\label{classSnakeImpl_ac0c6e2e0288572bd6032635dd148970a} 
+\index{SnakeImpl@{SnakeImpl}!body@{body}}
+\index{body@{body}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{body}{body}}
+{\footnotesize\ttfamily std\+::list$<$\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}}$>$ Snake\+Impl\+::body\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classSnakeImpl_ab78d623d69f97b3c1da63f1e03084e8e} 
+\index{SnakeImpl@{SnakeImpl}!currDir@{currDir}}
+\index{currDir@{currDir}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{currDir}{currDir}}
+{\footnotesize\ttfamily \mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} Snake\+Impl\+::curr\+Dir\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classSnakeImpl_a2bd1b548b206a07103e590328bfc6759} 
+\index{SnakeImpl@{SnakeImpl}!tailSeg@{tailSeg}}
+\index{tailSeg@{tailSeg}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{tailSeg}{tailSeg}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} Snake\+Impl\+::tail\+Seg\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classSnakeImpl_a9768da9a377557746bedb47f1e70c163} 
+\index{SnakeImpl@{SnakeImpl}!x\_dir@{x\_dir}}
+\index{x\_dir@{x\_dir}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{x\_dir}{x\_dir}}
+{\footnotesize\ttfamily int Snake\+Impl\+::x\+\_\+dir\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classSnakeImpl_a284a58612b68669975dbe2992f4c78db} 
+\index{SnakeImpl@{SnakeImpl}!y\_dir@{y\_dir}}
+\index{y\_dir@{y\_dir}!SnakeImpl@{SnakeImpl}}
+\doxysubsubsection{\texorpdfstring{y\_dir}{y\_dir}}
+{\footnotesize\ttfamily int Snake\+Impl\+::y\+\_\+dir\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+snake/model/snake/\mbox{\hyperlink{snake_8hpp}{snake.\+hpp}}\item 
+snake/model/snake/\mbox{\hyperlink{snake_8cpp}{snake.\+cpp}}\end{DoxyCompactItemize}

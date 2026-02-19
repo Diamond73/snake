@@ -1,0 +1,51 @@
+\doxysection{model.\+h}
+\label{model_8h_source}\index{tetris/model/model.h@{tetris/model/model.h}}
+\mbox{\hyperlink{model_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#ifndef\ MODEL\_H}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#define\ MODEL\_H}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <math.h>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <stdio.h>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <stdlib.h>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ <time.h>}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ "{}../specification/spec.h"{}}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ "{}back\_for\_model/back\_for\_model.h"{}}}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }game\ \{}
+\DoxyCodeLine{00028\ \ \ brick\_t\ now;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00029\ \ \ brick\_t\ next;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00030\ \ \ field\_t\ game\_field;\ }
+\DoxyCodeLine{00031\ \ \ \textcolor{keywordtype}{int}\ score;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00032\ \ \ \textcolor{keywordtype}{int}\ high\_score;\ \ \ \ \ }
+\DoxyCodeLine{00033\ \ \ \textcolor{keywordtype}{int}\ level;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00034\ \ \ \textcolor{keywordtype}{int}\ speed;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \textcolor{keywordtype}{int}\ pause;\ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00036\ \ \ clock\_t\ time;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00037\ \}\ game\_t;}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00054\ \textcolor{keywordtype}{void}\ init();}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00064\ \textcolor{keywordtype}{void}\ terminate();}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00078\ \textcolor{keywordtype}{int}\ move\_right();}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00084\ \textcolor{keywordtype}{int}\ move\_left();}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00090\ \textcolor{keywordtype}{int}\ rotate();}
+\DoxyCodeLine{00091\ }
+\DoxyCodeLine{00099\ \textcolor{keywordtype}{void}\ pause\_game();}
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00104\ \textcolor{keywordtype}{void}\ fall();}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00118\ \textcolor{keywordtype}{void}\ get\_model(GameInfo\_t\ *model);}
+\DoxyCodeLine{00119\ }
+\DoxyCodeLine{00126\ game\_t\ *get\_status(\textcolor{keywordtype}{int}\ pause);}
+\DoxyCodeLine{00127\ }
+\DoxyCodeLine{00134\ \textcolor{keywordtype}{void}\ save\_high\_score(\textcolor{keywordtype}{int}\ high\_score);}
+\DoxyCodeLine{00135\ }
+\DoxyCodeLine{00136\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MODEL\_H}}
+
+\end{DoxyCode}

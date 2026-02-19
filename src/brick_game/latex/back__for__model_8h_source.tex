@@ -1,0 +1,77 @@
+\doxysection{back\+\_\+for\+\_\+model.\+h}
+\label{back__for__model_8h_source}\index{tetris/model/back\_for\_model/back\_for\_model.h@{tetris/model/back\_for\_model/back\_for\_model.h}}
+\mbox{\hyperlink{back__for__model_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ BACK\_FOR\_MODEL\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ BACK\_FOR\_MODEL\_H}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <math.h>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <stdio.h>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <stdlib.h>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{comment}{//\ Tetromino\ blocks\ as\ numeric\ representations}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#define\ I\_BLOCK\ 240\ }}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#define\ J\_BLOCK\ 30\ \ }}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#define\ L\_BLOCK\ 57\ \ }}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#define\ O\_BLOCK\ 15\ \ }}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#define\ S\_BLOCK\ 51\ \ }}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#define\ Z\_BLOCK\ 60\ \ }}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#define\ T\_BLOCK\ 58\ \ }}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }brick\ \{}
+\DoxyCodeLine{00020\ \ \ \textcolor{keywordtype}{int}\ block\_text;\ }
+\DoxyCodeLine{00021\ \ \ \textcolor{keywordtype}{int}\ x\_vector;\ \ \ }
+\DoxyCodeLine{00022\ \ \ \textcolor{keywordtype}{int}\ y\_vector;\ \ \ }
+\DoxyCodeLine{00023\ \ \ \textcolor{keywordtype}{int}\ size;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00024\ \ \ \textcolor{keywordtype}{int}\ x\_coor;\ \ \ \ \ }
+\DoxyCodeLine{00025\ \ \ \textcolor{keywordtype}{int}\ y\_coor;\ \ \ \ \ }
+\DoxyCodeLine{00026\ \ \ \textcolor{keywordtype}{int}\ **texture;\ \ }
+\DoxyCodeLine{00027\ \}\ brick\_t;}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00032\ \textcolor{keyword}{typedef}\ \textcolor{keyword}{struct\ }field\ \{}
+\DoxyCodeLine{00033\ \ \ \textcolor{keywordtype}{int}\ **game\_field;\ }
+\DoxyCodeLine{00034\ \ \ \textcolor{keywordtype}{int}\ x\_size;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \textcolor{keywordtype}{int}\ y\_size;\ \ \ \ \ \ \ }
+\DoxyCodeLine{00036\ \}\ field\_t;}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00045\ \textcolor{keywordtype}{void}\ block\_get(\textcolor{keywordtype}{int}\ num,\ \textcolor{keywordtype}{int}\ *size,\ \textcolor{keywordtype}{int}\ *block\_text,\ \textcolor{keywordtype}{int}\ *pos);}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00053\ \textcolor{keywordtype}{int}\ **get\_texture(\textcolor{keywordtype}{int}\ size,\ \textcolor{keywordtype}{int}\ texture\_num);}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00061\ field\_t\ constructor\_of\_field(\textcolor{keywordtype}{int}\ x\_size,\ \textcolor{keywordtype}{int}\ y\_size);}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00074\ \textcolor{keywordtype}{int}\ move\_block(brick\_t\ *block,\ brick\_t\ *new\_block,\ field\_t\ *space,\ \textcolor{keywordtype}{int}\ pause,}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ *score,\ \textcolor{keywordtype}{int}\ *level,\ \textcolor{keywordtype}{int}\ *high\_score);}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00083\ \textcolor{keywordtype}{void}\ rotate\_dir(\textcolor{keywordtype}{int}\ *x\_dir\_old,\ \textcolor{keywordtype}{int}\ *y\_dir\_old,\ \textcolor{keywordtype}{double}\ angle);}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00092\ \textcolor{keywordtype}{void}\ put(brick\_t\ block,\ field\_t\ *game\_field,\ \textcolor{keywordtype}{int}\ live\_or\_dead,\ \textcolor{keywordtype}{int}\ pause);}
+\DoxyCodeLine{00093\ }
+\DoxyCodeLine{00101\ \textcolor{keywordtype}{int}\ eyes(brick\_t\ block,\ field\_t\ game\_field);}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00107\ brick\_t\ constructor\_of\_brick\_t();}
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00115\ \textcolor{keywordtype}{int}\ get\_bit(\textcolor{keywordtype}{int}\ pos,\ \textcolor{keywordtype}{int}\ num);}
+\DoxyCodeLine{00116\ }
+\DoxyCodeLine{00124\ \textcolor{keywordtype}{int}\ set\_bit(\textcolor{keywordtype}{int}\ pos,\ \textcolor{keywordtype}{int}\ num,\ \textcolor{keywordtype}{int}\ value);}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00132\ \textcolor{keywordtype}{int}\ rotate\_block(\textcolor{keywordtype}{int}\ shape,\ \textcolor{keywordtype}{int}\ size);}
+\DoxyCodeLine{00133\ }
+\DoxyCodeLine{00140\ \textcolor{keywordtype}{int}\ rotate\_protected(brick\_t\ *block,\ field\_t\ game\_field,\ \textcolor{keywordtype}{int}\ pause);}
+\DoxyCodeLine{00141\ }
+\DoxyCodeLine{00148\ \textcolor{keywordtype}{int}\ vanish\_rows(field\_t\ *game\_field,\ brick\_t\ block);}
+\DoxyCodeLine{00149\ }
+\DoxyCodeLine{00155\ \textcolor{keywordtype}{void}\ move\_up\_row(field\_t\ *game\_field,\ \textcolor{keywordtype}{int}\ pos);}
+\DoxyCodeLine{00156\ }
+\DoxyCodeLine{00162\ \textcolor{keywordtype}{int}\ get\_score(\textcolor{keywordtype}{int}\ num);}
+\DoxyCodeLine{00163\ }
+\DoxyCodeLine{00169\ \textcolor{keywordtype}{int}\ get\_level(\textcolor{keywordtype}{int}\ score);}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00177\ \textcolor{keywordtype}{int}\ check\_end(field\_t\ space,\ \textcolor{keywordtype}{int}\ stop);}
+\DoxyCodeLine{00178\ }
+\DoxyCodeLine{00183\ \textcolor{keywordtype}{int}\ get\_high\_score();}
+\DoxyCodeLine{00184\ }
+\DoxyCodeLine{00190\ \textcolor{keywordtype}{void}\ clear\_memory(\textcolor{keywordtype}{int}\ **texture,\ \textcolor{keywordtype}{int}\ size);}
+\DoxyCodeLine{00191\ }
+\DoxyCodeLine{00192\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ BACK\_FOR\_MODEL\_H}}
+
+\end{DoxyCode}

@@ -1,0 +1,150 @@
+\doxysection{game Struct Reference}
+\label{structgame}\index{game@{game}}
+
+
+Main game state structure containing all model data.  
+
+
+
+
+{\ttfamily \#include $<$model.\+h$>$}
+
+
+
+Collaboration diagram for game\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=169pt]{structgame__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \mbox{\hyperlink{structgame_a26067af3f93a6c6bf8134fd85c25fd44}{now}}
+\begin{DoxyCompactList}\small\item\em Currently active falling brick. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} \mbox{\hyperlink{structgame_a8a59425166f4a1eb68b3809e787abdff}{next}}
+\begin{DoxyCompactList}\small\item\em Next brick that will appear. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} \mbox{\hyperlink{structgame_aaaac37756120f7d63d7642f84e1b58ea}{game\+\_\+field}}
+\begin{DoxyCompactList}\small\item\em 2D game field matrix \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{structgame_af3ed17909828bd041bda4844f48dba23}{score}}
+\begin{DoxyCompactList}\small\item\em Current player score. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{structgame_add966d1418bbd8e617ea106195ca589e}{high\+\_\+score}}
+\begin{DoxyCompactList}\small\item\em All-\/time high score. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{structgame_a27c64004f1e87b3423be23261c98b026}{level}}
+\begin{DoxyCompactList}\small\item\em Current game level (affects speed) \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{structgame_a363ab7c02aaea8d7b882e932f1add934}{speed}}
+\begin{DoxyCompactList}\small\item\em Current falling speed (ms per frame) \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{structgame_a9d446ee4bf59c98f5f2ac027eac495dc}{pause}}
+\begin{DoxyCompactList}\small\item\em Pause state (0 = Start 1 = Work 2 = Pause 3 = End) \end{DoxyCompactList}\item 
+clock\+\_\+t \mbox{\hyperlink{structgame_ac15b8f0ac49a5a2041b9eb97055c8c03}{time}}
+\begin{DoxyCompactList}\small\item\em Timer for movement calculations. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Main game state structure containing all model data. 
+
+This structure holds the complete game state including\+:
+\begin{DoxyItemize}
+\item Current and next tetromino pieces
+\item Game field matrix
+\item Score and level information
+\item Timing and pause states 
+\end{DoxyItemize}
+
+\doxysubsection{Member Data Documentation}
+\label{structgame_aaaac37756120f7d63d7642f84e1b58ea} 
+\index{game@{game}!game\_field@{game\_field}}
+\index{game\_field@{game\_field}!game@{game}}
+\doxysubsubsection{\texorpdfstring{game\_field}{game\_field}}
+{\footnotesize\ttfamily \mbox{\hyperlink{back__for__model_8h_a7db8c8ca34fa465e4d204974ef2a91ea}{field\+\_\+t}} game\+::game\+\_\+field}
+
+
+
+2D game field matrix 
+
+\label{structgame_add966d1418bbd8e617ea106195ca589e} 
+\index{game@{game}!high\_score@{high\_score}}
+\index{high\_score@{high\_score}!game@{game}}
+\doxysubsubsection{\texorpdfstring{high\_score}{high\_score}}
+{\footnotesize\ttfamily int game\+::high\+\_\+score}
+
+
+
+All-\/time high score. 
+
+\label{structgame_a27c64004f1e87b3423be23261c98b026} 
+\index{game@{game}!level@{level}}
+\index{level@{level}!game@{game}}
+\doxysubsubsection{\texorpdfstring{level}{level}}
+{\footnotesize\ttfamily int game\+::level}
+
+
+
+Current game level (affects speed) 
+
+\label{structgame_a8a59425166f4a1eb68b3809e787abdff} 
+\index{game@{game}!next@{next}}
+\index{next@{next}!game@{game}}
+\doxysubsubsection{\texorpdfstring{next}{next}}
+{\footnotesize\ttfamily \mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} game\+::next}
+
+
+
+Next brick that will appear. 
+
+\label{structgame_a26067af3f93a6c6bf8134fd85c25fd44} 
+\index{game@{game}!now@{now}}
+\index{now@{now}!game@{game}}
+\doxysubsubsection{\texorpdfstring{now}{now}}
+{\footnotesize\ttfamily \mbox{\hyperlink{back__for__model_8h_ae7464a62d680db791726c391cb3937b0}{brick\+\_\+t}} game\+::now}
+
+
+
+Currently active falling brick. 
+
+\label{structgame_a9d446ee4bf59c98f5f2ac027eac495dc} 
+\index{game@{game}!pause@{pause}}
+\index{pause@{pause}!game@{game}}
+\doxysubsubsection{\texorpdfstring{pause}{pause}}
+{\footnotesize\ttfamily int game\+::pause}
+
+
+
+Pause state (0 = Start 1 = Work 2 = Pause 3 = End) 
+
+\label{structgame_af3ed17909828bd041bda4844f48dba23} 
+\index{game@{game}!score@{score}}
+\index{score@{score}!game@{game}}
+\doxysubsubsection{\texorpdfstring{score}{score}}
+{\footnotesize\ttfamily int game\+::score}
+
+
+
+Current player score. 
+
+\label{structgame_a363ab7c02aaea8d7b882e932f1add934} 
+\index{game@{game}!speed@{speed}}
+\index{speed@{speed}!game@{game}}
+\doxysubsubsection{\texorpdfstring{speed}{speed}}
+{\footnotesize\ttfamily int game\+::speed}
+
+
+
+Current falling speed (ms per frame) 
+
+\label{structgame_ac15b8f0ac49a5a2041b9eb97055c8c03} 
+\index{game@{game}!time@{time}}
+\index{time@{time}!game@{game}}
+\doxysubsubsection{\texorpdfstring{time}{time}}
+{\footnotesize\ttfamily clock\+\_\+t game\+::time}
+
+
+
+Timer for movement calculations. 
+
+
+
+The documentation for this struct was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+tetris/model/\mbox{\hyperlink{model_8h}{model.\+h}}\end{DoxyCompactItemize}

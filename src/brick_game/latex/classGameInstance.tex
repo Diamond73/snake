@@ -1,0 +1,188 @@
+\doxysection{Game\+Instance Class Reference}
+\label{classGameInstance}\index{GameInstance@{GameInstance}}
+
+
+{\ttfamily \#include $<$model.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classGameInstance_a4960d24b6dbc4d273882cb55db1e022c}{Game\+Instance}} ()
+\item 
+void \mbox{\hyperlink{classGameInstance_a10227474f868c75c955a6779e19f15ff}{left}} ()
+\item 
+void \mbox{\hyperlink{classGameInstance_a47d94999ddd3ad3cda185af65beeefa0}{right}} ()
+\item 
+void \mbox{\hyperlink{classGameInstance_ada5bb1e60f17973213cfcf2f03255a7a}{pause}} ()
+\item 
+void \mbox{\hyperlink{classGameInstance_a22431d9d7e90ca3d2c3d35fae99db804}{terminate}} ()
+\item 
+\mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} \mbox{\hyperlink{classGameInstance_af94b999849de706a66f684dc33de4441}{get\+\_\+game}} ()
+\item 
+void \mbox{\hyperlink{classGameInstance_a9a259788e5430fdff6c9d1dbb1091211}{Go\+Go\+Fast}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void \mbox{\hyperlink{classGameInstance_a7ceee11e49e26c857847e4e061012787}{init}} (const \mbox{\hyperlink{game__config_8hpp_a3ed63f1b3628fb4a44f3fde09053d090}{t\+\_\+game\+\_\+config}} \texorpdfstring{$\ast$}{*}config)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classISnake}{ISnake}} $>$ \mbox{\hyperlink{classGameInstance_a798e29edfed8eecdadfeb083ddf341d8}{snake\+\_\+create}} (const \mbox{\hyperlink{game__config_8hpp_a3ed63f1b3628fb4a44f3fde09053d090}{t\+\_\+game\+\_\+config}} \texorpdfstring{$\ast$}{*}config)
+\item 
+static std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIField}{IField}} $>$ \mbox{\hyperlink{classGameInstance_acf29f556bcd49a2f39abd4e3cb71ed96}{field\+\_\+create}} (const \mbox{\hyperlink{game__config_8hpp_a3ed63f1b3628fb4a44f3fde09053d090}{t\+\_\+game\+\_\+config}} \texorpdfstring{$\ast$}{*}config)
+\item 
+static std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIGameRules}{IGame\+Rules}} $>$ \mbox{\hyperlink{classGameInstance_a69bf47130cc372b942727d91b7528d25}{rule\+\_\+create}} ()
+\item 
+static std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIPositionGenerator}{IPosition\+Generator}} $>$ \mbox{\hyperlink{classGameInstance_a08a3c4fcc73ff126475adf8dab172112}{position\+\_\+generate\+\_\+create}} ()
+\item 
+static std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classITimer}{ITimer}} $>$ \mbox{\hyperlink{classGameInstance_aa8f2ba664e20ff57d949e808b527f85a}{timer\+\_\+create}} (const \mbox{\hyperlink{game__config_8hpp_a3ed63f1b3628fb4a44f3fde09053d090}{t\+\_\+game\+\_\+config}} \texorpdfstring{$\ast$}{*}config)
+\item 
+static std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIRecord}{IRecord}} $>$ \mbox{\hyperlink{classGameInstance_a4b58e79be8bba50bb77d09b110872fc3}{record\+\_\+create}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classGameInstance_a2dfdcd6b4632d8681caef7b915674b9a}{i}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classGameEngine}{Game\+Engine}} $>$ \mbox{\hyperlink{classGameInstance_a9678ffc4d2b1a1333c55562f73bec9c0}{inst}}
+\item 
+static std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classITimer}{ITimer}} $>$ \mbox{\hyperlink{classGameInstance_af7b126f091c681ed094fd312f8d8d951}{timer}}
+\item 
+static bool \mbox{\hyperlink{classGameInstance_ae87a619127ded6d830ae4c8792a45ad0}{is\+Game\+Ready}}
+\item 
+static bool \mbox{\hyperlink{classGameInstance_acd794a659b53c3ee8df5f69410191504}{is\+Game\+Pause}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\label{classGameInstance_a4960d24b6dbc4d273882cb55db1e022c} 
+\index{GameInstance@{GameInstance}!GameInstance@{GameInstance}}
+\index{GameInstance@{GameInstance}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{GameInstance()}{GameInstance()}}
+{\footnotesize\ttfamily Game\+Instance\+::\+Game\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\label{classGameInstance_acf29f556bcd49a2f39abd4e3cb71ed96} 
+\index{GameInstance@{GameInstance}!field\_create@{field\_create}}
+\index{field\_create@{field\_create}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{field\_create()}{field\_create()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIField}{IField}} $>$ Game\+Instance\+::field\+\_\+create (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{game__config_8hpp_a3ed63f1b3628fb4a44f3fde09053d090}{t\+\_\+game\+\_\+config}} \texorpdfstring{$\ast$}{*}}]{config }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\label{classGameInstance_af94b999849de706a66f684dc33de4441} 
+\index{GameInstance@{GameInstance}!get\_game@{get\_game}}
+\index{get\_game@{get\_game}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{get\_game()}{get\_game()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} Game\+Instance\+::get\+\_\+game (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameInstance_a9a259788e5430fdff6c9d1dbb1091211} 
+\index{GameInstance@{GameInstance}!GoGoFast@{GoGoFast}}
+\index{GoGoFast@{GoGoFast}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{GoGoFast()}{GoGoFast()}}
+{\footnotesize\ttfamily void Game\+Instance\+::\+Go\+Go\+Fast (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameInstance_a7ceee11e49e26c857847e4e061012787} 
+\index{GameInstance@{GameInstance}!init@{init}}
+\index{init@{init}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily void Game\+Instance\+::init (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{game__config_8hpp_a3ed63f1b3628fb4a44f3fde09053d090}{t\+\_\+game\+\_\+config}} \texorpdfstring{$\ast$}{*}}]{config }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\label{classGameInstance_a10227474f868c75c955a6779e19f15ff} 
+\index{GameInstance@{GameInstance}!left@{left}}
+\index{left@{left}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{left()}{left()}}
+{\footnotesize\ttfamily void Game\+Instance\+::left (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameInstance_ada5bb1e60f17973213cfcf2f03255a7a} 
+\index{GameInstance@{GameInstance}!pause@{pause}}
+\index{pause@{pause}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily void Game\+Instance\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameInstance_a08a3c4fcc73ff126475adf8dab172112} 
+\index{GameInstance@{GameInstance}!position\_generate\_create@{position\_generate\_create}}
+\index{position\_generate\_create@{position\_generate\_create}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{position\_generate\_create()}{position\_generate\_create()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIPositionGenerator}{IPosition\+Generator}} $>$ Game\+Instance\+::position\+\_\+generate\+\_\+create (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\label{classGameInstance_a4b58e79be8bba50bb77d09b110872fc3} 
+\index{GameInstance@{GameInstance}!record\_create@{record\_create}}
+\index{record\_create@{record\_create}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{record\_create()}{record\_create()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIRecord}{IRecord}} $>$ Game\+Instance\+::record\+\_\+create (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\label{classGameInstance_a47d94999ddd3ad3cda185af65beeefa0} 
+\index{GameInstance@{GameInstance}!right@{right}}
+\index{right@{right}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{right()}{right()}}
+{\footnotesize\ttfamily void Game\+Instance\+::right (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameInstance_a69bf47130cc372b942727d91b7528d25} 
+\index{GameInstance@{GameInstance}!rule\_create@{rule\_create}}
+\index{rule\_create@{rule\_create}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{rule\_create()}{rule\_create()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIGameRules}{IGame\+Rules}} $>$ Game\+Instance\+::rule\+\_\+create (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\label{classGameInstance_a798e29edfed8eecdadfeb083ddf341d8} 
+\index{GameInstance@{GameInstance}!snake\_create@{snake\_create}}
+\index{snake\_create@{snake\_create}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{snake\_create()}{snake\_create()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classISnake}{ISnake}} $>$ Game\+Instance\+::snake\+\_\+create (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{game__config_8hpp_a3ed63f1b3628fb4a44f3fde09053d090}{t\+\_\+game\+\_\+config}} \texorpdfstring{$\ast$}{*}}]{config }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\label{classGameInstance_a22431d9d7e90ca3d2c3d35fae99db804} 
+\index{GameInstance@{GameInstance}!terminate@{terminate}}
+\index{terminate@{terminate}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{terminate()}{terminate()}}
+{\footnotesize\ttfamily void Game\+Instance\+::terminate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameInstance_aa8f2ba664e20ff57d949e808b527f85a} 
+\index{GameInstance@{GameInstance}!timer\_create@{timer\_create}}
+\index{timer\_create@{timer\_create}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{timer\_create()}{timer\_create()}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classITimer}{ITimer}} $>$ Game\+Instance\+::timer\+\_\+create (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{game__config_8hpp_a3ed63f1b3628fb4a44f3fde09053d090}{t\+\_\+game\+\_\+config}} \texorpdfstring{$\ast$}{*}}]{config }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+
+
+\doxysubsection{Member Data Documentation}
+\label{classGameInstance_a2dfdcd6b4632d8681caef7b915674b9a} 
+\index{GameInstance@{GameInstance}!i@{i}}
+\index{i@{i}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{i}{i}}
+{\footnotesize\ttfamily bool Game\+Instance\+::i\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classGameInstance_a9678ffc4d2b1a1333c55562f73bec9c0} 
+\index{GameInstance@{GameInstance}!inst@{inst}}
+\index{inst@{inst}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{inst}{inst}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classGameEngine}{Game\+Engine}}$>$ Game\+Instance\+::inst\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}, {\ttfamily [private]}}
+
+\label{classGameInstance_acd794a659b53c3ee8df5f69410191504} 
+\index{GameInstance@{GameInstance}!isGamePause@{isGamePause}}
+\index{isGamePause@{isGamePause}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{isGamePause}{isGamePause}}
+{\footnotesize\ttfamily bool Game\+Instance\+::is\+Game\+Pause\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}, {\ttfamily [private]}}
+
+\label{classGameInstance_ae87a619127ded6d830ae4c8792a45ad0} 
+\index{GameInstance@{GameInstance}!isGameReady@{isGameReady}}
+\index{isGameReady@{isGameReady}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{isGameReady}{isGameReady}}
+{\footnotesize\ttfamily bool Game\+Instance\+::is\+Game\+Ready\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}, {\ttfamily [private]}}
+
+\label{classGameInstance_af7b126f091c681ed094fd312f8d8d951} 
+\index{GameInstance@{GameInstance}!timer@{timer}}
+\index{timer@{timer}!GameInstance@{GameInstance}}
+\doxysubsubsection{\texorpdfstring{timer}{timer}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classITimer}{ITimer}}$>$ Game\+Instance\+::timer\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}, {\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+snake/model/\mbox{\hyperlink{model_8hpp}{model.\+hpp}}\item 
+snake/model/\mbox{\hyperlink{model_8cpp}{model.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,109 @@
+\doxysection{IField Class Reference}
+\label{classIField}\index{IField@{IField}}
+
+
+{\ttfamily \#include $<$Interfaces.\+hpp$>$}
+
+
+
+Inheritance diagram for IField\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=99pt]{classIField__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classIField_a6510c908438ddfe39593a493417b7efe}{\texorpdfstring{$\sim$}{\string~}\+IField}} ()=default
+\item 
+virtual \mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} \mbox{\hyperlink{classIField_ae30b8d81d1240d99261c7c11a4dc1b8b}{get\+Cell}} (const \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \&point) const =0
+\item 
+virtual void \mbox{\hyperlink{classIField_accc8086c98096c8adb40aba0571c78da}{set\+Cell}} (const \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \&, \mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} type)=0
+\item 
+virtual int \mbox{\hyperlink{classIField_a85849abc29696eee7c4d23f9a0a92783}{get\+Width}} () const =0
+\item 
+virtual int \mbox{\hyperlink{classIField_aadb7ba96a2e0f0ef13ed9f91c9d32c20}{get\+Height}} () const =0
+\item 
+virtual int \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classIField_aece967c4de1588e2622ecae6cca7aef0}{for\+View}} () const =0
+\item 
+virtual void \mbox{\hyperlink{classIField_a7d51d32ca344e79d333696b71c025477}{clear}} ()=0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\label{classIField_a6510c908438ddfe39593a493417b7efe} 
+\index{IField@{IField}!````~IField@{\texorpdfstring{$\sim$}{\string~}IField}}
+\index{````~IField@{\texorpdfstring{$\sim$}{\string~}IField}!IField@{IField}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}IField()}{\string~IField()}}
+{\footnotesize\ttfamily virtual IField\+::\texorpdfstring{$\sim$}{\string~}\+IField (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\label{classIField_a7d51d32ca344e79d333696b71c025477} 
+\index{IField@{IField}!clear@{clear}}
+\index{clear@{clear}!IField@{IField}}
+\doxysubsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily virtual void IField\+::clear (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classFieldInp_aa96fd0d6330d8219d451ea2948d0c455}{Field\+Inp}}.
+
+\label{classIField_aece967c4de1588e2622ecae6cca7aef0} 
+\index{IField@{IField}!forView@{forView}}
+\index{forView@{forView}!IField@{IField}}
+\doxysubsubsection{\texorpdfstring{forView()}{forView()}}
+{\footnotesize\ttfamily virtual int \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} IField\+::for\+View (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classFieldInp_a05ba3ebd5ecdce5ef741bce5becfeea8}{Field\+Inp}}.
+
+\label{classIField_ae30b8d81d1240d99261c7c11a4dc1b8b} 
+\index{IField@{IField}!getCell@{getCell}}
+\index{getCell@{getCell}!IField@{IField}}
+\doxysubsubsection{\texorpdfstring{getCell()}{getCell()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} IField\+::get\+Cell (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \&}]{point }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classFieldInp_ae00ccdcbe0c44d218a519d98810be482}{Field\+Inp}}.
+
+\label{classIField_aadb7ba96a2e0f0ef13ed9f91c9d32c20} 
+\index{IField@{IField}!getHeight@{getHeight}}
+\index{getHeight@{getHeight}!IField@{IField}}
+\doxysubsubsection{\texorpdfstring{getHeight()}{getHeight()}}
+{\footnotesize\ttfamily virtual int IField\+::get\+Height (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classFieldInp_af369ad1e7849c14ee04c566c3d846a2b}{Field\+Inp}}.
+
+\label{classIField_a85849abc29696eee7c4d23f9a0a92783} 
+\index{IField@{IField}!getWidth@{getWidth}}
+\index{getWidth@{getWidth}!IField@{IField}}
+\doxysubsubsection{\texorpdfstring{getWidth()}{getWidth()}}
+{\footnotesize\ttfamily virtual int IField\+::get\+Width (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classFieldInp_a1c8653ffe4112f820801463bf8e0eefa}{Field\+Inp}}.
+
+\label{classIField_accc8086c98096c8adb40aba0571c78da} 
+\index{IField@{IField}!setCell@{setCell}}
+\index{setCell@{setCell}!IField@{IField}}
+\doxysubsubsection{\texorpdfstring{setCell()}{setCell()}}
+{\footnotesize\ttfamily virtual void IField\+::set\+Cell (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \&}]{,  }\item[{\mbox{\hyperlink{enums_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}}}]{type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classFieldInp_ad726bf77a7288100e8f35a074d40bb56}{Field\+Inp}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+snake/model/\mbox{\hyperlink{Interfaces_8hpp}{Interfaces.\+hpp}}\end{DoxyCompactItemize}

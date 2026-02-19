@@ -1,0 +1,23 @@
+\doxysection{Position\+Generator.\+hpp}
+\label{PositionGenerator_8hpp_source}\index{snake/model/PositionGenerator/PositionGenerator.hpp@{snake/model/PositionGenerator/PositionGenerator.hpp}}
+\mbox{\hyperlink{PositionGenerator_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}../Interfaces.hpp"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <random>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <chrono>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <list>}}
+\DoxyCodeLine{00006\ \textcolor{keyword}{class\ }PositionGeneratorImpl:\ \textcolor{keyword}{public}\ IPositionGenerator\{}
+\DoxyCodeLine{00007\ \ \ \ \ std::list<t\_Point>\ freeCell;}
+\DoxyCodeLine{00008\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00009\ \ \ \ \ \ \ \ \ t\_Point\ generatePosForCell(}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \ \ \ \ CellType\ type,}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ \ \ \ \ t\_Point\ prevPoint}
+\DoxyCodeLine{00012\ \ \ \ \ \ \ \ \ )\textcolor{keyword}{override};}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ delCell(t\_Point\ cell)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00014\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ addCell(t\_Point\ cell)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00015\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ getSize()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \};}
+
+\end{DoxyCode}

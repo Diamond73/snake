@@ -1,0 +1,39 @@
+\doxysection{game/main.h File Reference}
+\label{game_2main_8h}\index{game/main.h@{game/main.h}}
+
+
+Main header file combining all game components.  
+
+
+{\ttfamily \#include $<$stdbool.\+h$>$}\newline
+{\ttfamily \#include $<$stdlib.\+h$>$}\newline
+{\ttfamily \#include "{}controller.\+h"{}}\newline
+{\ttfamily \#include "{}../../\+GUI/view.\+h"{}}\newline
+{\ttfamily \#include $<$ncurses.\+h$>$}\newline
+{\ttfamily \#include $<$time.\+h$>$}\newline
+Include dependency graph for main.\+h\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{game_2main_8h__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=125pt]{game_2main_8h__dep__incl}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Detailed Description}
+Main header file combining all game components. 
+
+Contains includes for all core modules\+:
+\begin{DoxyItemize}
+\item Rendering (view)
+\item Game logic (model)
+\item Input handling (controller)
+\item ncurses library for terminal output 
+\end{DoxyItemize}

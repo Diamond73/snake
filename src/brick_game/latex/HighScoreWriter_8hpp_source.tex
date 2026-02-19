@@ -1,0 +1,22 @@
+\doxysection{High\+Score\+Writer.\+hpp}
+\label{HighScoreWriter_8hpp_source}\index{snake/model/HighScore/HighScoreWriter.hpp@{snake/model/HighScore/HighScoreWriter.hpp}}
+\mbox{\hyperlink{HighScoreWriter_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#include\ "{}../Interfaces.hpp"{}}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{keyword}{class\ }RecordImpl\ :\ \textcolor{keyword}{public}\ IRecord}
+\DoxyCodeLine{00006\ \{}
+\DoxyCodeLine{00007\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00008\ \ \ \ \ \textcolor{keywordtype}{int}\ HighScore;}
+\DoxyCodeLine{00009\ \ \ \ \ std::string\ name;}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00012\ \ \ \ \ RecordImpl()\ ;}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{void}\ writeHighScore()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{void}\ checkHighScore(\textcolor{keywordtype}{int}\ score)\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{int}\ getHighScore()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00016\ \};}
+
+\end{DoxyCode}

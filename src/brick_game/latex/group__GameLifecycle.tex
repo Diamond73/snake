@@ -1,0 +1,54 @@
+\doxysection{Game Initialization and Termination}
+\label{group__GameLifecycle}\index{Game Initialization and Termination@{Game Initialization and Termination}}
+
+
+Functions for starting and ending the game session.  
+
+
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{group__GameLifecycle_ga02fd73d861ef2e4aabb38c0c9ff82947}{init}} ()
+\begin{DoxyCompactList}\small\item\em Initializes the game state. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__GameLifecycle_ga74a45d2648335936561898c390281a6a}{terminate}} ()
+\begin{DoxyCompactList}\small\item\em Cleans up game resources. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Functions for starting and ending the game session. 
+
+
+
+\doxysubsection{Function Documentation}
+\label{group__GameLifecycle_ga02fd73d861ef2e4aabb38c0c9ff82947} 
+\index{Game Initialization and Termination@{Game Initialization and Termination}!init@{init}}
+\index{init@{init}!Game Initialization and Termination@{Game Initialization and Termination}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily void init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Initializes the game state. 
+
+Sets up\+:
+\begin{DoxyItemize}
+\item Empty game field
+\item Initial brick positions
+\item Default scores and level
+\item Random number generation 
+\end{DoxyItemize}\label{group__GameLifecycle_ga74a45d2648335936561898c390281a6a} 
+\index{Game Initialization and Termination@{Game Initialization and Termination}!terminate@{terminate}}
+\index{terminate@{terminate}!Game Initialization and Termination@{Game Initialization and Termination}}
+\doxysubsubsection{\texorpdfstring{terminate()}{terminate()}}
+{\footnotesize\ttfamily void terminate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Cleans up game resources. 
+
+Performs\+:
+\begin{DoxyItemize}
+\item Memory deallocation
+\item High score saving
+\item State reset 
+\end{DoxyItemize}

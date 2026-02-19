@@ -1,0 +1,91 @@
+\doxysection{Player Control Functions}
+\label{group__PlayerActions}\index{Player Control Functions@{Player Control Functions}}
+
+
+Gameplay actions triggered by user input.  
+
+
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{group__PlayerActions_gac07368a2df423a2d816c04218b4d46e5}{move\+\_\+right}} ()
+\begin{DoxyCompactList}\small\item\em Moves current brick right if possible. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{group__PlayerActions_ga950ff18e09bf7b1f86eab179ffa2de32}{move\+\_\+left}} ()
+\begin{DoxyCompactList}\small\item\em Moves current brick left if possible. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{group__PlayerActions_ga7671b78f7b4152d76d847528b1920bf7}{rotate}} ()
+\begin{DoxyCompactList}\small\item\em Rotates current brick clockwise. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__PlayerActions_ga43dd67de752dcaadb6283c5262cb4429}{pause\+\_\+game}} ()
+\begin{DoxyCompactList}\small\item\em Toggles pause state. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{group__PlayerActions_gae0ed34f12610b82e33da59c5bd71aaf4}{fall}} ()
+\begin{DoxyCompactList}\small\item\em Immediately drops the brick down (hard drop) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Gameplay actions triggered by user input. 
+
+
+
+\doxysubsection{Function Documentation}
+\label{group__PlayerActions_gae0ed34f12610b82e33da59c5bd71aaf4} 
+\index{Player Control Functions@{Player Control Functions}!fall@{fall}}
+\index{fall@{fall}!Player Control Functions@{Player Control Functions}}
+\doxysubsubsection{\texorpdfstring{fall()}{fall()}}
+{\footnotesize\ttfamily void fall (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Immediately drops the brick down (hard drop) 
+
+\label{group__PlayerActions_ga950ff18e09bf7b1f86eab179ffa2de32} 
+\index{Player Control Functions@{Player Control Functions}!move\_left@{move\_left}}
+\index{move\_left@{move\_left}!Player Control Functions@{Player Control Functions}}
+\doxysubsubsection{\texorpdfstring{move\_left()}{move\_left()}}
+{\footnotesize\ttfamily int move\+\_\+left (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Moves current brick left if possible. 
+
+\begin{DoxyReturn}{Returns}
+1 if movement succeeded, 0 if blocked 
+\end{DoxyReturn}
+\label{group__PlayerActions_gac07368a2df423a2d816c04218b4d46e5} 
+\index{Player Control Functions@{Player Control Functions}!move\_right@{move\_right}}
+\index{move\_right@{move\_right}!Player Control Functions@{Player Control Functions}}
+\doxysubsubsection{\texorpdfstring{move\_right()}{move\_right()}}
+{\footnotesize\ttfamily int move\+\_\+right (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Moves current brick right if possible. 
+
+\begin{DoxyReturn}{Returns}
+1 if movement succeeded, 0 if blocked 
+\end{DoxyReturn}
+\label{group__PlayerActions_ga43dd67de752dcaadb6283c5262cb4429} 
+\index{Player Control Functions@{Player Control Functions}!pause\_game@{pause\_game}}
+\index{pause\_game@{pause\_game}!Player Control Functions@{Player Control Functions}}
+\doxysubsubsection{\texorpdfstring{pause\_game()}{pause\_game()}}
+{\footnotesize\ttfamily void pause\+\_\+game (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Toggles pause state. 
+
+Switches between\+:
+\begin{DoxyItemize}
+\item 1 = Game paused
+\item 0 = Game running 
+\end{DoxyItemize}\label{group__PlayerActions_ga7671b78f7b4152d76d847528b1920bf7} 
+\index{Player Control Functions@{Player Control Functions}!rotate@{rotate}}
+\index{rotate@{rotate}!Player Control Functions@{Player Control Functions}}
+\doxysubsubsection{\texorpdfstring{rotate()}{rotate()}}
+{\footnotesize\ttfamily int rotate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Rotates current brick clockwise. 
+
+\begin{DoxyReturn}{Returns}
+1 if rotation succeeded, 0 if blocked 
+\end{DoxyReturn}

@@ -1,0 +1,172 @@
+\doxysection{Game\+Engine Class Reference}
+\label{classGameEngine}\index{GameEngine@{GameEngine}}
+
+
+{\ttfamily \#include $<$model.\+hpp$>$}
+
+
+
+Collaboration diagram for Game\+Engine\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=213pt]{classGameEngine__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classGameEngine_a950c85f02515dfb0cf4e8f4a8b60eb5e}{Game\+Engine}} (std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classISnake}{ISnake}} $>$ snake\+\_\+, std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIField}{IField}} $>$ field\+\_\+, std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIGameRules}{IGame\+Rules}} $>$ rules\+\_\+, std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIPositionGenerator}{IPosition\+Generator}} $>$ pos\+\_\+gen\+\_\+, std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIRecord}{IRecord}} $>$record\+\_\+)
+\item 
+void \mbox{\hyperlink{classGameEngine_ae03241b464040b659b6a91f27920e8c3}{update}} ()
+\item 
+void \mbox{\hyperlink{classGameEngine_a6f3281fe6125e9e79c23fdfee8e3c7d5}{Change\+Dir}} (\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}} dir)
+\item 
+\mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} \mbox{\hyperlink{classGameEngine_adb1984a1e3ed9bfaea3e72c05e39fafb}{Get\+Model}} (bool Ready\+To\+Update)
+\item 
+void \mbox{\hyperlink{classGameEngine_aa81973ddce77f5f3fb53ae330954d933}{Set\+State}} (\mbox{\hyperlink{structgame}{game}} state\+State)
+\item 
+int \mbox{\hyperlink{classGameEngine_ac65bb1691a2cac757acde32d4fbfee85}{get\+Score}} ()
+\item 
+int \mbox{\hyperlink{classGameEngine_a7ced233dea368c2ce44b6475312c6536}{get\+High\+Score}} ()
+\item 
+int \mbox{\hyperlink{classGameEngine_aeda9e37e8cbbe2ed534b9ac0cbf8d46d}{get\+Level}} ()
+\item 
+int \mbox{\hyperlink{classGameEngine_a65d83bd379a1f36777b1de1f562e9611}{get\+Speed}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classGameEngine_ae99ff6d6469be29c91a54a338e79103d}{init\+Var}} = false
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classISnake}{ISnake}} $>$ \mbox{\hyperlink{classGameEngine_a5977defdb5118c4ebd927ca0aec99282}{snake}} = nullptr
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIField}{IField}} $>$ \mbox{\hyperlink{classGameEngine_a97fbfbba6a1310e59112e96f39898d99}{field}} = nullptr
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIGameRules}{IGame\+Rules}} $>$ \mbox{\hyperlink{classGameEngine_a81a81cef36b5d8e79494662fc7cc2a9a}{rules}} = nullptr
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIPositionGenerator}{IPosition\+Generator}} $>$ \mbox{\hyperlink{classGameEngine_a2b7a3daadc9571937b724c9ca484cd59}{generator}} = nullptr
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIRecord}{IRecord}} $>$ \mbox{\hyperlink{classGameEngine_ac1c797da695359a2832dc2faf2bd640b}{record}} = nullptr
+\item 
+\mbox{\hyperlink{game__state_8hpp_a5f8918bf566af198b4ca2361b8623d9f}{t\+\_\+\+Game\+State}} \mbox{\hyperlink{classGameEngine_aec7292e0827746ccff6c44c2a4090a5b}{state}}
+\item 
+\mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} \mbox{\hyperlink{classGameEngine_aa228e000384414f90eb0c134d228c83a}{last\+Food\+Pos}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\label{classGameEngine_a950c85f02515dfb0cf4e8f4a8b60eb5e} 
+\index{GameEngine@{GameEngine}!GameEngine@{GameEngine}}
+\index{GameEngine@{GameEngine}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{GameEngine()}{GameEngine()}}
+{\footnotesize\ttfamily Game\+Engine\+::\+Game\+Engine (\begin{DoxyParamCaption}\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classISnake}{ISnake}} $>$}]{snake\+\_\+,  }\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIField}{IField}} $>$}]{field\+\_\+,  }\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIGameRules}{IGame\+Rules}} $>$}]{rules\+\_\+,  }\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIPositionGenerator}{IPosition\+Generator}} $>$}]{pos\+\_\+gen\+\_\+,  }\item[{std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classIRecord}{IRecord}} $>$}]{record\+\_\+ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\label{classGameEngine_a6f3281fe6125e9e79c23fdfee8e3c7d5} 
+\index{GameEngine@{GameEngine}!ChangeDir@{ChangeDir}}
+\index{ChangeDir@{ChangeDir}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{ChangeDir()}{ChangeDir()}}
+{\footnotesize\ttfamily void Game\+Engine\+::\+Change\+Dir (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{enums_8hpp_a224b9163917ac32fc95a60d8c1eec3aa}{Direction}}}]{dir }\end{DoxyParamCaption})}
+
+\label{classGameEngine_a7ced233dea368c2ce44b6475312c6536} 
+\index{GameEngine@{GameEngine}!getHighScore@{getHighScore}}
+\index{getHighScore@{getHighScore}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{getHighScore()}{getHighScore()}}
+{\footnotesize\ttfamily int Game\+Engine\+::get\+High\+Score (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameEngine_aeda9e37e8cbbe2ed534b9ac0cbf8d46d} 
+\index{GameEngine@{GameEngine}!getLevel@{getLevel}}
+\index{getLevel@{getLevel}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{getLevel()}{getLevel()}}
+{\footnotesize\ttfamily int Game\+Engine\+::get\+Level (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameEngine_adb1984a1e3ed9bfaea3e72c05e39fafb} 
+\index{GameEngine@{GameEngine}!GetModel@{GetModel}}
+\index{GetModel@{GetModel}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{GetModel()}{GetModel()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structGameInfo__t}{Game\+Info\+\_\+t}} Game\+Engine\+::\+Get\+Model (\begin{DoxyParamCaption}\item[{bool}]{Ready\+To\+Update }\end{DoxyParamCaption})}
+
+\label{classGameEngine_ac65bb1691a2cac757acde32d4fbfee85} 
+\index{GameEngine@{GameEngine}!getScore@{getScore}}
+\index{getScore@{getScore}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{getScore()}{getScore()}}
+{\footnotesize\ttfamily int Game\+Engine\+::get\+Score (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameEngine_a65d83bd379a1f36777b1de1f562e9611} 
+\index{GameEngine@{GameEngine}!getSpeed@{getSpeed}}
+\index{getSpeed@{getSpeed}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{getSpeed()}{getSpeed()}}
+{\footnotesize\ttfamily int Game\+Engine\+::get\+Speed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\label{classGameEngine_aa81973ddce77f5f3fb53ae330954d933} 
+\index{GameEngine@{GameEngine}!SetState@{SetState}}
+\index{SetState@{SetState}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{SetState()}{SetState()}}
+{\footnotesize\ttfamily void Game\+Engine\+::\+Set\+State (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structgame}{game}}}]{state\+State }\end{DoxyParamCaption})}
+
+\label{classGameEngine_ae03241b464040b659b6a91f27920e8c3} 
+\index{GameEngine@{GameEngine}!update@{update}}
+\index{update@{update}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Game\+Engine\+::update (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Data Documentation}
+\label{classGameEngine_a97fbfbba6a1310e59112e96f39898d99} 
+\index{GameEngine@{GameEngine}!field@{field}}
+\index{field@{field}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{field}{field}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classIField}{IField}}$>$ Game\+Engine\+::field = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classGameEngine_a2b7a3daadc9571937b724c9ca484cd59} 
+\index{GameEngine@{GameEngine}!generator@{generator}}
+\index{generator@{generator}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{generator}{generator}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classIPositionGenerator}{IPosition\+Generator}}$>$ Game\+Engine\+::generator = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classGameEngine_ae99ff6d6469be29c91a54a338e79103d} 
+\index{GameEngine@{GameEngine}!initVar@{initVar}}
+\index{initVar@{initVar}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{initVar}{initVar}}
+{\footnotesize\ttfamily bool Game\+Engine\+::init\+Var = false\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classGameEngine_aa228e000384414f90eb0c134d228c83a} 
+\index{GameEngine@{GameEngine}!lastFoodPos@{lastFoodPos}}
+\index{lastFoodPos@{lastFoodPos}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{lastFoodPos}{lastFoodPos}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Point_8h_ab63d6fc44292e33e620572d9c83b599e}{t\+\_\+\+Point}} Game\+Engine\+::last\+Food\+Pos\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classGameEngine_ac1c797da695359a2832dc2faf2bd640b} 
+\index{GameEngine@{GameEngine}!record@{record}}
+\index{record@{record}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{record}{record}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classIRecord}{IRecord}}$>$ Game\+Engine\+::record = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classGameEngine_a81a81cef36b5d8e79494662fc7cc2a9a} 
+\index{GameEngine@{GameEngine}!rules@{rules}}
+\index{rules@{rules}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{rules}{rules}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classIGameRules}{IGame\+Rules}}$>$ Game\+Engine\+::rules = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classGameEngine_a5977defdb5118c4ebd927ca0aec99282} 
+\index{GameEngine@{GameEngine}!snake@{snake}}
+\index{snake@{snake}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{snake}{snake}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classISnake}{ISnake}}$>$ Game\+Engine\+::snake = nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classGameEngine_aec7292e0827746ccff6c44c2a4090a5b} 
+\index{GameEngine@{GameEngine}!state@{state}}
+\index{state@{state}!GameEngine@{GameEngine}}
+\doxysubsubsection{\texorpdfstring{state}{state}}
+{\footnotesize\ttfamily \mbox{\hyperlink{game__state_8hpp_a5f8918bf566af198b4ca2361b8623d9f}{t\+\_\+\+Game\+State}} Game\+Engine\+::state\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+snake/model/\mbox{\hyperlink{model_8hpp}{model.\+hpp}}\item 
+snake/model/\mbox{\hyperlink{model_8cpp}{model.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,164 @@
+\doxysection{Timer\+Impl Class Reference}
+\label{classTimerImpl}\index{TimerImpl@{TimerImpl}}
+
+
+{\ttfamily \#include $<$timer.\+hpp$>$}
+
+
+
+Inheritance diagram for Timer\+Impl\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=111pt]{classTimerImpl__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Timer\+Impl\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=111pt]{classTimerImpl__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTimerImpl_a742a4d6ea3b57e3f2f26aae24d2d6893}{Timer\+Impl}} (int time\+Period\+Slow, int time\+Period\+Fast)
+\item 
+void \mbox{\hyperlink{classTimerImpl_adef21c4cfb9e7f6f721231022d18b883}{set\+Time}} (int time) override
+\item 
+bool \mbox{\hyperlink{classTimerImpl_ab02846d6435144ced70d0e1a252cbed2}{are\+You\+Ready\+Son}} () override
+\item 
+int \mbox{\hyperlink{classTimerImpl_aa9668a252a723f24576fb7c00a9a027e}{get\+Time\+Slow}} () override
+\item 
+int \mbox{\hyperlink{classTimerImpl_af92203f10f49c1158158085bbdf68710}{get\+Time\+Fast}} () override
+\item 
+int \mbox{\hyperlink{classTimerImpl_a96f64695fa4f4c708efb0759b9033768}{get\+Timer}} () override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classITimer}{ITimer}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classITimer_a0b2f60f6f18edbdb42c13f5987a54116}{\texorpdfstring{$\sim$}{\string~}\+ITimer}} ()=default
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Types}
+\begin{DoxyCompactItemize}
+\item 
+using \mbox{\hyperlink{classTimerImpl_ac009b1583b569a6f2d00d4f59c6f35ed}{clock}} = std\+::chrono\+::steady\+\_\+clock
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+clock\+::time\+\_\+point \mbox{\hyperlink{classTimerImpl_a5f1feda7d80bfd35c370026edd5958fd}{last\+Update}}
+\item 
+int \mbox{\hyperlink{classTimerImpl_a15f39c170b8260e326b0d9365fc8fa05}{timer}}
+\item 
+int \mbox{\hyperlink{classTimerImpl_a22b5347000aa2b6acfcfc9f56cfcb50c}{time\+Slow}}
+\item 
+int \mbox{\hyperlink{classTimerImpl_a9c1809565fb605cdc8980f7965b307d3}{time\+Fast}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Typedef Documentation}
+\label{classTimerImpl_ac009b1583b569a6f2d00d4f59c6f35ed} 
+\index{TimerImpl@{TimerImpl}!clock@{clock}}
+\index{clock@{clock}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{clock}{clock}}
+{\footnotesize\ttfamily using \mbox{\hyperlink{classTimerImpl_ac009b1583b569a6f2d00d4f59c6f35ed}{Timer\+Impl\+::clock}} =  std\+::chrono\+::steady\+\_\+clock\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\label{classTimerImpl_a742a4d6ea3b57e3f2f26aae24d2d6893} 
+\index{TimerImpl@{TimerImpl}!TimerImpl@{TimerImpl}}
+\index{TimerImpl@{TimerImpl}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{TimerImpl()}{TimerImpl()}}
+{\footnotesize\ttfamily Timer\+Impl\+::\+Timer\+Impl (\begin{DoxyParamCaption}\item[{int}]{time\+Period\+Slow,  }\item[{int}]{time\+Period\+Fast }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\label{classTimerImpl_ab02846d6435144ced70d0e1a252cbed2} 
+\index{TimerImpl@{TimerImpl}!areYouReadySon@{areYouReadySon}}
+\index{areYouReadySon@{areYouReadySon}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{areYouReadySon()}{areYouReadySon()}}
+{\footnotesize\ttfamily bool Timer\+Impl\+::are\+You\+Ready\+Son (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classITimer_a87e4a59612c5df12b09d2ce60b90f4f9}{ITimer}}.
+
+\label{classTimerImpl_af92203f10f49c1158158085bbdf68710} 
+\index{TimerImpl@{TimerImpl}!getTimeFast@{getTimeFast}}
+\index{getTimeFast@{getTimeFast}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{getTimeFast()}{getTimeFast()}}
+{\footnotesize\ttfamily int Timer\+Impl\+::get\+Time\+Fast (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classITimer_a5a9515e8a379c877b99b2b057ddf183f}{ITimer}}.
+
+\label{classTimerImpl_a96f64695fa4f4c708efb0759b9033768} 
+\index{TimerImpl@{TimerImpl}!getTimer@{getTimer}}
+\index{getTimer@{getTimer}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{getTimer()}{getTimer()}}
+{\footnotesize\ttfamily int Timer\+Impl\+::get\+Timer (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classITimer_aa0a46d24a9232ae212e2d1599416d3b9}{ITimer}}.
+
+\label{classTimerImpl_aa9668a252a723f24576fb7c00a9a027e} 
+\index{TimerImpl@{TimerImpl}!getTimeSlow@{getTimeSlow}}
+\index{getTimeSlow@{getTimeSlow}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{getTimeSlow()}{getTimeSlow()}}
+{\footnotesize\ttfamily int Timer\+Impl\+::get\+Time\+Slow (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classITimer_a9b96201072fb7b9d380447cbdf7c05b3}{ITimer}}.
+
+\label{classTimerImpl_adef21c4cfb9e7f6f721231022d18b883} 
+\index{TimerImpl@{TimerImpl}!setTime@{setTime}}
+\index{setTime@{setTime}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{setTime()}{setTime()}}
+{\footnotesize\ttfamily void Timer\+Impl\+::set\+Time (\begin{DoxyParamCaption}\item[{int}]{time }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classITimer_a5018ddfa4105f7de6687a8c7940b6b03}{ITimer}}.
+
+
+
+\doxysubsection{Member Data Documentation}
+\label{classTimerImpl_a5f1feda7d80bfd35c370026edd5958fd} 
+\index{TimerImpl@{TimerImpl}!lastUpdate@{lastUpdate}}
+\index{lastUpdate@{lastUpdate}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{lastUpdate}{lastUpdate}}
+{\footnotesize\ttfamily clock\+::time\+\_\+point Timer\+Impl\+::last\+Update\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classTimerImpl_a9c1809565fb605cdc8980f7965b307d3} 
+\index{TimerImpl@{TimerImpl}!timeFast@{timeFast}}
+\index{timeFast@{timeFast}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{timeFast}{timeFast}}
+{\footnotesize\ttfamily int Timer\+Impl\+::time\+Fast\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classTimerImpl_a15f39c170b8260e326b0d9365fc8fa05} 
+\index{TimerImpl@{TimerImpl}!timer@{timer}}
+\index{timer@{timer}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{timer}{timer}}
+{\footnotesize\ttfamily int Timer\+Impl\+::timer\hspace{0.3cm}{\ttfamily [private]}}
+
+\label{classTimerImpl_a22b5347000aa2b6acfcfc9f56cfcb50c} 
+\index{TimerImpl@{TimerImpl}!timeSlow@{timeSlow}}
+\index{timeSlow@{timeSlow}!TimerImpl@{TimerImpl}}
+\doxysubsubsection{\texorpdfstring{timeSlow}{timeSlow}}
+{\footnotesize\ttfamily int Timer\+Impl\+::time\+Slow\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+snake/model/timer/\mbox{\hyperlink{timer_8hpp}{timer.\+hpp}}\item 
+snake/model/timer/\mbox{\hyperlink{timer_8cpp}{timer.\+cpp}}\end{DoxyCompactItemize}
